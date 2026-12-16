@@ -1,0 +1,34 @@
+# things git should never save: they are made by npm and by the build
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+
+# made by npm and by the build: anyone can remake them with `npm install` / `npm run build`
+node_modules
+dist
+dist-ssr
+
+# secrets and local settings: never on GitHub
+.env
+.env.*
+!.env.example
+*.local
+.vercel
+
+# logs
+*.log
+
+# your computer's own files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+# backups made on the night of 16-17 Dec
+_backup-*/
+public/data/_backup-*/
+public/data/COPY_panels_*.md

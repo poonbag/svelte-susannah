@@ -1,0 +1,51 @@
+{
+  "head": "After her: the line, as the trees have it",
+  "note": "from her grave, in the middle, to where the trees stop · a tree, not a record",
+  "grave": {
+    "lat": 43.97005,
+    "lon": -72.6881,
+    "dms": "43° 58′ 12.168″ N · 72° 41′ 17.172″ W",
+    "name": "Braintree Hill Cemetery, Braintree, Vermont"
+  },
+  "map": "https://maps.google.com/maps?q=43.97005,-72.68810&t=k&z=17&output=embed",
+  "mapCredit": "live map © Google",
+  "to": "SX",
+  "people": [
+    {
+      "name": "Susannah & Curtis",
+      "years": "1766–1851 · her grave",
+      "her": true
+    },
+    {
+      "name": "Curtis Jr.",
+      "years": "c.1812 – before 1860",
+      "mark": "V",
+      "note": "Bass 1883, p.116: a printed source, not a tree"
+    },
+    {
+      "name": "Roseanna Battles",
+      "years": "c.1857–1936",
+      "mark": "U",
+      "note": "the trees"
+    },
+    {
+      "name": "Edward Lugrain",
+      "years": "1891–1958",
+      "mark": "U",
+      "note": "the trees"
+    },
+    {
+      "name": "Joseph Leo Lugrain",
+      "years": "1910–1960",
+      "mark": "U",
+      "note": "the trees"
+    },
+    {
+      "name": "Joe Davis",
+      "years": "formerly Lugrain · where the trees stop",
+      "mark": "U",
+      "note": "the trees",
+      "end": true
+    }
+  ]
+}

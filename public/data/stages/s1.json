@@ -1,0 +1,189 @@
+{
+ "id": "S1",
+ "panels": [
+  {
+   "head": "The church.",
+   "people": [
+    "susannah",
+    "james",
+    "mary"
+   ],
+   "events": [],
+   "places": [
+    "hingham"
+   ],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "hingham-221",
+       "h": 0.5
+      }
+     ]
+    },
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "hingham-223",
+       "h": 0.15
+      },
+      {
+       "id": "hingham-225",
+       "h": 0.15
+      },
+      {
+       "id": "hingham-226",
+       "h": 0.15
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "paras": [
+      "The meetinghouse at Hingham, built 1681, in a hand-coloured photograph; the only building in her first ten years that we can be sure she saw. [U: on the identification]"
+     ],
+     "size": "cap"
+    }
+   ]
+  },
+  {
+   "head": "The line.",
+   "people": [
+    "susannah",
+    "mary",
+    "lane"
+   ],
+   "events": [],
+   "places": [
+    "hingham",
+    "weymouth"
+   ],
+   "drop": 0.24,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "weymouth-line-243",
+       "h": 0.32
+      },
+      {
+       "id": "weymouth-line-247",
+       "h": 0.32
+      }
+     ]
+    },
+    {
+     "type": "quote",
+     "text": "close to Weymouth line",
+     "who": "Leavitt Lane, of the Haywards",
+     "by": "lane",
+     "page": "53915702-p24"
+    }
+   ]
+  },
+  {
+   "head": "Her father in the doorway.",
+   "people": [
+    "james",
+    "marsh",
+    "hobart",
+    "lane",
+    "hingham"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "pics",
+       "items": [
+        {
+         "id": "father-119",
+         "h": 0.36
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "quote",
+         "text": "a very large man",
+         "who": "Lot Marsh, p.17",
+         "by": "marsh",
+         "url": "https://catalog.archives.gov/id/53915702?objectPage=17",
+         "inline": true
+        },
+        {
+         "type": "quote",
+         "text": "the infant, ironically",
+         "who": "Lot Marsh, p.17",
+         "by": "marsh",
+         "url": "https://catalog.archives.gov/id/53915702?objectPage=17",
+         "inline": true
+        },
+        {
+         "type": "quote",
+         "text": "a very tall, stout man",
+         "who": "Edmund Hobart, p.19",
+         "by": "hobart",
+         "url": "https://catalog.archives.gov/id/53915702?objectPage=19",
+         "inline": true
+        },
+        {
+         "type": "quote",
+         "text": "known by every body",
+         "who": "Leavitt Lane, p.24",
+         "by": "lane",
+         "crop": "athletic",
+         "inline": true
+        }
+       ]
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "note",
+     "text": "the witnesses of 1837, on him [V: W.17245 pp.17, 19, 24]"
+    }
+   ]
+  },
+  {
+   "head": "Born 4 October 1766.",
+   "people": [
+    "susannah"
+   ],
+   "events": [
+    "1766-10-04"
+   ],
+   "places": [
+    "weymouth",
+    "hingham"
+   ],
+   "drop": 0.32,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "I was born in Waymouth and lived in the edge of Hingham during said war",
+     "who": "her own words, 1845",
+     "by": "susannah",
+     "page": "53808624-p12"
+    },
+    {
+     "type": "ref",
+     "text": "the Bureau card says born Hingham; the two towns meet here [V: W.17245 p.9; W.25,345 p.12]",
+     "page": "53915702-p09"
+    }
+   ],
+   "width": "medium"
+  }
+ ]
+}

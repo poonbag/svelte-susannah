@@ -1,0 +1,1406 @@
+{
+ "cast": {
+  "susannah": {
+   "full": "Susannah Bates Battles",
+   "dates": "1766–1851",
+   "relation": "her",
+   "feel": "her",
+   "name": "Susannah Battles",
+   "short": "Susannah",
+   "glyph": "x",
+   "family": true,
+   "her": true,
+   "dossier": "susannah",
+   "line": "Born Bates, 4 October 1766; she swore in 1837 and in 1845, and signed both times with an X.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "SA",
+    "SX"
+   ]
+  },
+  "james": {
+   "full": "James Bates",
+   "dates": "c.1745–1782",
+   "relation": "her father, a private",
+   "feel": "loss",
+   "name": "James Bates",
+   "short": "James",
+   "glyph": "button",
+   "family": true,
+   "dossier": "james",
+   "line": "Her father, a private of the Massachusetts line, who died in the service in May or June 1782.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  "mary": {
+   "full": "Mary Hayward Bates Battles",
+   "dates": "c.1742–after 1837",
+   "relation": "her mother",
+   "feel": "record",
+   "name": "Mary Battles",
+   "short": "Mary",
+   "glyph": "xcircle",
+   "family": true,
+   "dossier": "mary",
+   "line": "Her mother, born Mary Hayward of Weymouth, widow first of James Bates and then of John Battles.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+   ]
+  },
+  "john": {
+   "full": "John Battles",
+   "dates": "c.1725–1792",
+   "relation": "her stepfather",
+   "feel": "home",
+   "name": "John Battles",
+   "short": "John",
+   "glyph": "roof",
+   "family": true,
+   "dossier": "john",
+   "line": "Her mother’s second husband from 1782, Curtis’s father, dead on 14 December 1792 (W.17245 p. 4).",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  "curtis": {
+   "full": "Curtis Battles",
+   "dates": "1769–1847",
+   "relation": "her husband, her stepbrother",
+   "feel": "love",
+   "name": "Curtis Battles",
+   "short": "Curtis",
+   "glyph": "door",
+   "family": true,
+   "dossier": "curtis",
+   "line": "The son of the house her mother married into, and her husband from 1788.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9"
+   ]
+  },
+  "hannah": {
+   "name": "Hannah Curtis",
+   "short": "Hannah Curtis",
+   "full": "Hannah Curtis",
+   "dates": "1730–1784?",
+   "relation": "the first wife, a ghost",
+   "glyph": "blank",
+   "family": true,
+   "verify": true,
+   "line": "John Battles’s first wife and Curtis’s mother, who gave him her surname for a name; WikiTree has her dying in June 1784, two years after Mary says she married John.",
+   "stages": [
+    "S3",
+    "S5"
+   ]
+  },
+  "spears": {
+   "name": "the Spears",
+   "short": "the Spears",
+   "full": "the Spears",
+   "relation": "the in-laws who kept the paper",
+   "glyph": "seal",
+   "group": [
+    "arannah",
+    "samuelSpear",
+    "nathan",
+    "stephen"
+   ],
+   "line": "The justice who took her oath and collected her money, the two who watched her make her mark, and a letter: four Spears in W.25,345.",
+   "stages": [
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "SX"
+   ]
+  },
+  "allens": {
+   "name": "Samuel, Lois and Isaac Allen",
+   "short": "the Allens",
+   "full": "Samuel, Lois and Isaac Allen",
+   "relation": "the door she was found through",
+   "glyph": "cartridge",
+   "group": [
+    "samuelAllen",
+    "lois",
+    "isaac"
+   ],
+   "line": "The soldier she remembered, his widow, and their son, who claimed four days of her pension in 1845: her oath is in his file.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "SX"
+   ]
+  },
+  "grandmother": {
+   "name": "her mother’s mother",
+   "short": "grandmother",
+   "glyph": "blank",
+   "family": true,
+   "dossier": "grandmother",
+   "line": "Mary’s mother, who married Samuel Allen’s father; the file never names her.",
+   "stages": []
+  },
+  "allenSr": {
+   "name": "Samuel Allen’s father",
+   "short": "Allen, sr.",
+   "glyph": "blank",
+   "dossier": "allenSr",
+   "line": "He married her grandmother, which folds the Allens into her family; the file never names him.",
+   "stages": []
+  },
+  "samuelAllen": {
+   "name": "Samuel Allen",
+   "short": "Samuel Allen",
+   "glyph": "cartridge",
+   "dossier": "samuelAllen",
+   "line": "A soldier “from report”, whom she last saw in the Braintree poor house before 1813.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "SX"
+   ]
+  },
+  "lois": {
+   "name": "Lois Allen",
+   "short": "Lois",
+   "glyph": "tally",
+   "line": "Samuel’s widow, who died four days after the act of 3 March 1843 took effect.",
+   "stages": [
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+   ]
+  },
+  "isaac": {
+   "name": "Isaac Allen",
+   "short": "Isaac Allen",
+   "glyph": "coin",
+   "dossier": "isaac",
+   "line": "Of Morristown, Vermont: Samuel and Lois’s son, the claimant, and her step-cousin.",
+   "stages": [
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "SX"
+   ]
+  },
+  "arannah": {
+   "name": "Arunah Spear",
+   "short": "Spear",
+   "glyph": "seal",
+   "dossier": "arannah",
+   "line": "The justice of the peace for Orange County who took her oath and vouched for her truthfulness, and the pension agent her certificate was sent to (W.25,345 p. 2): one man. The pages spell him Arannah, Aranah and Amariah; the town, Arunah.",
+   "stages": [
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "SX"
+   ]
+  },
+  "samuelSpear": {
+   "name": "Saml Spear",
+   "short": "Saml Spear",
+   "glyph": "seal",
+   "dossier": "samuelSpear",
+   "line": "One of the two Spears who watched her make the cross.",
+   "stages": [
+    "S8"
+   ]
+  },
+  "nathan": {
+   "name": "N. B. Spear",
+   "short": "N. B. Spear",
+   "glyph": "seal",
+   "dossier": "nathan",
+   "line": "The other witness to her mark, who signs a letter to the pension office as Nathan Spear.",
+   "stages": [
+    "S8"
+   ]
+  },
+  "stephen": {
+   "name": "Stephen Spear",
+   "short": "Stephen Spear",
+   "glyph": "seal",
+   "line": "He signs a letter about Isaac’s claim to the Commissioner of Pensions (W.25,345 p. 24).",
+   "stages": []
+  },
+  "merrill": {
+   "name": "Ferrand F. Merrill",
+   "short": "Merrill",
+   "glyph": "corner",
+   "dossier": "merrill",
+   "line": "Vermont’s Deputy Secretary of State, who certified Spear in Montpelier four days later.",
+   "stages": [
+    "S8"
+   ]
+  },
+  "parish": {
+   "name": "J. K. Parish",
+   "short": "Parish",
+   "glyph": "corner",
+   "line": "The probate clerk at Braintree who certified all three oaths of 31 July 1837 (W.17245 p. 8).",
+   "stages": [
+    "S7"
+   ]
+  },
+  "hingham": {
+   "full": "the five Hingham men",
+   "relation": "witnesses",
+   "name": "the Hingham five",
+   "short": "Hingham five",
+   "glyph": "flag",
+   "group": [
+    "marsh",
+    "hobart",
+    "lane",
+    "dgardner",
+    "pgardner"
+   ],
+   "line": "Five old men of Hingham who swore in 1837 that they remembered James Bates.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7"
+   ]
+  },
+  "marsh": {
+   "name": "Lot Marsh",
+   "short": "Marsh",
+   "glyph": "flag",
+   "dossier": "marsh",
+   "line": "Of Hingham, seventy-nine in 1837, who called James “the infant”, ironically.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7"
+   ]
+  },
+  "hobart": {
+   "name": "Edmund Hobart",
+   "short": "Hobart",
+   "glyph": "flag",
+   "dossier": "hobart",
+   "line": "Of Hingham, eighty-two in 1837, who remembered James as camp colour man.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7"
+   ]
+  },
+  "lane": {
+   "name": "Leavitt Lane",
+   "short": "Lane",
+   "glyph": "flag",
+   "dossier": "lane",
+   "line": "Of Hingham, seventy-six in 1837, Mary’s old neighbour, who lost track of her at Stoughton Corner.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7"
+   ]
+  },
+  "dgardner": {
+   "name": "David Gardner",
+   "short": "D. Gardner",
+   "glyph": "flag",
+   "dossier": "dgardner",
+   "line": "Of Hingham, who served with James in the same company.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7"
+   ]
+  },
+  "pgardner": {
+   "name": "Peter Gardner",
+   "short": "P. Gardner",
+   "glyph": "flag",
+   "dossier": "pgardner",
+   "line": "Of Hingham, who enlisted with James and marched with him from Boston to West Point in March 1781.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S6",
+    "S7"
+   ]
+  },
+  "leeds": {
+   "name": "Nathaniel Leeds",
+   "short": "Leeds",
+   "glyph": "half",
+   "verify": true,
+   "line": "The man who “took his place and served his time out”.",
+   "stages": [
+    "S2"
+   ]
+  },
+  "igardner": {
+   "name": "Isaac Gardner",
+   "short": "I. Gardner",
+   "glyph": "corner",
+   "line": "W.24267: another file from her father’s company, cited for the march to West Point.",
+   "stages": []
+  },
+  "abigail": {
+   "name": "Abigail Adams",
+   "short": "Abigail Adams",
+   "glyph": "letter",
+   "line": "She wrote from the Braintree–Weymouth shore on 24 May 1775, after the Grape Island alarm.",
+   "stages": [
+    "S0",
+    "S1",
+    "S2"
+   ]
+  },
+  "chloe": {
+   "name": "Chloe Martin",
+   "short": "Chloe Martin",
+   "glyph": "date",
+   "line": "Born Chloe Hough; she died in North Carolina on 17 March 1845, the day of the oath, leaving three children.",
+   "stages": [
+    "S8"
+   ]
+  },
+  "dcurtis": {
+   "name": "Daniel Curtis",
+   "short": "D. Curtis",
+   "glyph": "corner",
+   "verify": true,
+   "line": "W.14550: the other Stoughton Corner file, the one with the scandal.",
+   "stages": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+   ]
+  },
+  "asmith": {
+   "name": "Asa Smith",
+   "short": "Asa Smith",
+   "glyph": "corner",
+   "verify": true,
+   "line": "S.22519: an Orange County file that holds a child’s memory.",
+   "stages": []
+  },
+  "charlotte": {
+   "name": "Charlotte Battles",
+   "short": "Charlotte",
+   "glyph": "blank",
+   "family": true,
+   "verify": true,
+   "line": "Her daughter, born 1792, who married Arunah Spear on 10 November 1819 (Bass 1883, p. 115).",
+   "stages": [
+    "S5",
+    "S8"
+   ]
+  }
+ },
+ "row": [
+  "susannah",
+  "mary",
+  "james",
+  "john",
+  "curtis",
+  "hannah",
+  "hingham",
+  "spears",
+  "allens"
+ ],
+ "people": {
+  "susannah": {
+   "tag": "X",
+   "name": "Susannah Battles",
+   "size": "principal",
+   "role": "deponent, 1837 and 1845; born Bates, 4 October 1766",
+   "spellings": [
+    {
+     "text": "Susannah Battles",
+     "src": "page",
+     "where": "1845 pp. 12–14; 1837 p. 6"
+    },
+    {
+     "text": "Susanah Battles",
+     "src": "ocr",
+     "where": "p. 12, first line"
+    },
+    {
+     "text": "Hannah Battles",
+     "src": "ocr",
+     "where": "p. 14; the page says Susannah"
+    },
+    {
+     "text": "Susannah Bates",
+     "src": "page",
+     "where": "Curtis’s affidavit, 1837 p. 7"
+    },
+    {
+     "text": "Susan Bates Battles",
+     "src": "memorial",
+     "where": "Find a Grave, 1763–1851"
+    },
+    {
+     "text": "X",
+     "src": "mark",
+     "where": "1845 p. 13; 1837 p. 6"
+    }
+   ],
+   "relations": [
+    {
+     "s": "james",
+     "p": "father of",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "my father James Bates died in the army",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "mary",
+     "p": "mother of",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "I resided with my Mother now the widow Battles from my birth until this time",
+     "page": "53915702-p06"
+    },
+    {
+     "s": "curtis",
+     "p": "married",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "afterwards in the year 1788 married the daughter of his father’s 2d wife Susannah Bates",
+     "page": "53915702-p07"
+    },
+    {
+     "s": "susannah",
+     "p": "step-kin of",
+     "o": "samuelAllen",
+     "c": "inferred",
+     "ev": "Samuel Allen’s father married my mother’s mother",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "susannah",
+     "p": "swore for",
+     "o": "isaac",
+     "c": "stated",
+     "ev": "in early life I was acquainted with Samuel Allen of Braintree Mass. father to Isaac Allen of Morristown Vt.",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "arannah",
+     "p": "vouched for",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "a person of good report for truth and full credit should be given to her testimony",
+     "page": "53808624-p14"
+    }
+   ],
+   "pages": [
+    "53808624-p12",
+    "53808624-p13",
+    "53808624-p14",
+    "53915702-p06",
+    "53915702-p09"
+   ]
+  },
+  "arannah": {
+   "tag": "Arunah Spear",
+   "name": "Arunah Spear",
+   "size": "witness",
+   "role": "justice of the peace, Orange County, and pension agent; took her oath, and the certificate was sent to him",
+   "spellings": [
+    {
+     "text": "Arannah Spear",
+     "src": "page",
+     "where": "p. 14, as this project reads it"
+    },
+    {
+     "text": "Aranah Spear Esq",
+     "src": "page",
+     "where": "p. 14, Merrill’s certificate"
+    },
+    {
+     "text": "Annunah Spear",
+     "src": "ocr",
+     "where": "p. 36"
+    },
+    {
+     "text": "Amanah Spear",
+     "src": "ocr",
+     "where": "the entity tagger"
+    },
+    {
+     "text": "Amariah Spear",
+     "src": "ocr",
+     "where": "p. 2"
+    },
+    {
+     "text": "Abrahan Spear",
+     "src": "ocr",
+     "where": "p. 30"
+    },
+    {
+     "text": "Arunah Spear",
+     "src": "print",
+     "where": "Bass 1883, p. 115"
+    }
+   ],
+   "relations": [
+    {
+     "s": "arannah",
+     "p": "justice of the peace for",
+     "o": "Orange County, Vt.",
+     "c": "stated",
+     "ev": "I Arannah Spear a justice of the Peace in and for said county of Orange",
+     "page": "53808624-p14"
+    },
+    {
+     "s": "arannah",
+     "p": "vouched for",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "certify that Susannah Battles signer of this affidavit is a person of good report for truth",
+     "page": "53808624-p14"
+    },
+    {
+     "s": "merrill",
+     "p": "vouched for",
+     "o": "arannah",
+     "c": "stated",
+     "ev": "is and was at the date thereof, a Justice of the Peace… full faith and credit are and ought to be given",
+     "page": "53808624-p14"
+    },
+    {
+     "s": "arannah",
+     "p": "kin of",
+     "o": "nathan",
+     "c": "inferred",
+     "ev": "same surname, same town, same page",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "arannah",
+     "p": "wrote to the pension office for",
+     "o": "isaac",
+     "c": "inferred",
+     "ev": "“Yours &c Abrahan Spear” — a letter to the Commissioner of Pensions",
+     "url": "https://catalog.archives.gov/id/53808624?objectPage=30"
+    },
+    {
+     "s": "Charlotte Battles",
+     "p": "married",
+     "o": "Arunah Spear, 10 November 1819",
+     "c": "research",
+     "ev": "Bass, History of Braintree, Vermont (1883), p. 115: “Charlotte, m. November 10, 1819, Arunah Spear” (not stated in this file)"
+    }
+   ],
+   "pages": [
+    "53808624-p14",
+    "53808624-p13",
+    "53808624-p02",
+    "53808624-p19",
+    "53808624-p20",
+    "53808624-p24"
+   ]
+  },
+  "nathan": {
+   "tag": "Nathan Spear",
+   "name": "Nathan Spear",
+   "size": "witness",
+   "role": "witness to her mark (“N. B. Spear”)",
+   "spellings": [
+    {
+     "text": "N. B. Spear",
+     "src": "page",
+     "where": "p. 13, witness"
+    },
+    {
+     "text": "Nathan Spear",
+     "src": "ocr",
+     "where": "p. 37, a letter’s signature"
+    }
+   ],
+   "relations": [
+    {
+     "s": "nathan",
+     "p": "witnessed the mark of",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "in presents of us Saml Spear N. B. Spear",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "nathan",
+     "p": "kin of",
+     "o": "arannah",
+     "c": "inferred",
+     "ev": "same surname, same town, same page",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "nathan",
+     "p": "wrote to the pension office for",
+     "o": "isaac",
+     "c": "inferred",
+     "ev": "I am your most obedient servant Nathan Spear",
+     "url": "https://catalog.archives.gov/id/53808624?objectPage=37"
+    }
+   ],
+   "pages": [
+    "53808624-p13"
+   ]
+  },
+  "samuelSpear": {
+   "tag": "Samuel Spear",
+   "name": "Samuel Spear",
+   "size": "witness",
+   "role": "witness to her mark (“Saml Spear”)",
+   "spellings": [
+    {
+     "text": "Saml Spear",
+     "src": "page",
+     "where": "p. 13, witness"
+    },
+    {
+     "text": "Samuel Spear",
+     "src": "ocr",
+     "where": "p. 13"
+    }
+   ],
+   "relations": [
+    {
+     "s": "samuelSpear",
+     "p": "witnessed the mark of",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "in presents of us Saml Spear N. B. Spear",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "samuelSpear",
+     "p": "kin of",
+     "o": "arannah",
+     "c": "inferred",
+     "ev": "same surname, same town, same page",
+     "page": "53808624-p13"
+    }
+   ],
+   "pages": [
+    "53808624-p13"
+   ]
+  },
+  "merrill": {
+   "tag": "Ferrand F. Merrill",
+   "name": "Ferrand F. Merrill",
+   "size": "echo",
+   "role": "Deputy Secretary of State, Montpelier; certified Spear four days later",
+   "spellings": [
+    {
+     "text": "Ferrand F. Merrill",
+     "src": "page",
+     "where": "p. 14, signature"
+    },
+    {
+     "text": "Fernand P. Merrill",
+     "src": "ocr",
+     "where": "p. 27"
+    }
+   ],
+   "relations": [
+    {
+     "s": "merrill",
+     "p": "Deputy Secretary of State of",
+     "o": "Vermont",
+     "c": "stated",
+     "ev": "Ferrand F. Merrill, Deputy Secretary of State",
+     "page": "53808624-p14"
+    },
+    {
+     "s": "merrill",
+     "p": "vouched for",
+     "o": "arannah",
+     "c": "stated",
+     "ev": "Montpelier, March 21st 1845. I certify that Aranah Spear Esq… is and was… a Justice of the Peace",
+     "page": "53808624-p14"
+    },
+    {
+     "s": "merrill",
+     "p": "vouched for",
+     "o": "John Ferrin, justice of the peace",
+     "c": "stated",
+     "ev": "I certify that John Ferrin Esq… is and was… a Justice of the Peace",
+     "page": "53808624-p27"
+    }
+   ],
+   "pages": [
+    "53808624-p14",
+    "53808624-p27",
+    "53808624-p20"
+   ]
+  },
+  "mary": {
+   "tag": "Mary Battles",
+   "name": "Mary Battles",
+   "size": "principal",
+   "role": "deponent, 95; born Mary Hayward of Weymouth; widow of James Bates, then of John Battles",
+   "spellings": [
+    {
+     "text": "Mary Battles",
+     "src": "page",
+     "where": "1837 p. 3"
+    },
+    {
+     "text": "Mary Hayward",
+     "src": "page",
+     "where": "maiden name, p. 5"
+    },
+    {
+     "text": "Mary Bates",
+     "src": "page",
+     "where": "“the widow Mary Bates”, p. 7"
+    },
+    {
+     "text": "Battles, Mary",
+     "src": "page",
+     "where": "the file jacket, p. 1"
+    },
+    {
+     "text": "Mary X Battles",
+     "src": "mark",
+     "where": "her mark, p. 4"
+    },
+    {
+     "text": "Mc Battles",
+     "src": "ocr",
+     "where": "the entity tagger"
+    }
+   ],
+   "relations": [
+    {
+     "s": "james",
+     "p": "married",
+     "o": "mary",
+     "c": "stated",
+     "ev": "A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth June sixteenth, seventeen hundred and sixty four",
+     "page": "53915702-p05"
+    },
+    {
+     "s": "mary",
+     "p": "married",
+     "o": "john",
+     "c": "stated",
+     "ev": "she afterwards married John Battles in the year 1782 with whom she lived about ten years",
+     "page": "53915702-p04"
+    },
+    {
+     "s": "mary",
+     "p": "mother of",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "James and Mary Bates had a daughter Susannah b. Oct 4, 1766",
+     "page": "53915702-p09"
+    },
+    {
+     "s": "mary",
+     "p": "declared, aged 95",
+     "o": "for a widow’s pension",
+     "c": "stated",
+     "ev": "Mary Battles a resident of the town of Braintree aforesaid aged ninety five years",
+     "page": "53915702-p03"
+    },
+    {
+     "s": "mary",
+     "p": "was paid",
+     "o": "$80 a year from 4 March 1831",
+     "c": "stated",
+     "ev": "Arrears to the 4th of Sept 1837 $520.00 … $560.00",
+     "page": "53915702-p02"
+    },
+    {
+     "s": "mary",
+     "p": "never learned where",
+     "o": "james",
+     "c": "stated",
+     "ev": "This declarant cannot state the place where her said husband died",
+     "page": "53915702-p03"
+    }
+   ],
+   "pages": [
+    "53915702-p03",
+    "53915702-p04",
+    "53915702-p02",
+    "53915702-p05",
+    "53915702-p01",
+    "53915702-p09"
+   ]
+  },
+  "curtis": {
+   "tag": "Curtis Battles",
+   "name": "Curtis Battles",
+   "size": "witness",
+   "role": "John Battles’s son; Susannah’s husband from 1788 — her stepbrother",
+   "spellings": [
+    {
+     "text": "Curtis Battles",
+     "src": "page",
+     "where": "his own signature, p. 7"
+    },
+    {
+     "text": "Curtis son of John Battles",
+     "src": "page",
+     "where": "the Bureau card, p. 9"
+    }
+   ],
+   "relations": [
+    {
+     "s": "john",
+     "p": "father of",
+     "o": "curtis",
+     "c": "stated",
+     "ev": "my father married for a second wife the widow Mary Bates then of Hingham",
+     "page": "53915702-p07"
+    },
+    {
+     "s": "curtis",
+     "p": "married",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "in the year 1788 married the daughter of his father’s 2d wife",
+     "page": "53915702-p07"
+    },
+    {
+     "s": "curtis",
+     "p": "signed his own name",
+     "o": "1837",
+     "c": "stated",
+     "ev": "Curtis Battles",
+     "page": "53915702-p07"
+    },
+    {
+     "s": "curtis",
+     "p": "died",
+     "o": "1847",
+     "c": "research",
+     "ev": "Find a Grave 226130781",
+     "url": "https://www.findagrave.com/memorial/226130781"
+    }
+   ],
+   "pages": [
+    "53915702-p07",
+    "53915702-p08",
+    "53915702-p09"
+   ]
+  },
+  "john": {
+   "tag": "John Battles",
+   "name": "John Battles",
+   "size": "echo",
+   "role": "Mary’s second husband, m. 1782, d. 14 December 1792",
+   "spellings": [
+    {
+     "text": "John Battles",
+     "src": "page",
+     "where": "p. 4"
+    },
+    {
+     "text": "a Battles",
+     "src": "page",
+     "where": "Leavitt Lane, p. 24: “his widow married a Battles”"
+    }
+   ],
+   "relations": [
+    {
+     "s": "mary",
+     "p": "married",
+     "o": "john",
+     "c": "stated",
+     "ev": "she afterwards married John Battles in the year 1782",
+     "page": "53915702-p04"
+    },
+    {
+     "s": "john",
+     "p": "father of",
+     "o": "curtis",
+     "c": "stated",
+     "ev": "married the daughter of his father’s 2d wife",
+     "page": "53915702-p07"
+    },
+    {
+     "s": "john",
+     "p": "died",
+     "o": "14 December 1792",
+     "c": "stated",
+     "ev": "when he died on the 14th of December 1792",
+     "page": "53915702-p04"
+    }
+   ],
+   "pages": [
+    "53915702-p04",
+    "53915702-p07",
+    "53915702-p09"
+   ]
+  },
+  "james": {
+   "tag": "James Bates",
+   "name": "James Bates",
+   "size": "principal",
+   "role": "private, Massachusetts line; died in the service, May or June 1782",
+   "spellings": [
+    {
+     "text": "James Bates",
+     "src": "page",
+     "where": "everywhere"
+    },
+    {
+     "text": "Bates, James",
+     "src": "page",
+     "where": "the file jacket, p. 1"
+    },
+    {
+     "text": "“the infant”",
+     "src": "page",
+     "where": "a nickname, “ironically”: Lot Marsh, p. 17"
+    }
+   ],
+   "relations": [
+    {
+     "s": "james",
+     "p": "father of",
+     "o": "susannah",
+     "c": "stated",
+     "ev": "my father James Bates died in the army",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "james",
+     "p": "married",
+     "o": "mary",
+     "c": "stated",
+     "ev": "A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth",
+     "page": "53915702-p05"
+    },
+    {
+     "s": "james",
+     "p": "served at",
+     "o": "Lexington, Bunker Hill",
+     "c": "stated",
+     "ev": "Battles engaged in, Lexington, Bunker Hill",
+     "page": "53915702-p09"
+    },
+    {
+     "s": "james",
+     "p": "was",
+     "o": "a six-months man, 1780",
+     "c": "stated",
+     "ev": "He was one of the six months men furnished from Hingham in 1780",
+     "page": "53915702-p24"
+    },
+    {
+     "s": "james",
+     "p": "died in the service",
+     "o": "May or June 1782",
+     "c": "stated",
+     "ev": "He died in service in May or June 1782, at West Point N.Y.",
+     "page": "53915702-p09"
+    },
+    {
+     "s": "marsh",
+     "p": "remembered",
+     "o": "james",
+     "c": "stated",
+     "ev": "He was a very large man. We used to call him “the infant” ironically.",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=17"
+    }
+   ],
+   "pages": [
+    "53915702-p09",
+    "53915702-p05",
+    "53915702-p24",
+    "53915702-p01"
+   ]
+  },
+  "marsh": {
+   "tag": "Lot Marsh",
+   "name": "Lot Marsh",
+   "size": "echo",
+   "role": "of Hingham, seventy-nine in 1837",
+   "spellings": [
+    {
+     "text": "Lot Marsh",
+     "src": "page",
+     "where": "p. 17"
+    }
+   ],
+   "relations": [
+    {
+     "s": "marsh",
+     "p": "remembered",
+     "o": "james",
+     "c": "stated",
+     "ev": "He was a very large man. We used to call him “the infant” ironically.",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=17"
+    }
+   ],
+   "pages": [],
+   "remote": [
+    {
+     "title": "Lot Marsh remembers Bates (p. 17)",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=17"
+    }
+   ]
+  },
+  "hobart": {
+   "tag": "Edmund Hobart",
+   "name": "Edmund Hobart",
+   "size": "echo",
+   "role": "of Hingham, eighty-two in 1837",
+   "spellings": [
+    {
+     "text": "Edmund Hobart",
+     "src": "page",
+     "where": "pp. 19–21"
+    }
+   ],
+   "relations": [
+    {
+     "s": "hobart",
+     "p": "remembered",
+     "o": "james",
+     "c": "stated",
+     "ev": "I recollect him perfectly well. He was a very tall, stout man — He acted as camp colour man.",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=19"
+    }
+   ],
+   "pages": [],
+   "remote": [
+    {
+     "title": "Edmund Hobart remembers Bates (p. 19)",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=19"
+    }
+   ]
+  },
+  "dgardner": {
+   "tag": "David Gardner",
+   "name": "David Gardner",
+   "size": "echo",
+   "role": "of Hingham",
+   "spellings": [
+    {
+     "text": "David Gardner",
+     "src": "page",
+     "where": "p. 22"
+    }
+   ],
+   "relations": [
+    {
+     "s": "dgardner",
+     "p": "remembered",
+     "o": "james",
+     "c": "stated",
+     "ev": "James Bates was with me in said company — a private during said term.",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=22"
+    }
+   ],
+   "pages": [],
+   "remote": [
+    {
+     "title": "David Gardner remembers Bates (p. 22)",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=22"
+    }
+   ]
+  },
+  "lane": {
+   "tag": "Leavitt Lane",
+   "name": "Leavitt Lane",
+   "size": "echo",
+   "role": "of Hingham, seventy-six in 1837; Mary’s old neighbour",
+   "spellings": [
+    {
+     "text": "Leavitt Lane",
+     "src": "page",
+     "where": "p. 24, signature"
+    },
+    {
+     "text": "Levi Lane",
+     "src": "ocr",
+     "where": "the entity tagger"
+    }
+   ],
+   "relations": [
+    {
+     "s": "lane",
+     "p": "remembered",
+     "o": "james",
+     "c": "stated",
+     "ev": "He was known by every body, a noted soldier, a very tall athletic man.",
+     "page": "53915702-p24"
+    },
+    {
+     "s": "lane",
+     "p": "lost track of",
+     "o": "mary",
+     "c": "stated",
+     "ev": "his widow married a Battles — and moved to Stoughton Corner… and that was the last I knew of her",
+     "page": "53915702-p24"
+    }
+   ],
+   "pages": [
+    "53915702-p24"
+   ]
+  },
+  "pgardner": {
+   "tag": "Peter Gardner",
+   "name": "Peter Gardner",
+   "size": "echo",
+   "role": "of Hingham",
+   "spellings": [
+    {
+     "text": "Peter Gardner",
+     "src": "page",
+     "where": "p. 26"
+    }
+   ],
+   "relations": [
+    {
+     "s": "pgardner",
+     "p": "remembered",
+     "o": "james",
+     "c": "stated",
+     "ev": "James Bates of Hingham enlisted with me at the same time. We marched from Boston in March 1781 — to West Point",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=26"
+    }
+   ],
+   "pages": [],
+   "remote": [
+    {
+     "title": "Peter Gardner remembers Bates (p. 26)",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=26"
+    }
+   ]
+  },
+  "samuelAllen": {
+   "tag": "Samuel Allen",
+   "name": "Samuel Allen",
+   "size": "witness",
+   "role": "a soldier “from report”; died in the Braintree poor house",
+   "spellings": [
+    {
+     "text": "Samuel Allen",
+     "src": "page",
+     "where": "p. 12"
+    },
+    {
+     "text": "Sam- uel Atkin",
+     "src": "ocr",
+     "where": "p. 13"
+    }
+   ],
+   "relations": [
+    {
+     "s": "samuelAllen",
+     "p": "father of",
+     "o": "isaac",
+     "c": "stated",
+     "ev": "Samuel Allen of Braintree Mass. father to Isaac Allen of Morristown Vt.",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "allenSr",
+     "p": "married",
+     "o": "grandmother",
+     "c": "stated",
+     "ev": "Samuel Allen’s father married my mother’s mother",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "susannah",
+     "p": "saw him in",
+     "o": "the Braintree poor house",
+     "c": "stated",
+     "ev": "I saw the said Samuel Allen several times in Braintree poor house before I left that country which was in 1813",
+     "page": "53808624-p13"
+    },
+    {
+     "s": "susannah",
+     "p": "supposed him",
+     "o": "a soldier",
+     "c": "stated",
+     "ev": "from report supposed the said Samuel Allen was a soldier in the Revolutionary war",
+     "page": "53808624-p12"
+    }
+   ],
+   "pages": [
+    "53808624-p12",
+    "53808624-p13"
+   ]
+  },
+  "isaac": {
+   "tag": "Isaac Allen",
+   "name": "Isaac Allen",
+   "size": "witness",
+   "role": "of Morristown, Vermont; the claimant",
+   "spellings": [
+    {
+     "text": "Isaac Allen",
+     "src": "page",
+     "where": "p. 12"
+    }
+   ],
+   "relations": [
+    {
+     "s": "samuelAllen",
+     "p": "father of",
+     "o": "isaac",
+     "c": "stated",
+     "ev": "father to Isaac Allen of Morristown Vt.",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "susannah",
+     "p": "swore for",
+     "o": "isaac",
+     "c": "stated",
+     "ev": "depose and say that in early life I was acquainted with Samuel Allen",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "arannah",
+     "p": "wrote to the pension office for",
+     "o": "isaac",
+     "c": "inferred",
+     "ev": "letters signed by Spears to the Commissioner of Pensions",
+     "url": "https://catalog.archives.gov/id/53808624?objectPage=30"
+    }
+   ],
+   "pages": [
+    "53808624-p12",
+    "53808624-p02"
+   ]
+  },
+  "grandmother": {
+   "tag": "",
+   "name": "her mother’s mother",
+   "size": "echo",
+   "blank": true,
+   "role": "Mary Hayward’s mother; her name is not in the file",
+   "spellings": [],
+   "relations": [
+    {
+     "s": "allenSr",
+     "p": "married",
+     "o": "grandmother",
+     "c": "stated",
+     "ev": "Samuel Allen’s father married my mother’s mother",
+     "page": "53808624-p12"
+    }
+   ],
+   "pages": [
+    "53808624-p12"
+   ]
+  },
+  "allenSr": {
+   "tag": "",
+   "name": "Samuel Allen’s father",
+   "size": "echo",
+   "blank": true,
+   "role": "his name is not in the file",
+   "spellings": [],
+   "relations": [
+    {
+     "s": "allenSr",
+     "p": "married",
+     "o": "grandmother",
+     "c": "stated",
+     "ev": "Samuel Allen’s father married my mother’s mother",
+     "page": "53808624-p12"
+    },
+    {
+     "s": "allenSr",
+     "p": "father of",
+     "o": "samuelAllen",
+     "c": "stated",
+     "ev": "Samuel Allen’s father",
+     "page": "53808624-p12"
+    }
+   ],
+   "pages": [
+    "53808624-p12"
+   ]
+  }
+ }
+}

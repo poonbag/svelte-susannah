@@ -1,0 +1,1312 @@
+{
+ "id": "S2",
+ "panels": [
+  {
+   "head": "Three men.",
+   "people": [
+    "james",
+    "hobart",
+    "lane",
+    "pgardner",
+    "marsh",
+    "hingham"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "witness",
+       "id": "hobart",
+       "age": 82,
+       "what": "the colours",
+       "text": "“I served eight months in the war of the Revolution in Capt. Stowe’s company, at Nantasket, in the year 1776. James Bates of Hingham served as a private with me in said company during said eight months. I recollect him perfectly well. He was a very tall, stout man. He acted as ==camp colour man==. I afterwards served three months and a half in Capt. Job Cushing’s company, Lovell’s Regiment, in New Jersey and New York. We were discharged at Morristown. Gen. Lincoln was there. James Bates served with me during said three and a half months … James Bates was out in his country’s service most of the war. He enlisted for three years, and died in the army. He married a Hayward.” [V: W.17245 pp.19–20]",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=19",
+       "ref": "W.17245 pp.19–20 · Hingham, 1837"
+      },
+      {
+       "type": "witness",
+       "id": "lane",
+       "age": 76,
+       "what": "the neighbour",
+       "text": "“I knew James Bates of Hingham, a revolutionary soldier, perfectly well. He was one of the six months men furnished from Hingham in 1780. I was one of them but not in the same company with Bates … Bates was out most of the war. He was known by every body, a noted soldier, a very tall athletic man. He married a Hayward — a neighbor of mine — close to Weymouth line. Bates died in the army, and his widow married a Battle, and moved to Houghton Corner near Randolph, Massachusetts, and ==that was the last I knew of her==.” [V: W.17245 p.24]",
+       "page": "53915702-p24",
+       "crop": "lastIKnew",
+       "ref": "W.17245 p.24 · Hingham, 1837"
+      },
+      {
+       "type": "witness",
+       "id": "pgardner",
+       "age": 75,
+       "what": "the death",
+       "text": "“I enlisted in 1781 in Hitchcock’s company in Vose’s first Massachusetts Regiment … I enlisted in Hingham. James Bates of Hingham enlisted with me at the same time. We marched from Boston in March 1781 to West Point. We were stationed there summer at Red Bank. Bates was not in the same company with me, but in the same Regiment. He was a private. Our winter quarters were at West Point … Bates died at West Point in the month of May or June 1782, which I cannot state with certainty. ==I was standing by him when he died==. I saw him a few days before, and found that he was failing. I saw Dr. Shute the day of Bates’s death and he said if I wished to see Bates again I must go down. I went in the evening and was there some time. I remained until he died … Bates was in the army a great deal, a good soldier.” [V: W.17245 pp.26–27]",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=26",
+       "ref": "W.17245 pp.26–27 · Hingham, 1837"
+      },
+      {
+       "type": "witness",
+       "id": "marsh",
+       "age": 79,
+       "what": "",
+       "small": true,
+       "drop": 0.52,
+       "text": "“He was a very large man. We used to call him ‘the infant’ ironically.” [V: W.17245 p.17]",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=17",
+       "ref": "p.17"
+      }
+     ],
+     "align": "start"
+    }
+   ],
+   "kind": "bare"
+  },
+  {
+   "head": "Five old men.",
+   "people": [
+    "hingham",
+    "marsh",
+    "hobart",
+    "lane",
+    "dgardner",
+    "pgardner",
+    "james"
+   ],
+   "events": [
+    "1780-07-01",
+    "1781-03-01"
+   ],
+   "places": [
+    "hingham"
+   ],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "tagline",
+     "id": "hingham",
+     "text": "",
+     "size": "m"
+    },
+    {
+     "type": "tags",
+     "ids": [
+      "marsh",
+      "hobart",
+      "lane",
+      "dgardner",
+      "pgardner"
+     ]
+    },
+    {
+     "type": "quote",
+     "text": "James Bates was with me in said company — a private during said term.",
+     "who": "David Gardner, 1837",
+     "by": "dgardner",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=22"
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "His war, Susannah’s age.",
+   "people": [
+    "james",
+    "susannah",
+    "leeds"
+   ],
+   "events": [
+    "1775-04-19",
+    "1782-05-15"
+   ],
+   "places": [],
+   "drop": 0.16,
+   "blocks": [
+    {
+     "type": "timeline",
+     "from": 1775,
+     "to": 1783,
+     "ticks": [
+      1775,
+      1776,
+      1777,
+      1778,
+      1779,
+      1780,
+      1781,
+      1782,
+      1783
+     ],
+     "w": 560,
+     "rows": [
+      {
+       "label": "Lexington alarm",
+       "from": "1775-04-19",
+       "to": "1775-05-10",
+       "title": "Lexington alarm · 1775-04-19 to 1775-05-10 · W.17245 · approx",
+       "tone": "loss"
+      },
+      {
+       "label": "Bunker Hill, eight months' service",
+       "from": "1775-06-17",
+       "to": "1775-12-31",
+       "title": "Bunker Hill, eight months' service · 1775-06-17 to 1775-12-31 · W.17245 · approx",
+       "tone": "loss"
+      },
+      {
+       "label": "Nantasket",
+       "from": "1776-06-01",
+       "to": "1776-08-31",
+       "title": "Nantasket · 1776-06-01 to 1776-08-31 · W.17245 · approx",
+       "tone": "loss"
+      },
+      {
+       "label": "Saratoga, Wilder's company",
+       "from": "1777-09-01",
+       "to": "1777-11-30",
+       "title": "Saratoga, Wilder's company · 1777-09-01 to 1777-11-30 · W.17245 · approx",
+       "tone": "loss"
+      },
+      {
+       "label": "six months, 1780",
+       "from": "1780-07-01",
+       "to": "1780-12-31",
+       "title": "six months, 1780 · 1780-07-01 to 1780-12-31 · W.17245 · approx",
+       "tone": "loss"
+      },
+      {
+       "label": "Hitchcock's co., Vose's regt",
+       "from": "1781-01-01",
+       "to": "1782-06-15",
+       "title": "Hitchcock's co., Vose's regt · 1781-01-01 to 1782-06-15 · W.17245 · enlistment Jan 1781; died May/Jun 1782",
+       "tone": "loss"
+      },
+      {
+       "label": "sick in hospital, New Windsor",
+       "from": "1781-12-01",
+       "to": "1782-01-31",
+       "title": "sick in hospital, New Windsor · 1781-12-01 to 1782-01-31 · W.17245 · approx",
+       "tone": "her"
+      }
+     ],
+     "ages": {
+      "label": "Susannah’s age",
+      "items": [
+       {
+        "at": "1775-04-19",
+        "label": "8"
+       },
+       {
+        "at": "1776-10-04",
+        "label": "10"
+       },
+       {
+        "at": "1777-10-04",
+        "label": "11"
+       },
+       {
+        "at": "1778-10-04",
+        "label": "12"
+       },
+       {
+        "at": "1779-10-04",
+        "label": "13"
+       },
+       {
+        "at": "1780-10-04",
+        "label": "14"
+       },
+       {
+        "at": "1781-10-04",
+        "label": "15"
+       },
+       {
+        "at": "1782-06-15",
+        "label": "15"
+       }
+      ]
+     },
+     "aria": "James Bates’s service, 1775 to 1782, segment by segment, with his daughter’s age beneath: 8 at Lexington, 15 when he died"
+    },
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "ink",
+       "crop": "battlesEngaged",
+       "w": 380
+      },
+      {
+       "type": "ref",
+       "text": "his war, typed, then a clerk’s pen",
+       "page": "53915702-p09"
+      }
+     ],
+     "align": "end"
+    },
+    {
+     "type": "tagline",
+     "id": "leeds",
+     "text": "who “took his place and served his time out”",
+     "size": "s"
+    }
+   ],
+   "margin": "C02_service.csv gives every segment’s dates as approximate."
+  },
+  {
+   "head": "Where was Daddy?",
+   "people": [
+    "james",
+    "susannah"
+   ],
+   "events": [
+    "1775-04-19",
+    "1782-05-15"
+   ],
+   "places": [],
+   "drop": 0.5,
+   "blocks": [
+    {
+     "type": "timeline",
+     "from": 1766.76,
+     "to": 1788.41,
+     "w": 300,
+     "axis": false,
+     "rows": [
+      {
+       "label": "home",
+       "from": 1766.76,
+       "to": 1775.3,
+       "lane": 0,
+       "tone": "home"
+      },
+      {
+       "label": "war",
+       "from": 1775.3,
+       "to": 1782.37,
+       "lane": 0,
+       "tone": "loss"
+      },
+      {
+       "label": "gone",
+       "from": 1782.37,
+       "to": 1788.41,
+       "lane": 0,
+       "kind": "line"
+      }
+     ],
+     "ages": {
+      "label": "",
+      "items": [
+       {
+        "at": 1766.76,
+        "label": "0"
+       },
+       {
+        "at": 1775.3,
+        "label": "8"
+       },
+       {
+        "at": 1782.37,
+        "label": "15"
+       }
+      ]
+     },
+     "end": "she marries at 21",
+     "aria": "Home until she was eight, her father at war until she was fifteen, then dead; she married at twenty-one"
+    }
+   ]
+  },
+  {
+   "head": "The clippings.",
+   "people": [
+    "susannah",
+    "mary",
+    "abigail"
+   ],
+   "events": [
+    "1775-05-21"
+   ],
+   "places": [
+    "weymouth"
+   ],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "pics",
+       "items": [
+        {
+         "id": "clip-cambridge",
+         "h": 0.86,
+         "doc": true
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "pics",
+         "items": [
+          {
+           "id": "clip-fire",
+           "h": 0.42,
+           "doc": true
+          }
+         ]
+        },
+        {
+         "type": "text",
+         "paras": [
+          "“Last Sabbath about 10 o’clock A.M. an express arrived … that a number of soldiers were landing at Weymouth.” The Grape Island raid, 21 May 1775, as printed in Cambridge four days later. She was eight; the island is off the end of her road. [V: clipping; U: which paper — take the title from loc_assets.csv]"
+         ],
+         "size": "cap"
+        },
+        {
+         "type": "note",
+         "text": "loc_assets.csv holds no issue after 22 May for that date, so the paper is still to name.",
+         "style": "margin"
+        }
+       ],
+       "width": "medium"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "Every page fetched.",
+   "people": [
+    "abigail",
+    "susannah"
+   ],
+   "events": [
+    "1775-05-21"
+   ],
+   "places": [],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "squares",
+     "rows": [
+      {
+       "label": "1775-04-19",
+       "here": true,
+       "title": "Lexington alarm; James Bates out, Capt. Loring, Col. Greaton, 8 months",
+       "text": "Dunlap's Pennsylvania packet, The general advertiser, 1775-04-17",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775041701/0001.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-04-17 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775041701/0002.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-04-17 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775041701/0003.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-04-17 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775041701/0004.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-04-17 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1775-05-21",
+       "here": true,
+       "title": "Grape Island alarm at Weymouth; Susannah is 8",
+       "text": "Dunlap's Pennsylvania packet, The general advertiser, 1775-05-22",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775052201/0001.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-05-22 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775052201/0002.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-05-22 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775052201/0003.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-05-22 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1775052201/0004.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1775-05-22 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1775-06-17",
+       "here": true,
+       "title": "Bunker Hill — 'Battles engaged in: Lexington, Bunker Hill'",
+       "text": "The Virginia gazette, 1775-06-17",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/vi/batch_vi_invicta_ver01/data/sn84024739/print/1775061701/0099.pdf",
+         "title": "The Virginia gazette · Williamsburg [Va.] · 1775-06-17 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/vi/batch_vi_invicta_ver01/data/sn84024739/print/1775061701/0100.pdf",
+         "title": "The Virginia gazette · Williamsburg [Va.] · 1775-06-17 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/vi/batch_vi_invicta_ver01/data/sn84024739/print/1775061701/0101.pdf",
+         "title": "The Virginia gazette · Williamsburg [Va.] · 1775-06-17 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/vi/batch_vi_invicta_ver01/data/sn84024739/print/1775061701/0102.pdf",
+         "title": "The Virginia gazette · Williamsburg [Va.] · 1775-06-17 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1776-03-05",
+       "here": true,
+       "title": "Dorchester Heights; Bates 'stationed on the Coast at Dorchester, Nantasket'",
+       "text": "Dunlap's Pennsylvania packet, The general advertiser, 1776-03-04",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1776030401/0001.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1776-03-04 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1776030401/0002.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1776-03-04 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1776030401/0003.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1776-03-04 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83021126/print/1776030401/0004.pdf",
+         "title": "Dunlap's Pennsylvania packet, The general advertiser · Philadelphia, Pa. · 1776-03-04 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1776-12-01",
+       "here": true,
+       "title": "Bates enlists 3½ months, Capt. Job Cushing, Col. Lovell",
+       "text": "The Pennsylvania evening post, 1776-11-30",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025894/print/1776113001/0001.pdf",
+         "title": "The Pennsylvania evening post · Philadelphia, Pa. · 1776-11-30 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025894/print/1776113001/0002.pdf",
+         "title": "The Pennsylvania evening post · Philadelphia, Pa. · 1776-11-30 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025894/print/1776113001/0003.pdf",
+         "title": "The Pennsylvania evening post · Philadelphia, Pa. · 1776-11-30 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025894/print/1776113001/0004.pdf",
+         "title": "The Pennsylvania evening post · Philadelphia, Pa. · 1776-11-30 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1777-10-07",
+       "here": true,
+       "title": "Saratoga (Bemis Heights): Capt. Wilder's Hingham company under Gen. Lincoln 'saw the action of the 7th of October'",
+       "text": "The Connecticut courant and Hartford weekly intelligencer, 1777-10-07",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn82016139/print/1777100701/0001.pdf",
+         "title": "The Connecticut courant and Hartford weekly intelligencer · Hartford, Conn. · 1777-10-07 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn82016139/print/1777100701/0002.pdf",
+         "title": "The Connecticut courant and Hartford weekly intelligencer · Hartford, Conn. · 1777-10-07 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn82016139/print/1777100701/0003.pdf",
+         "title": "The Connecticut courant and Hartford weekly intelligencer · Hartford, Conn. · 1777-10-07 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn82016139/print/1777100701/0004.pdf",
+         "title": "The Connecticut courant and Hartford weekly intelligencer · Hartford, Conn. · 1777-10-07 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1780-07-01",
+       "here": true,
+       "title": "Bates 'one of the six months men furnished from Hingham in 1780'",
+       "text": "New-Hampshire gazette, or, State journal and general advertiser, 1780-07-01",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/nhd/batch_nhd_bondcliff_ver01/data/sn83025584/00517015106/1780070101/0362.pdf",
+         "title": "New-Hampshire gazette, or, State journal and general advertiser · Portsmouth, N.H. · 1780-07-01 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/nhd/batch_nhd_bondcliff_ver01/data/sn83025584/00517015106/1780070101/0363.pdf",
+         "title": "New-Hampshire gazette, or, State journal and general advertiser · Portsmouth, N.H. · 1780-07-01 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/nhd/batch_nhd_bondcliff_ver01/data/sn83025584/00517015106/1780070101/0364.pdf",
+         "title": "New-Hampshire gazette, or, State journal and general advertiser · Portsmouth, N.H. · 1780-07-01 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/nhd/batch_nhd_bondcliff_ver01/data/sn83025584/00517015106/1780070101/0365.pdf",
+         "title": "New-Hampshire gazette, or, State journal and general advertiser · Portsmouth, N.H. · 1780-07-01 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1781-03-01",
+       "here": true,
+       "title": "Three-year men march from Boston to West Point; Bates in Capt. Hitchcock's co., Col. Vose's 1st Mass.",
+       "text": "The New-Jersey gazette, 1781-02-28",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83025471/print/1781022801/0001.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1781-02-28 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83025471/print/1781022801/0002.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1781-02-28 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83025471/print/1781022801/0003.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1781-02-28 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn83025471/print/1781022801/0004.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1781-02-28 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1781-12-24",
+       "here": true,
+       "title": "'sick in hospital at New Windsor'",
+       "text": "The New-York gazette, and the weekly Mercury, 1781-12-24",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_dinahnuthead_ver02/data/sn83030493/print/1781122401/0001.pdf",
+         "title": "The New-York gazette, and the weekly Mercury · New-York [N.Y.] · 1781-12-24 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_dinahnuthead_ver02/data/sn83030493/print/1781122401/0002.pdf",
+         "title": "The New-York gazette, and the weekly Mercury · New-York [N.Y.] · 1781-12-24 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_dinahnuthead_ver02/data/sn83030493/print/1781122401/0003.pdf",
+         "title": "The New-York gazette, and the weekly Mercury · New-York [N.Y.] · 1781-12-24 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_dinahnuthead_ver02/data/sn83030493/print/1781122401/0004.pdf",
+         "title": "The New-York gazette, and the weekly Mercury · New-York [N.Y.] · 1781-12-24 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1782-05-15",
+       "here": true,
+       "title": "James Bates dies in the service, 'in the State of N.Y.'; Susannah 15",
+       "text": "The New-Jersey gazette, 1782-05-15",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025471/print/1782051501/0001.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1782-05-15 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025471/print/1782051501/0002.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1782-05-15 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025471/print/1782051501/0003.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1782-05-15 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bowden_ver04/data/sn83025471/print/1782051501/0004.pdf",
+         "title": "The New-Jersey gazette · Burlington [N.J.] · 1782-05-15 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1782-10-01",
+       "here": false,
+       "title": "Mary marries John Battles; the household moves to Houghton's Corner, Stoughton",
+       "text": "The Connecticut courant, and the weekly intelligencer, 1782-10-01",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn84023855/print/1782100101/0001.pdf",
+         "title": "The Connecticut courant, and the weekly intelligencer · Hartford [Conn.] · 1782-10-01 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn84023855/print/1782100101/0002.pdf",
+         "title": "The Connecticut courant, and the weekly intelligencer · Hartford [Conn.] · 1782-10-01 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn84023855/print/1782100101/0003.pdf",
+         "title": "The Connecticut courant, and the weekly intelligencer · Hartford [Conn.] · 1782-10-01 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_annegreen_ver02/data/sn84023855/print/1782100101/0004.pdf",
+         "title": "The Connecticut courant, and the weekly intelligencer · Hartford [Conn.] · 1782-10-01 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1788-06-01",
+       "here": false,
+       "title": "Susannah, 21, marries Curtis Battles, the son of the house",
+       "text": "The New-York journal, and daily patriotic register, 1788-05-31",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bureau_ver02/data/sn83030566/print/1788053101/0001.pdf",
+         "title": "The New-York journal, and daily patriotic register · New-York [N.Y.] · 1788-05-31 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bureau_ver02/data/sn83030566/print/1788053101/0002.pdf",
+         "title": "The New-York journal, and daily patriotic register · New-York [N.Y.] · 1788-05-31 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bureau_ver02/data/sn83030566/print/1788053101/0003.pdf",
+         "title": "The New-York journal, and daily patriotic register · New-York [N.Y.] · 1788-05-31 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bureau_ver02/data/sn83030566/print/1788053101/0004.pdf",
+         "title": "The New-York journal, and daily patriotic register · New-York [N.Y.] · 1788-05-31 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      },
+      {
+       "label": "1792-12-11",
+       "here": false,
+       "title": "John Battles dies",
+       "text": "Gazette of the United-States, 1792-12-12",
+       "items": [
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_himalayan_ver02/data/sn83030483/print/1792121201/0001.pdf",
+         "title": "Gazette of the United-States · New-York [N.Y.] · 1792-12-12 · p. 1 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_himalayan_ver02/data/sn83030483/print/1792121201/0002.pdf",
+         "title": "Gazette of the United-States · New-York [N.Y.] · 1792-12-12 · p. 2 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_himalayan_ver02/data/sn83030483/print/1792121201/0003.pdf",
+         "title": "Gazette of the United-States · New-York [N.Y.] · 1792-12-12 · p. 3 · Chronicling America — public domain (pre-1930 US newspapers)"
+        },
+        {
+         "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_himalayan_ver02/data/sn83030483/print/1792121201/0004.pdf",
+         "title": "Gazette of the United-States · New-York [N.Y.] · 1792-12-12 · p. 4 · Chronicling America — public domain (pre-1930 US newspapers)"
+        }
+       ]
+      }
+     ],
+     "aria": "Newspaper pages fetched for the family’s dates"
+    },
+    {
+     "type": "note",
+     "text": "loc_assets.csv · four pages for each of the family’s dates · Chronicling America, public domain",
+     "style": "src"
+    },
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "tagline",
+       "id": "abigail",
+       "text": "",
+       "size": "s"
+      },
+      {
+       "type": "quote",
+       "text": "My Fathers family flying",
+       "who": "Abigail Adams to John Adams, 24 May 1775, after the Grape Island alarm",
+       "by": "abigail",
+       "verify": true
+      }
+     ],
+     "align": "start"
+    }
+   ],
+   "width": "wide"
+  },
+  {
+   "head": null,
+   "people": [
+    "susannah",
+    "james"
+   ],
+   "events": [
+    "1782-05-15",
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "statement",
+     "top": "This is a button",
+     "bottom": [
+      "my father James Bates",
+      "died in the army"
+     ],
+     "bottomHer": true,
+     "bottomCrop": "diedInTheArmy",
+     "core": {
+      "type": "stack",
+      "blocks": [
+       {
+        "type": "pics",
+        "items": [
+         {
+          "id": "button",
+          "h": 0.24,
+          "round": true
+         }
+        ]
+       },
+       {
+        "type": "blank",
+        "text": "No."
+       }
+      ]
+     }
+    }
+   ],
+   "kind": "bare"
+  },
+  {
+   "head": "A coat.",
+   "people": [
+    "susannah",
+    "james"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0.1,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "pics",
+       "items": [
+        {
+         "id": "buttons-186",
+         "h": 0.6
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "quote",
+         "text": "She remembers the buttons on his clothes were stamp’d the No. of the Regt.",
+         "who": "Susannah, 1837",
+         "by": "susannah",
+         "crop": "buttons"
+        }
+       ],
+       "width": "narrow"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "West Point.",
+   "people": [
+    "james",
+    "mary"
+   ],
+   "events": [
+    "1782-05-15",
+    "1781-12-24"
+   ],
+   "places": [
+    "westPoint"
+   ],
+   "drop": 0.4,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "westpoint",
+       "h": 0.16,
+       "round": true
+      }
+     ]
+    },
+    {
+     "type": "quote",
+     "text": "cannot state the place where her said husband died",
+     "who": "Mary, 1837",
+     "by": "mary",
+     "crop": "cannotState"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "What the file never says.",
+   "people": [
+    "james",
+    "mary"
+   ],
+   "events": [
+    "1782-05-15"
+   ],
+   "places": [],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "where he died · of what · where he lies · who told Mary"
+    }
+   ],
+   "width": "narrow",
+   "margin": "Except Gardner, who puts it at West Point (pp.26–27), and Mary, who “cannot state the place” but “was informed of the fact by Genl. Lincoln’s post” (p.3)."
+  },
+  {
+   "head": "May 1782.",
+   "people": [
+    "james"
+   ],
+   "events": [
+    "1782-05-15"
+   ],
+   "places": [],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "scene",
+     "kind": "newspaper",
+     "title": "THE · · · GAZETTE",
+     "sub": "May 1782"
+    },
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "gazette-1782-05-15",
+       "h": 0.8,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "The New-Jersey Gazette, Wednesday, May 15, 1782: the week he was dying, or already dead. [V: Chronicling America]"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "a newspaper page from the week he died · scene to find"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "8 fathers.",
+   "people": [
+    "james"
+   ],
+   "events": [
+    "1782-05-15"
+   ],
+   "places": [],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "squares",
+     "rows": [
+      {
+       "label": "",
+       "items": [
+        {
+         "title": "Susannah — “my father James Bates died in the army” (W.25,345 p. 13)",
+         "page": "53808624-p13",
+         "hers": true
+        },
+        {
+         "title": "Betsey Curtis of Sheffield, Mass. · W 15143",
+         "url": "https://catalog.archives.gov/id/144258764?objectPage=9"
+        },
+        {
+         "title": "a daughter of George Sumner, Conn. · R 10311",
+         "url": "https://catalog.archives.gov/id/144285674?objectPage=5"
+        },
+        {
+         "title": "the widow in Randolph Lucas’s file, N.C. · W 8265",
+         "url": "https://catalog.archives.gov/id/196217937?objectPage=20"
+        },
+        {
+         "title": "Rebecca Smith, widow of David Smith, S.C. · W 6082",
+         "url": "https://catalog.archives.gov/id/196652298?objectPage=14"
+        },
+        {
+         "title": "the widow of John Casselman, N.Y. · W 18944",
+         "url": "https://catalog.archives.gov/id/54175353?objectPage=3"
+        },
+        {
+         "title": "Mrs. Hastings, a witness in Samuel Corless’s file, N.H. · W 23868",
+         "url": "https://catalog.archives.gov/id/54301995?objectPage=64"
+        },
+        {
+         "title": "Sally Robert, daughter of Thomas Faulkner, Conn. · R 3467",
+         "url": "https://catalog.archives.gov/id/54548916?objectPage=19"
+        },
+        {
+         "title": "the widow of John Hart, S.C., daughter of Gen. James Screven · W 3805",
+         "url": "https://catalog.archives.gov/id/54810429?objectPage=11"
+        }
+       ]
+      }
+     ],
+     "big": true,
+     "hint": "point at a square for her name; click for the page"
+    },
+    {
+     "type": "note",
+     "text": "other daughters whose fathers died in the service, found by the same search run again on 8 Dec 2026: 239 pages in 216 files say a father died in the war; these are the eight where a woman is speaking, read from the OCR and not yet from the pages. [U: EIGHT_FATHERS, daughters.csv — verdicts to fill] Her own page is not among the hits: the OCR of W.25,345 p. 13 does not carry the words; Curtis’s page does. [V: W.17245 p.7]"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "W 15143",
+       "t": "Betsey Curtis of Sheffield, Mass.",
+       "s": "“my father’s name was Thomas Stephenson who died as I have been informed during the Revolutionary War when I was an infant” — Thomas Stephenson, Conn., p. 9",
+       "url": "https://catalog.archives.gov/id/144258764?objectPage=9"
+      },
+      {
+       "k": "R 10311",
+       "t": "a daughter of George Sumner, Conn.",
+       "s": "“her father George Sumner served in the War about the same time and died in the service” — p. 5",
+       "url": "https://catalog.archives.gov/id/144285674?objectPage=5"
+      },
+      {
+       "k": "W 8265",
+       "t": "the widow in Randolph Lucas’s file, N.C.",
+       "s": "“her father was killed in ‘one of the last battles of the war’, and … she was then about one year old” — p. 20",
+       "url": "https://catalog.archives.gov/id/196217937?objectPage=20"
+      },
+      {
+       "k": "W 6082",
+       "t": "Rebecca Smith, widow of David Smith, S.C.",
+       "s": "“my Father was killed in the Revolutionary war & soon after Smith married my sister” — pp. 14, 35, 43",
+       "url": "https://catalog.archives.gov/id/196652298?objectPage=14"
+      },
+      {
+       "k": "W 18944",
+       "t": "the widow of John Casselman, N.Y.",
+       "s": "“her father’s name was Jacob Lepper & he was a soldier in the said army & was killed at the battle at Oriskany when she was about twelve years of age” — p. 3",
+       "url": "https://catalog.archives.gov/id/54175353?objectPage=3"
+      },
+      {
+       "k": "W 23868",
+       "t": "Mrs. Hastings, a witness in Samuel Corless’s file, N.H.",
+       "s": "“her Father died in the revolutionary war and … she was left an orphan child at the age of thirteen” — p. 64",
+       "url": "https://catalog.archives.gov/id/54301995?objectPage=64"
+      },
+      {
+       "k": "R 3467",
+       "t": "Sally Robert, daughter of Thomas Faulkner, Conn.",
+       "s": "“her father Thomas Faulkner being killed or died in the Revolutionary war” — p. 19",
+       "url": "https://catalog.archives.gov/id/54548916?objectPage=19"
+      },
+      {
+       "k": "W 3805",
+       "t": "the widow of John Hart, S.C., daughter of Gen. James Screven",
+       "s": "“her father Gen James Screven fell in battle in the same revolution” — p. 11",
+       "url": "https://catalog.archives.gov/id/54810429?objectPage=11"
+      },
+      {
+       "k": "R 3958",
+       "t": "Lonena Phelps, youngest daughter of Aaron Gaylord, Conn.",
+       "s": "seven years old at the Wyoming Massacre; the page matched, but the sentence does not say he died — p. 9 [?]",
+       "url": "https://catalog.archives.gov/id/54654767?objectPage=9"
+      },
+      {
+       "k": "W 17245",
+       "t": "Susannah, by her husband",
+       "s": "“James Bates the father of my wife, died in the service while a soldier” — Curtis, p. 7 [V]; her own line is on W.25,345 p. 13, which the OCR the search reads does not carry",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=7",
+       "her": true
+      }
+     ]
+    }
+   ],
+   "margin": "Also in the hits: at least a dozen sons, and two children whose fathers died in the service in the War of 1812, not the Revolution. [U: read from the OCR]"
+  },
+  {
+   "head": "0.",
+   "people": [
+    "james",
+    "hingham"
+   ],
+   "events": [
+    "1775-06-17"
+   ],
+   "places": [],
+   "drop": 0.5,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "Hingham files on Bunker Hill"
+    },
+    {
+     "type": "note",
+     "text": "3,985 others do",
+     "style": "bold"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "Only him.",
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.18,
+   "blocks": [
+    {
+     "type": "img",
+     "src": "charts/only-him-stoughton.svg",
+     "alt": "The men the pension files place in Stoughton, by birth: 42 of them; her generation in red",
+     "w": 560
+    },
+    {
+     "type": "note",
+     "text": "only_him_stoughton.svg, recoloured: her generation in red",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "Not a record.",
+   "people": [
+    "james"
+   ],
+   "events": [
+    "1775-06-17"
+   ],
+   "places": [],
+   "drop": 0.36,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "bunker-hill-143",
+       "h": 0.28
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "paras": [
+      "a lithograph of 1850, not a record. [U: “Lith. & Pub. by N. Currier, 2 Spruce St. N.Y.” on the sheet; the year to confirm]"
+     ],
+     "size": "cap"
+    }
+   ]
+  },
+  {
+   "head": "The war in pictures.",
+   "people": [
+    "james"
+   ],
+   "events": [
+    "1775-04-19",
+    "1775-06-17"
+   ],
+   "places": [
+    "lexington",
+    "boston"
+   ],
+   "drop": 0.12,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "lexington",
+       "h": 0.22,
+       "w": 0.3,
+       "n": "V"
+      },
+      {
+       "id": "bunker-hill",
+       "h": 0.22,
+       "w": 0.3,
+       "n": "VI"
+      },
+      {
+       "id": "warren-bridge",
+       "h": 0.22,
+       "w": 0.3,
+       "n": "VII"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "The Bunker Hill Monument, 17 June 1843: the nation remembered the battle in granite; her father was a line on a card."
+    }
+   ]
+  },
+  {
+   "head": null,
+   "people": [
+    "mary",
+    "susannah",
+    "parish"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.1,
+   "blocks": [
+    {
+     "type": "statement",
+     "top": "These are two oaths",
+     "bottom": [
+      "mother and daughter"
+     ],
+     "bottomTone": "feel",
+     "core": {
+      "type": "row",
+      "blocks": [
+       {
+        "type": "stack",
+        "blocks": [
+         {
+          "type": "ink",
+          "crop": "maryMark",
+          "w": 120
+         },
+         {
+          "type": "stats",
+          "items": [
+           {
+            "n": "95",
+            "label": "Mary",
+            "crop": "ninetyFive"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "type": "stack",
+        "blocks": [
+         {
+          "type": "ink",
+          "crop": "mark1837",
+          "w": 130,
+          "her": true
+         },
+         {
+          "type": "stats",
+          "items": [
+           {
+            "n": "70",
+            "label": "Susannah",
+            "her": true,
+            "crop": "verily"
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "align": "end"
+     }
+    }
+   ],
+   "kind": "bare"
+  },
+  {
+   "head": "Her deposition.",
+   "people": [
+    "susannah",
+    "james",
+    "mary",
+    "parish"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53915702-p06",
+       "h": 0.92,
+       "crop": "buttons",
+       "text": "She remembers the buttons on his clothes were stamp’d the No. of the Regt.",
+       "who": "Susannah, 1837"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "quote",
+         "text": "She remembers the buttons on his clothes were stamp’d the No. of the Regt.",
+         "who": "Susannah, 1837, of her father",
+         "by": "susannah",
+         "crop": "buttons",
+         "her": true
+        },
+        {
+         "type": "kicker",
+         "text": "the detail"
+        },
+        {
+         "type": "quote",
+         "text": "I am in my seventy first year as I verily believe",
+         "who": "Susannah, 1837",
+         "by": "susannah",
+         "crop": "verily"
+        }
+       ],
+       "width": "medium"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,652 @@
+{
+ "id": "S3",
+ "panels": [
+  {
+   "head": "What their house might have looked like",
+   "people": [
+    "mary",
+    "john",
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1782-10-01"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.0,
+   "blocks": [
+    {
+     "type": "iframe",
+     "src": "https://www.youtube.com/embed/tKk13yyUr8U?start=0&end=180&rel=0",
+     "w": 560,
+     "h": 315,
+     "title": "A Look Inside the Capen-Reynolds Farm House, Stoughton Media Access Corporation (YouTube)"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "A farmhouse of the same town from the same period, standing in for what theirs would have looked like. [U] The Capen-Reynolds farmhouse, Stoughton, Massachusetts, filmed by Stoughton Media Access Corporation. [V: the video]"
+     ],
+     "size": "cap"
+    }
+   ]
+  },
+  {
+   "head": "Two broken households, one roof.",
+   "people": [
+    "james",
+    "mary",
+    "susannah",
+    "john",
+    "curtis"
+   ],
+   "events": [
+    "1782-10-01"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "pics",
+       "items": [
+        {
+         "id": "two-households-349",
+         "h": 0.6
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "matrix",
+         "cols": [
+          "1764–75",
+          "1775–82",
+          "1782–88",
+          "1788–92",
+          "1792–"
+         ],
+         "values": [
+          "Bates house",
+          "the army",
+          "Battles house",
+          "gone"
+         ],
+         "tones": {
+          "Bates house": "record",
+          "the army": "loss",
+          "Battles house": "home",
+          "gone": "none"
+         },
+         "rows": [
+          {
+           "label": "James",
+           "id": "james",
+           "hers": false,
+           "cells": [
+            {
+             "value": "Bates house",
+             "title": "James, 1764–75: Bates house · W.17245: married 16 Jun 1764, Weymouth"
+            },
+            {
+             "value": "the army",
+             "title": "James, 1775–82: the army · W.17245: Lexington, Bunker Hill, Saratoga, Vose's regt"
+            },
+            {
+             "value": "gone",
+             "title": "James, 1782–88: gone · W.17245: died in service, May/Jun 1782"
+            },
+            {
+             "value": "gone",
+             "title": "James, 1788–92: gone · "
+            },
+            {
+             "value": "gone",
+             "title": "James, 1792–: gone · "
+            }
+           ]
+          },
+          {
+           "label": "Mary",
+           "id": "mary",
+           "hers": false,
+           "cells": [
+            {
+             "value": "Bates house",
+             "title": "Mary, 1764–75: Bates house · W.17245"
+            },
+            {
+             "value": "Bates house",
+             "title": "Mary, 1775–82: Bates house · W.17245: at home, Weymouth/Hingham"
+            },
+            {
+             "value": "Battles house",
+             "title": "Mary, 1782–88: Battles house · W.17245: married John Battles 1782"
+            },
+            {
+             "value": "Battles house",
+             "title": "Mary, 1788–92: Battles house · W.17245"
+            },
+            {
+             "value": "Battles house",
+             "title": "Mary, 1792–: Battles house · W.17245: widow again, Dec 1792; 'constantly resided in my family'"
+            }
+           ]
+          },
+          {
+           "label": "Susannah",
+           "id": "susannah",
+           "hers": true,
+           "cells": [
+            {
+             "value": "Bates house",
+             "title": "Susannah, 1764–75: Bates house · born 4 Oct 1766"
+            },
+            {
+             "value": "Bates house",
+             "title": "Susannah, 1775–82: Bates house · W.25,345 p.12: 'lived in the edge of Hingham during said war'"
+            },
+            {
+             "value": "Battles house",
+             "title": "Susannah, 1782–88: Battles house · W.17245: with her mother"
+            },
+            {
+             "value": "Battles house",
+             "title": "Susannah, 1788–92: Battles house · W.17245: married Curtis Battles 1788"
+            },
+            {
+             "value": "Battles house",
+             "title": "Susannah, 1792–: Battles house · W.17245: 'lived with her mother seventy years'"
+            }
+           ]
+          },
+          {
+           "label": "John",
+           "id": "john",
+           "hers": false,
+           "cells": [
+            {
+             "value": "Battles house",
+             "title": "John, 1764–75: Battles house · Stoughton; first wife (name unknown)"
+            },
+            {
+             "value": "Battles house",
+             "title": "John, 1775–82: Battles house · "
+            },
+            {
+             "value": "Battles house",
+             "title": "John, 1782–88: Battles house · W.17245: married Mary 1782"
+            },
+            {
+             "value": "Battles house",
+             "title": "John, 1788–92: Battles house · "
+            },
+            {
+             "value": "gone",
+             "title": "John, 1792–: gone · W.17245: died 11/14 Dec 1792"
+            }
+           ]
+          },
+          {
+           "label": "Curtis",
+           "id": "curtis",
+           "hers": false,
+           "cells": [
+            {
+             "value": "Battles house",
+             "title": "Curtis, 1764–75: Battles house · son of John; birth year to find"
+            },
+            {
+             "value": "Battles house",
+             "title": "Curtis, 1775–82: Battles house · "
+            },
+            {
+             "value": "Battles house",
+             "title": "Curtis, 1782–88: Battles house · W.17245: 'I resided with my Father'"
+            },
+            {
+             "value": "Battles house",
+             "title": "Curtis, 1788–92: Battles house · married Susannah 1788"
+            },
+            {
+             "value": "Battles house",
+             "title": "Curtis, 1792–: Battles house · "
+            }
+           ]
+          }
+         ],
+         "aria": "Who lived under which roof, 1764–1792: five people, five periods; the two broken families flow into one house"
+        },
+        {
+         "type": "row",
+         "blocks": [
+          {
+           "type": "pics",
+           "items": [
+            {
+             "id": "saltbox",
+             "h": 0.13,
+             "round": true
+            }
+           ]
+          },
+          {
+           "type": "note",
+           "text": "the Battles house at Stoughton Corner: no plate exists; a stand-in"
+          }
+         ],
+         "align": "center"
+        }
+       ]
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "Two husbands.",
+   "people": [
+    "mary",
+    "james",
+    "john"
+   ],
+   "events": [
+    "1764-06-16",
+    "1782-05-15",
+    "1782-10-01",
+    "1792-12-14"
+   ],
+   "places": [],
+   "drop": 0.42,
+   "blocks": [
+    {
+     "type": "timeline",
+     "from": 1762,
+     "to": 1796,
+     "w": 300,
+     "axis": false,
+     "rows": [
+      {
+       "label": "James Bates",
+       "glyph": "button",
+       "from": 1764.46,
+       "to": 1782.37,
+       "startLabel": "1764",
+       "tone": "loss"
+      },
+      {
+       "label": "John Battles",
+       "glyph": "roof",
+       "from": 1782.75,
+       "to": 1792.95,
+       "endLabel": "1792",
+       "tone": "home"
+      }
+     ],
+     "markers": [
+      {
+       "at": 1782.5,
+       "label": "1782"
+      }
+     ]
+    },
+    {
+     "type": "quote",
+     "text": "afterwards married John Battles in the year 1782 with whom she lived about ten years",
+     "who": "Mary, 1837",
+     "by": "mary",
+     "page": "53915702-p04"
+    },
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "john-battles-stone",
+       "h": 0.6
+      },
+      {
+       "id": "john-battles-stone-wide",
+       "h": 0.4
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "John Battles's stone at East Stoughton, now Avon: In Memory of Mr John Battles who died Dec 14th 179-, in his 7-th year; the last figures worn. [V: Find a Grave 70193254] Born 4 February 1716, he was seventy-five. [V: Find a Grave; U: the stone's last figure]"
+     ]
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "Step-family relations in the Revolutionary War pension files.",
+   "people": [
+    "mary",
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "img",
+         "src": "remake/charts/q2_1_hero_former_widow.webp",
+         "alt": "10 % of widows’ files (W and R, n = 36,387) are former widows; one square in a hundred",
+         "w": 420
+        },
+        {
+         "type": "img",
+         "src": "remake/charts/q2_5_numbers.webp",
+         "alt": "10 % of widows’ files are former widows · 896 files say father- or mother-in-law · 488 say step-brother, -sister, -father, -mother · 86 say ‘my mother married’ · 7 say both: read these",
+         "w": 420
+        },
+        {
+         "type": "note",
+         "text": "q2_1, q2_5: placed as drawn, recoloured (their tables did not travel with them)",
+         "style": "src"
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "bars",
+         "title": "% of widows’ files that are former widows",
+         "max": 0.16,
+         "percent": true,
+         "labelWidth": 110,
+         "rightWidth": 100,
+         "w": 420,
+         "rows": [
+          {
+           "label": "Navy",
+           "value": 0.1524390243902439,
+           "right": "15.2% · n 164",
+           "hers": false
+          },
+          {
+           "label": "New Hampshire",
+           "value": 0.1360544217687075,
+           "right": "13.6% · n 1,911",
+           "hers": false
+          },
+          {
+           "label": "Massachusetts",
+           "value": 0.13338676436913213,
+           "right": "13.3% · n 8,734",
+           "hers": true
+          },
+          {
+           "label": "Connecticut",
+           "value": 0.12677337213532194,
+           "right": "12.7% · n 5,498",
+           "hers": false
+          },
+          {
+           "label": "Rhode Island",
+           "value": 0.125948406676783,
+           "right": "12.6% · n 1,318",
+           "hers": false
+          },
+          {
+           "label": "Vermont",
+           "value": 0.11961722488038277,
+           "right": "12.0% · n 418",
+           "hers": true
+          },
+          {
+           "label": "New York",
+           "value": 0.1112331776984345,
+           "right": "11.1% · n 3,641",
+           "hers": false
+          },
+          {
+           "label": "Maryland",
+           "value": 0.09758551307847083,
+           "right": "9.8% · n 994",
+           "hers": false
+          },
+          {
+           "label": "South Carolina",
+           "value": 0.08994197292069632,
+           "right": "9.0% · n 1,034",
+           "hers": false
+          },
+          {
+           "label": "New Jersey",
+           "value": 0.08911973756150902,
+           "right": "8.9% · n 1,829",
+           "hers": false
+          },
+          {
+           "label": "Virginia",
+           "value": 0.07285622179239201,
+           "right": "7.3% · n 4,653",
+           "hers": false
+          },
+          {
+           "label": "Pennsylvania",
+           "value": 0.05823693657758277,
+           "right": "5.8% · n 2,507",
+           "hers": false
+          },
+          {
+           "label": "Georgia",
+           "value": 0.05092592592592592,
+           "right": "5.1% · n 216",
+           "hers": false
+          },
+          {
+           "label": "North Carolina",
+           "value": 0.047942876572594356,
+           "right": "4.8% · n 2,941",
+           "hers": false
+          },
+          {
+           "label": "Delaware",
+           "value": 0.009009009009009009,
+           "right": "0.9% · n 111",
+           "hers": false
+          }
+         ]
+        },
+        {
+         "type": "bars",
+         "title": "per 1,000 files",
+         "max": 17,
+         "labelWidth": 150,
+         "rightWidth": 30,
+         "w": 420,
+         "series": [
+          [
+           "everyone",
+           "every file",
+           "context"
+          ],
+          [
+           "mass",
+           "served Massachusetts",
+           "ink"
+          ],
+          [
+           "vermont",
+           "resided in Vermont",
+           "her"
+          ]
+         ],
+         "rows": [
+          {
+           "label": "“father- / mother-in-law”",
+           "values": {
+            "everyone": 11.378500222236333,
+            "mass": 8.090429194399817,
+            "vermont": 15.76275714667379
+           }
+          },
+          {
+           "label": "“step-brother, -sister …”",
+           "values": {
+            "everyone": 6.19721887103943,
+            "mass": 3.614872618774386,
+            "vermont": 6.411969008816457
+           }
+          },
+          {
+           "label": "“my mother married”",
+           "values": {
+            "everyone": 1.0921328338307192,
+            "mass": 1.7213679137020885,
+            "vermont": 3.2059845044082285
+           }
+          }
+         ]
+        },
+        {
+         "type": "note",
+         "text": "q2_2 and r2_former, one table · q2_3 · rebuilt from their CSVs",
+         "style": "src"
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "img",
+         "src": "remake/charts/q2_4_small_multiples_step.webp",
+         "alt": "Step-family words per 1,000 files by state of residence: in-law, step-, mother married; Massachusetts and Vermont highlighted",
+         "w": 460
+        },
+        {
+         "type": "kicker",
+         "text": "Read these"
+        },
+        {
+         "type": "list",
+         "style": "rows",
+         "items": [
+          {
+           "k": "W 24265",
+           "t": "Ephraim Garvin, N.H. War Of 1812",
+           "s": "168 pp · 1777–1886 · resided Vermont",
+           "url": "https://catalog.archives.gov/id/54645774"
+          },
+          {
+           "k": "W 4996",
+           "t": "William T Hughlett, N.C.",
+           "s": "156 pp · 1784–1882 · resided Kentucky",
+           "url": "https://catalog.archives.gov/id/54954576"
+          },
+          {
+           "k": "W 17422",
+           "t": "Caleb Lewis, Rhode Island",
+           "s": "131 pp · 1831–1837 · resided Rhode Island · former widow",
+           "url": "https://catalog.archives.gov/id/196179302"
+          },
+          {
+           "k": "B. L. Wt.",
+           "t": "Samuel Fisk, Mass.",
+           "s": "37 pp · 1832 · resided Massachusetts",
+           "url": "https://catalog.archives.gov/id/54571332"
+          },
+          {
+           "k": "W 22654",
+           "t": "Uriel Wilbur, R.I.",
+           "s": "59 pp · 1822–1836 · resided Rhode Island",
+           "url": "https://catalog.archives.gov/id/111705900"
+          },
+          {
+           "k": "W 20016",
+           "t": "John Patch, Massachusetts",
+           "s": "66 pp · 1813–1853 · resided Vermont · former widow",
+           "url": "https://catalog.archives.gov/id/196355762"
+          },
+          {
+           "k": "W 20575",
+           "t": "James Allen, R.I.",
+           "s": "58 pp · 1836–1838 · resided Rhode Island · former widow",
+           "url": "https://catalog.archives.gov/id/53803988"
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "align": "start"
+    }
+   ],
+   "margin": "q2_2 and r2_former are the same table, drawn once; the step-family words are counted per file, not per family, and not yet read by eye."
+  },
+  {
+   "head": "Had she known him before?",
+   "people": [
+    "hannah",
+    "mary",
+    "john",
+    "curtis"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "text",
+     "paras": [
+      "WikiTree gives John Battles’s first wife as Hannah Curtis (1730–1784), and Hannah’s mother as Hannah Hayward of Braintree (1710–1749). [U]",
+      "Mary was a Hayward of Weymouth. [V]",
+      "Braintree and Weymouth share a border. If the two Hayward lines are one family, then Mary married into a house whose late mistress was her kin, and must have known John in some aspects beforehand. [U]",
+      "One record (Chamberlain’s *Weymouth* genealogies, in TOWN_BOOKS) would make this verified. [U]"
+     ],
+     "size": "cap"
+    }
+   ],
+   "width": "medium",
+   "margin": "But the tree has Hannah Curtis dying in June 1784, two years after Mary says she married John. One of the two dates is wrong. If the tree is right, this is not a widower’s house in 1782 at all."
+  },
+  {
+   "head": "The peace.",
+   "people": [],
+   "events": [],
+   "places": [],
+   "drop": 0.14,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "peace-314",
+       "h": 0.62
+      },
+      {
+       "id": "peace-316",
+       "h": 0.38
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "the peace coming up the river"
+    }
+   ]
+  }
+ ]
+}

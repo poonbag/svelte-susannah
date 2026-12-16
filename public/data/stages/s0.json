@@ -1,0 +1,131 @@
+{
+ "id": "S0",
+ "panels": [
+  {
+   "head": "The page.",
+   "people": [
+    "james",
+    "mary"
+   ],
+   "events": [
+    "1764-06-16"
+   ],
+   "places": [
+    "hingham",
+    "weymouth"
+   ],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53915702-p05",
+       "h": 0.92,
+       "text": "A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "kicker",
+         "text": "The transcription"
+        },
+        {
+         "type": "text",
+         "paras": [
+          "Commonwealth of Massachusetts · Town of Hingham in the County of Plymouth.",
+          "“A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth June sixteenth, seventeen hundred and sixty four.”",
+          "The above is a true copy from the records of Purposes of Marriages in the town of Hingham aforesaid, now in my custody, ==with the exception of the date==, which is expressed on the record in fair, legible figures, as follows: June 16 1764.",
+          "Attest, James S. Lewis, Clerk of the Town of Hingham. … Sworn before me, October 30th 1837, Solomon Lincoln, Justice of the Peace for said County of Plymouth. [V: W.17245 p.5]"
+         ],
+         "size": "cap"
+        },
+        {
+         "type": "ref",
+         "text": "the clerk’s certified copy of the intention, not the marriage record, which could not be found",
+         "page": "53915702-p05"
+        },
+        {
+         "type": "text",
+         "paras": [
+          "Mary was twenty-two “in the summer of 1764” and married at Weymouth (her declaration, p.3). [V]",
+          "The justice, Solomon Lincoln, is the Solomon Lincoln who published *History of the Town of Hingham* in 1827 — the town’s historian witnessing the town’s paper. [U: check: same man, b. 1804]"
+         ],
+         "size": "cap"
+        }
+       ],
+       "width": "wide"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "1764",
+   "people": [
+    "james",
+    "mary",
+    "susannah"
+   ],
+   "events": [
+    "1764-06-16"
+   ],
+   "places": [
+    "hingham",
+    "weymouth"
+   ],
+   "drop": 0.14,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth",
+     "who": "entered 16 June 1764",
+     "by": "james",
+     "crop": "purpose"
+    },
+    {
+     "type": "note",
+     "text": "James m. Mary, at Hingham"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "Hingham, 1764.",
+   "people": [
+    "james",
+    "mary"
+   ],
+   "events": [],
+   "places": [
+    "hingham"
+   ],
+   "drop": 0.4,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "old-ship",
+       "h": 0.23,
+       "w": 0.3,
+       "n": "IV"
+      },
+      {
+       "id": "old-ship-interior",
+       "h": 0.23,
+       "w": 0.3
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "the Old Ship meeting house; Susannah was born in 1766"
+    }
+   ]
+  }
+ ]
+}

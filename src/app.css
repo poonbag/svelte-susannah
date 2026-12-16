@@ -1,0 +1,264 @@
+
+.her-mark {
+  /* ✚ light theme (16 Dec) · Newtown Tobacconist */
+  /* ── the room and the light: a painted wall in daylight, a dark sign board, coral letters, violet bulbs ── */
+  --paper: #eaf0ed; /* the pale green-grey of the painted wall: everything sits on it */
+  --paper-hi: #f6f8f7; /* a panel, lifted off the wall: the white of the air-conditioner box */
+  --paper-lo: #d7e0dc; /* a shade darker: hover, wells */
+  --ink: #1b2429; /* the main text: the black-green of the sign board */
+  --ink-2: #36444c; /* softer text */
+  --ink-3: #5a686e; /* captions, small labels */
+  --ink-4: #87959a; /* the faintest marks */
+  --line: rgba(27, 36, 41, 0.16); /* hairlines and borders */
+  --on-light: #1b2429; /* text on a light swatch (a pale stage colour, the lavender highlight) */
+  --on-dark: #f6f8f7; /* text on a dark swatch */
+  --oxblood: #232c32; /* the sign board: the band along a stage's foot (its words are light, see Stage .key) */
+
+  /* ── her colour: the coral of the sign's letters, deepened to read on the wall. Only for her ── */
+  --her: #b94a4b;
+  --her-soft: rgba(185, 74, 75, 0.14);
+
+  /* ── the four feelings: what a moment did to her (rules, bars, halos) ── */
+  --loss: #8a5363; /* mauve, the shadowed side of the letters: the war, a death */
+  --love: #6e64c2; /* the violet bulbs: 1788, the boy in the house */
+  --home: #4e7a6e; /* the green of the wall, deepened: a house, a beginning */
+  --record: #3f6e8c; /* the blue-grey of the window glass: the record, the oaths, the other files */
+  --look: #a79edb; /* the lit bulbs: only for "look here" highlights, never for text */
+  --look-soft: rgba(167, 158, 219, 0.42); /* the same, see-through: a highlighter under dark text */
+  --look-ink: #574ea6; /* the bulbs' violet, dark enough to read: "look here" when it has to be words */
+  --context: #7b8789; /* the grey of the bars: everything else */
+  --feel: var(--her); /* the current stage's feeling (the Stage screen sets it) */
+
+  /* ── the ring's own colours: one per stage of her life (only the ring uses these) ── */
+  --ring-wash: #bfcbc6;
+  --ring-teal: #86a39e;
+  --ring-cobalt: #5a66ae;
+  --ring-ceiling: #e6a79d;
+  --ring-octagon: #b24c58;
+  --ring-warmgrey: #aeb9ba;
+  --ring-hedge: #4c6c66;
+  --ring-ink: #2c3843;
+  --ring-lemon: #e8857a;
+  --ring-band: #59626a;
+  --ring-scribble: #a29ed2;
+  --ring-floor: #efc9c0;
+
+  /* ── pictures on the light ── */
+  --ink-blend: multiply; /* how a line of handwriting sits on the wall (it was screen on the dark) */
+  --photo: grayscale(1) sepia(0.2) hue-rotate(115deg) saturate(0.55) contrast(1.04); /* photos and scans: cool and grey-green, like the street in the photo */
+  --ink-light: grayscale(1) contrast(1.5) brightness(1.08); /* a line of handwriting: the ink stays dark, its paper goes white (with --ink-blend, the white disappears into the wall) */
+  --chart-light: none; /* charts are drawn dark-on-light, so on the light theme they stay as drawn */
+
+  /* ── the textures: the fish-scale wallpaper, and the leaf-and-sunburst frieze ── */
+  --scales: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='16'%3E%3Cg fill='none' stroke='%231b2429' stroke-opacity='.07' stroke-width='1.1'%3E%3Cpath d='M0 16a14 14 0 0 1 28 0'/%3E%3Cpath d='M-14 8a14 14 0 0 1 28 0M14 8a14 14 0 0 1 28 0'/%3E%3C/g%3E%3C/svg%3E");
+  --frieze: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14'%3E%3Cpath d='M4 14a10 10 0 0 1 20 0z' fill='%23b94a4b' fill-opacity='.75'/%3E%3Cpath d='M8 14a6 6 0 0 1 12 0z' fill='%23e8857a' fill-opacity='.85'/%3E%3Cpath d='M14 14V5M14 14L7.5 7.5M14 14l6.5-6.5' stroke='%23232c32' stroke-width='1.2'/%3E%3Cpath d='M32 12q10-1 19-9' fill='none' stroke='%236f8f84' stroke-opacity='.75'/%3E%3Cg fill='%236f8f84' fill-opacity='.75'%3E%3Cellipse cx='37' cy='9.5' rx='3.2' ry='1.4' transform='rotate(-35 37 9.5)'/%3E%3Cellipse cx='41' cy='12.6' rx='3.2' ry='1.4' transform='rotate(18 41 12.6)'/%3E%3Cellipse cx='44.5' cy='5.5' rx='3.2' ry='1.4' transform='rotate(-55 44.5 5.5)'/%3E%3Cellipse cx='48.5' cy='9' rx='3.2' ry='1.4' transform='rotate(12 48.5 9)'/%3E%3C/g%3E%3C/svg%3E");
+
+  /* ── the verification marks: V a page says it · U a tree or an inference · F invented ── */
+  --mark-v: var(--record);
+  --mark-u: var(--ink-3);
+  --mark-f: var(--love);
+
+  /* ── the two typefaces (loaded from Google Fonts in index.html / the Webflow embed) ── */
+  --display: 'Instrument Serif', 'Times New Roman', serif; /* ✚ 17 Dec: heads and numbers, in Instrument Serif as on aubreynaur.dev (it has one weight) */
+  --serif: 'EB Garamond', 'Garamond', 'Times New Roman', serif; /* everything you read */
+
+  /* ── sizes: the design was drawn on a 1920 × 1200 canvas. --k is one pixel of that canvas,
+        shrunk to fit your window (whichever of width or height runs out first). Each size is
+        "N canvas pixels, but never smaller than X" so it stays readable on a phone. ── */
+  --k: min(calc(100vw / 1920), calc(100vh / 1200));
+  --t-chip: max(11.5px, calc(22 * var(--k))); /* the smallest: chips, stamps */
+  --t-label: max(12.5px, calc(26 * var(--k))); /* labels, keys, tags */
+  --t-cap: max(13.5px, calc(28 * var(--k))); /* captions */
+  --t-body: max(15px, calc(32 * var(--k))); /* text and quotations */
+  --t-head: max(19px, calc(46 * var(--k))); /* the head of a thing */
+  --t-head-s: max(16px, calc(34 * var(--k))); /* a worded head on a small thing */
+  --t-slot: max(20px, calc(44 * var(--k))); /* a stage's one big line */
+  --t-brand: max(22px, calc(40 * var(--k))); /* a stage's big word (DADDY, MOTHER …) */
+  --t-num: max(30px, calc(62 * var(--k))); /* big numerals */
+  --bar: max(50px, calc(92 * var(--k))); /* the height of a screen's head */
+  --foot: max(34px, calc(58 * var(--k))); /* the height of the key along a stage's foot */
+
+  /* the paper's grain, drawn by the browser from a tiny SVG noise filter */
+  /* ✚ dark theme (8 Dec) · app.css */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.92' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .14 0 0 0 0 .16 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); /* dark specks, like dust on a print */
+}
+
+/* ✚ dark theme (8 Dec) · app.css */
+/* the box itself: as tall as the window, dark, its own little world. Two pools of light (the shop
+   window's warm white at the top right, the neon's red at the bottom left) over the wallpaper */
+.her-mark {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  /* ✚ dark theme (8 Dec) · app.css */
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 55% at 96% 0%, rgba(148, 142, 207, 0.16), transparent 70%), /* ✚ light theme (16 Dec) · Newtown Tobacconist: the violet bulbs */
+    radial-gradient(ellipse 60% 50% at 0% 100%, rgba(205, 126, 126, 0.14), transparent 70%), /* the coral letters */
+    var(--scales),
+    var(--paper);
+  color: var(--ink-2);
+  font-family: var(--serif);
+  font-synthesis-weight: none; /* ✚ 17 Dec: Instrument Serif has one weight; a heavy head shows it as drawn, not smeared bold */
+  /* ✚ responsive (8 Dec) · app.css */
+  font-size: var(--t-body);
+  line-height: 1.38;
+  overflow-wrap: break-word; /* a word too long for its box breaks instead of sticking out */
+  font-variation-settings: 'opsz' 18;
+  /* ✚ responsive (8 Dec) · app.css */
+  -webkit-font-smoothing: antialiased;
+}
+/* a phone or an upright tablet: the height doesn't limit anything (the screens scroll down),
+   so one canvas pixel (--k) follows the width only. A tablet gets bigger type; a phone keeps
+   the smallest sizes (the max(…px, …) floors above). */
+@media (max-width: 760px), (max-width: 1100px) and (orientation: portrait) {
+  .her-mark {
+    --k: calc(100vw / 1400);
+  }
+}
+/* the grain, laid over everything; pointer-events: none lets clicks pass through it */
+.her-mark::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  background-image: var(--grain);
+  /* ✚ dark theme (8 Dec) · app.css */
+  background-size: 220px 220px;
+  opacity: 0.07;
+}
+
+
+/* plain elements, reset */
+
+.her-mark *,
+.her-mark *::before,
+.her-mark *::after {
+  box-sizing: border-box;
+}
+.her-mark h1,
+.her-mark h2,
+.her-mark h3,
+.her-mark h4,
+.her-mark p,
+.her-mark figure,
+.her-mark blockquote,
+.her-mark ul,
+.her-mark ol {
+  margin: 0;
+}
+.her-mark h1,
+.her-mark h2,
+.her-mark h3,
+.her-mark h4 {
+  color: var(--ink);
+  font-family: var(--display);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+.her-mark img {
+  display: block;
+  max-width: none;
+}
+.her-mark button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+.her-mark a {
+  color: inherit;
+}
+.her-mark :focus-visible {
+  outline: 2px solid var(--her);
+  outline-offset: 2px;
+}
+.her-mark ::selection {
+  background: var(--her);
+  color: var(--paper);
+}
+
+
+
+
+/* ✏️ STEP 5 · CSS3 · small shared text styles */
+/*    A few looks used by many components: a caption, a small-capitals label, */
+/*    a margin note, and the lemon highlighter (==like this== in the data). */
+/* a caption, under its thing */
+.her-mark .cap {
+  font-size: var(--t-cap);
+  line-height: 1.3;
+  color: var(--ink-2);
+  text-wrap: pretty;
+}
+/* small capitals: a label over a thing */
+.her-mark .kicker {
+  font-size: var(--t-chip);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+/* where the data is messy: a note in the margin, in italics */
+.her-mark .margin {
+  font-size: var(--t-cap);
+  font-style: italic;
+  line-height: 1.32;
+  color: var(--ink-2);
+}
+/* ✚ dark theme (8 Dec) · app.css */
+/* lit: amber, like a highlighter pen, under the lower half of the words (see-through, so they stay readable) */
+.her-mark .lit {
+  background: linear-gradient(transparent 52%, var(--look-soft) 52%, var(--look-soft) 92%, transparent 92%);
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: var(--ink);
+}
+
+/* ✏️ end of CSS3 */
+
+/* ✏️ STEP 6 · CSS4 · screens come and go */
+/*    Every screen fills the whole box. The fade-in is CSS: an animation that runs */
+/*    once when a screen appears. People who ask for less motion get none (last rule). */
+.her-mark .screen {
+  position: absolute;
+  inset: 0;
+  animation: her-mark-in 420ms ease-out both;
+}
+@keyframes her-mark-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .her-mark *,
+  .her-mark *::before,
+  .her-mark *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ✚ ADDED (17 Dec): a note, shown on a right click (src/lib/tips.js puts it there) */
+.her-mark .tip {
+  position: fixed;
+  z-index: 60;
+  max-width: 26em;
+  padding: 8px 12px;
+  background: var(--paper-hi);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 18px -8px rgba(27, 36, 41, 0.35);
+  font-family: var(--serif);
+  font-size: var(--t-cap);
+  line-height: 1.3;
+  white-space: pre-line; /* a note with line breaks keeps them */
+  pointer-events: none;
+}

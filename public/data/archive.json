@@ -1,0 +1,1368 @@
+{
+ "files": {
+  "allen": {
+   "naid": "53808624",
+   "series": "W.25,345",
+   "label": "Samuel Allen · claim of his son Isaac Allen",
+   "glyph": "cartridge"
+  },
+  "bates": {
+   "naid": "53915702",
+   "series": "W.17245",
+   "label": "James Bates · claim of his widow Mary Battles",
+   "glyph": "button"
+  }
+ },
+ "pages": {
+  "53808624-p02": {
+   "key": "53808624-p02",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 2,
+   "w": 1896,
+   "h": 2953,
+   "title": "Jacket and office notes",
+   "alt": "Cover sheet of the Samuel Allen pension file with clerks’ notes.",
+   "src": "scans/53808624-p02-1400.webp",
+   "thumb": "scans/53808624-p02-480.webp",
+   "ink": "ink/53808624-p02.webp",
+   "full": null,
+   "paper": {
+    "src": "scans/53808624-p02-paper.webp",
+    "w": 1200,
+    "h": 1893
+   },
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=2"
+  },
+  "53808624-p12": {
+   "key": "53808624-p12",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 12,
+   "w": 1924,
+   "h": 2952,
+   "title": "Her deposition, first page",
+   "alt": "Handwritten first page of Susannah Battles’s 1845 deposition, beginning “I Susannah Battles of Braintree”.",
+   "src": "scans/53808624-p12-1400.webp",
+   "thumb": "scans/53808624-p12-480.webp",
+   "ink": "ink/53808624-p12.webp",
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=12"
+  },
+  "53808624-p13": {
+   "key": "53808624-p13",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 13,
+   "w": 1884,
+   "h": 2945,
+   "title": "Her deposition, second page, with her mark",
+   "alt": "Second page of the 1845 deposition, ending with “Susannah, her X mark, Battles” and the witnesses’ names.",
+   "src": "scans/53808624-p13-1400.webp",
+   "thumb": "scans/53808624-p13-480.webp",
+   "ink": "ink/53808624-p13.webp",
+   "full": null,
+   "paper": {
+    "src": "scans/53808624-p13-paper.webp",
+    "w": 1200,
+    "h": 1893
+   },
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=13"
+  },
+  "53808624-p14": {
+   "key": "53808624-p14",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 14,
+   "w": 1916,
+   "h": 2945,
+   "title": "Spear’s certificate; Merrill’s certificate",
+   "alt": "Arannah Spear’s certificate that Susannah Battles is “a person of good report for truth”, above a printed certificate from Vermont’s Secretary of State.",
+   "src": "scans/53808624-p14-1400.webp",
+   "thumb": "scans/53808624-p14-480.webp",
+   "ink": "ink/53808624-p14.webp",
+   "full": null,
+   "paper": {
+    "src": "scans/53808624-p14-paper.webp",
+    "w": 1200,
+    "h": 1877
+   },
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=14"
+  },
+  "53808624-p19": {
+   "key": "53808624-p19",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 19,
+   "w": 1896,
+   "h": 2944,
+   "title": "A page naming the Spears",
+   "alt": "Handwritten page from the Samuel Allen file.",
+   "src": "scans/53808624-p19-1400.webp",
+   "thumb": "scans/53808624-p19-480.webp",
+   "ink": null,
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=19"
+  },
+  "53808624-p20": {
+   "key": "53808624-p20",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 20,
+   "w": 1896,
+   "h": 2943,
+   "title": "A page naming the Spears",
+   "alt": "Handwritten page from the Samuel Allen file.",
+   "src": "scans/53808624-p20-1400.webp",
+   "thumb": "scans/53808624-p20-480.webp",
+   "ink": null,
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=20"
+  },
+  "53808624-p24": {
+   "key": "53808624-p24",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 24,
+   "w": 1904,
+   "h": 2952,
+   "title": "Letter signed by Stephen Spear",
+   "alt": "Letter to the pension office in the Samuel Allen file.",
+   "src": "scans/53808624-p24-1400.webp",
+   "thumb": "scans/53808624-p24-480.webp",
+   "ink": null,
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=24"
+  },
+  "53808624-p27": {
+   "key": "53808624-p27",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 27,
+   "w": 1848,
+   "h": 2949,
+   "title": "Merrill certifies a justice",
+   "alt": "Certificate signed by Ferrand F. Merrill, Deputy Secretary of State of Vermont.",
+   "src": "scans/53808624-p27-1400.webp",
+   "thumb": "scans/53808624-p27-480.webp",
+   "ink": null,
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=27"
+  },
+  "53808624-p40": {
+   "key": "53808624-p40",
+   "file": "allen",
+   "naid": "53808624",
+   "series": "W.25,345",
+   "fileLabel": "Samuel Allen · claim of his son Isaac Allen",
+   "n": 40,
+   "w": 1876,
+   "h": 2960,
+   "title": "Lois Allen’s certificate: four days",
+   "alt": "War Department certificate, 5 June 1845: Lois Allen, widow of Samuel Allen, inscribed at sixty-two dollars and sixty-six cents a year from 4 March 1843 to 8 March 1843, payable to Isaac Allen, only child.",
+   "src": "scans/53808624-p40-1400.webp",
+   "thumb": "scans/53808624-p40-480.webp",
+   "ink": null,
+   "full": null,
+   "paper": {
+    "src": "scans/53808624-p40-paper.webp",
+    "w": 1200,
+    "h": 1915
+   },
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=40"
+  },
+  "53915702-p01": {
+   "key": "53915702-p01",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 1,
+   "w": 3356,
+   "h": 2358,
+   "title": "File jacket: Bates, James · Battles, Mary",
+   "alt": "File jacket reading “Bates, James — Battles, Mary — Former Widow — W.17245”.",
+   "src": "scans/53915702-p01-1400.webp",
+   "thumb": "scans/53915702-p01-480.webp",
+   "ink": "ink/53915702-p01.webp",
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=1"
+  },
+  "53915702-p02": {
+   "key": "53915702-p02",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 2,
+   "w": 2012,
+   "h": 2701,
+   "title": "Pension certificate: $560",
+   "alt": "Pension office summary for Mary Battles: $80 a year from 4 March 1831, arrears $520, total $560.",
+   "src": "scans/53915702-p02-1400.webp",
+   "thumb": "scans/53915702-p02-480.webp",
+   "ink": "ink/53915702-p02.webp",
+   "full": null,
+   "paper": {
+    "src": "scans/53915702-p02-paper.webp",
+    "w": 1200,
+    "h": 1631
+   },
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=2"
+  },
+  "53915702-p03": {
+   "key": "53915702-p03",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 3,
+   "w": 2012,
+   "h": 2662,
+   "title": "Mary Battles declares, 31 July 1837",
+   "alt": "Mary Battles’s declaration before the Probate Court at Braintree, aged ninety-five.",
+   "src": "scans/53915702-p03-1400.webp",
+   "thumb": "scans/53915702-p03-480.webp",
+   "ink": "ink/53915702-p03.webp",
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=3"
+  },
+  "53915702-p04": {
+   "key": "53915702-p04",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 4,
+   "w": 2004,
+   "h": 2660,
+   "title": "Mary’s second marriage; her mark",
+   "alt": "Mary Battles declares she married John Battles in 1782; signed with her mark.",
+   "src": "scans/53915702-p04-1400.webp",
+   "thumb": "scans/53915702-p04-480.webp",
+   "ink": "ink/53915702-p04.webp",
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=4"
+  },
+  "53915702-p05": {
+   "key": "53915702-p05",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 5,
+   "w": 2012,
+   "h": 3048,
+   "title": "Marriage intention, Hingham, 1764",
+   "alt": "Certified copy of the 1764 “purpose of marriage” between James Bates and Mary Hayward.",
+   "src": "scans/53915702-p05-1400.webp",
+   "thumb": "scans/53915702-p05-480.webp",
+   "ink": "ink/53915702-p05.webp",
+   "full": "scans/53915702-p05-full.webp",
+   "paper": {
+    "src": "scans/53915702-p05-paper.webp",
+    "w": 1500,
+    "h": 2311
+   },
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=5"
+  },
+  "53915702-p06": {
+   "key": "53915702-p06",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 6,
+   "w": 2016,
+   "h": 2662,
+   "title": "Susannah’s 1837 affidavit",
+   "alt": "Susannah Battles’s 1837 affidavit, signed with her mark.",
+   "src": "scans/53915702-p06-1400.webp",
+   "thumb": "scans/53915702-p06-480.webp",
+   "ink": "ink/53915702-p06.webp",
+   "full": null,
+   "paper": {
+    "src": "scans/53915702-p06-paper.webp",
+    "w": 1200,
+    "h": 1601
+   },
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=6"
+  },
+  "53915702-p07": {
+   "key": "53915702-p07",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 7,
+   "w": 2008,
+   "h": 2667,
+   "title": "Curtis Battles’s affidavit",
+   "alt": "Curtis Battles’s affidavit, signed in his own hand.",
+   "src": "scans/53915702-p07-1400.webp",
+   "thumb": "scans/53915702-p07-480.webp",
+   "ink": "ink/53915702-p07.webp",
+   "full": "scans/53915702-p07-full.webp",
+   "paper": {
+    "src": "scans/53915702-p07-paper.webp",
+    "w": 1500,
+    "h": 2021
+   },
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=7"
+  },
+  "53915702-p08": {
+   "key": "53915702-p08",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 8,
+   "w": 2004,
+   "h": 2668,
+   "title": "The clerk certifies all three",
+   "alt": "Probate clerk J. K. Parish certifies the declaration of Mary Battles and the affidavits of Susannah and Curtis Battles.",
+   "src": "scans/53915702-p08-1400.webp",
+   "thumb": "scans/53915702-p08-480.webp",
+   "ink": null,
+   "full": null,
+   "paper": {
+    "src": "scans/53915702-p08-paper.webp",
+    "w": 1200,
+    "h": 1612
+   },
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=8"
+  },
+  "53915702-p09": {
+   "key": "53915702-p09",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 9,
+   "w": 2016,
+   "h": 2662,
+   "title": "Bureau of Pensions card for James Bates",
+   "alt": "Typed Bureau of Pensions summary of James Bates’s service, ending “There is no further family data”.",
+   "src": "scans/53915702-p09-1400.webp",
+   "thumb": "scans/53915702-p09-480.webp",
+   "ink": "ink/53915702-p09.webp",
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=9"
+  },
+  "53915702-p24": {
+   "key": "53915702-p24",
+   "file": "bates",
+   "naid": "53915702",
+   "series": "W.17245",
+   "fileLabel": "James Bates · claim of his widow Mary Battles",
+   "n": 24,
+   "w": 2012,
+   "h": 2660,
+   "title": "Leavitt Lane remembers Bates",
+   "alt": "Affidavit of Leavitt Lane of Hingham, aged seventy-six, about James Bates.",
+   "src": "scans/53915702-p24-1400.webp",
+   "thumb": "scans/53915702-p24-480.webp",
+   "ink": "ink/53915702-p24.webp",
+   "full": null,
+   "paper": null,
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=24"
+  }
+ },
+ "lit": {
+  "53915702-p02": [
+   [
+    0.49,
+    0.297,
+    0.95,
+    0.369
+   ],
+   [
+    0.49,
+    0.395,
+    0.95,
+    0.452
+   ],
+   [
+    0.49,
+    0.462,
+    0.95,
+    0.565
+   ]
+  ],
+  "53915702-p06": [
+   [
+    0.2386,
+    0.196,
+    0.944,
+    0.2247
+   ],
+   [
+    0.1919,
+    0.2232,
+    0.465,
+    0.2512
+   ]
+  ],
+  "53915702-p08": [
+   [
+    0.235,
+    0.311,
+    0.985,
+    0.339
+   ],
+   [
+    0.235,
+    0.339,
+    0.68,
+    0.367
+   ]
+  ],
+  "53808624-p02": [
+   [
+    0.05,
+    0.424,
+    0.49,
+    0.465
+   ],
+   [
+    0.29,
+    0.465,
+    0.47,
+    0.512
+   ]
+  ],
+  "53808624-p13": [
+   [
+    0.6,
+    0.468,
+    0.95,
+    0.535
+   ]
+  ],
+  "53808624-p14": [
+   [
+    0.45,
+    0.128,
+    0.86,
+    0.155
+   ],
+   [
+    0.03,
+    0.155,
+    0.86,
+    0.183
+   ],
+   [
+    0.03,
+    0.183,
+    0.6,
+    0.207
+   ]
+  ],
+  "53808624-p40": [
+   [
+    0.48,
+    0.291,
+    0.89,
+    0.315
+   ],
+   [
+    0.11,
+    0.315,
+    0.89,
+    0.34
+   ],
+   [
+    0.11,
+    0.34,
+    0.85,
+    0.367
+   ]
+  ]
+ },
+ "remote": {
+  "marsh": {
+   "title": "Lot Marsh remembers Bates (p. 17)",
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=17"
+  },
+  "hobart": {
+   "title": "Edmund Hobart remembers Bates (p. 19)",
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=19"
+  },
+  "dgardner": {
+   "title": "David Gardner remembers Bates (p. 22)",
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=22"
+  },
+  "pgardner": {
+   "title": "Peter Gardner remembers Bates (p. 26)",
+   "url": "https://catalog.archives.gov/id/53915702?objectPage=26"
+  },
+  "spear30": {
+   "title": "Letter signed “Abrahan Spear” (p. 30)",
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=30"
+  },
+  "spear37": {
+   "title": "Letter signed Nathan Spear (p. 37)",
+   "url": "https://catalog.archives.gov/id/53808624?objectPage=37"
+  },
+  "findagrave": {
+   "title": "Find a Grave memorial 226130781",
+   "url": "https://www.findagrave.com/memorial/226130781"
+  },
+  "findagraveCurtis": {
+   "title": "Find a Grave memorial 226130766",
+   "url": "https://www.findagrave.com/memorial/226130766"
+  }
+ },
+ "crops": {
+  "herMark": {
+   "src": "ink/crop-her-mark.webp",
+   "w": 754,
+   "h": 339,
+   "page": "53808624-p13",
+   "alt": "Handwriting: “…died in the army / Susannah / her X Mark / Battles / Braintree March 17th 1845”."
+  },
+  "firstLine": {
+   "src": "ink/crop-first-line.webp",
+   "w": 1400,
+   "h": 189,
+   "page": "53808624-p12",
+   "alt": "Handwriting: “I Susannah Battles of Braintree in the County of Orange and State…”."
+  },
+  "age": {
+   "src": "ink/crop-age.webp",
+   "w": 1400,
+   "h": 84,
+   "page": "53808624-p12",
+   "alt": "Handwriting: “of Vermont aged [blot]8 years June 1845”; the first digit of her age is an ink blot."
+  },
+  "mothersMother": {
+   "src": "ink/crop-mothers-mother.webp",
+   "w": 1400,
+   "h": 136,
+   "page": "53808624-p12",
+   "alt": "Handwriting: “of Morristown Vt. Samuel Allen’s father married my mother’s mother”."
+  },
+  "dancing": {
+   "src": "ink/crop-dancing.webp",
+   "w": 1400,
+   "h": 104,
+   "page": "53808624-p13",
+   "alt": "Handwriting: “in those dancing towns during the”, with “dancing” struck through."
+  },
+  "poorHouse": {
+   "src": "ink/crop-poor-house.webp",
+   "w": 1400,
+   "h": 505,
+   "page": "53808624-p13",
+   "alt": "Handwriting: “I saw the said Samuel Allen several times in Braintree poor house…”."
+  },
+  "diedInTheArmy": {
+   "src": "ink/crop-died-in-the-army.webp",
+   "w": 1400,
+   "h": 80,
+   "page": "53808624-p13",
+   "alt": "Handwriting: “my father James Bates died in the army”."
+  },
+  "goodReport": {
+   "src": "ink/crop-good-report.webp",
+   "w": 1400,
+   "h": 516,
+   "page": "53808624-p14",
+   "alt": "Handwriting: Arannah Spear certifies that Susannah Battles “is a person of good report for truth”."
+  },
+  "verily": {
+   "src": "ink/crop-verily.webp",
+   "w": 1400,
+   "h": 193,
+   "page": "53915702-p06",
+   "alt": "Handwriting: “I am in my seventy first year as I verily believe that my maiden name was Bates & that I am the daughter…”."
+  },
+  "buttons": {
+   "src": "ink/crop-buttons.webp",
+   "w": 1400,
+   "h": 137,
+   "page": "53915702-p06",
+   "alt": "Handwriting: “She remembers the buttons on his clothes were stamp’d the No. of the Regt.”"
+  },
+  "mark1837": {
+   "src": "ink/crop-mark-1837.webp",
+   "w": 907,
+   "h": 208,
+   "page": "53915702-p06",
+   "alt": "Handwriting: “Susannah her X mark Battles”, 1837."
+  },
+  "y1788": {
+   "src": "ink/crop-1788.webp",
+   "w": 1400,
+   "h": 162,
+   "page": "53915702-p07",
+   "alt": "Handwriting: “afterwards in the year 1788 married the daughter of his father’s 2d wife Susannah Bates”."
+  },
+  "curtisSigns": {
+   "src": "ink/crop-curtis-signs.webp",
+   "w": 863,
+   "h": 133,
+   "page": "53915702-p07",
+   "alt": "Curtis Battles’s own signature."
+  },
+  "battlesEngaged": {
+   "src": "ink/crop-battles-engaged.webp",
+   "w": 1311,
+   "h": 93,
+   "page": "53915702-p09",
+   "alt": "Typed: “Battles engaged in,” handwritten: “Lexington, Bunker Hill”."
+  },
+  "noFurther": {
+   "src": "ink/crop-no-further.webp",
+   "w": 1400,
+   "h": 90,
+   "page": "53915702-p09",
+   "alt": "Handwriting: “in 1788 Curtis son of John Battles aforesaid. There is no further family data”."
+  },
+  "money": {
+   "src": "ink/crop-560.webp",
+   "w": 945,
+   "h": 298,
+   "page": "53915702-p02",
+   "alt": "Handwriting: “Arrears to the 4th of Sept 1837 $520.00; Semi-annual allowance ending 4 Mar 38 — 40.00; $560.00”."
+  },
+  "ninetyFive": {
+   "src": "ink/crop-ninety-five.webp",
+   "w": 1400,
+   "h": 93,
+   "page": "53915702-p03",
+   "alt": "Handwriting: “Mary Battles a resident of the town of Braintree aforesaid aged ninety five years”."
+  },
+  "cannotState": {
+   "src": "ink/crop-cannot-state.webp",
+   "w": 1400,
+   "h": 102,
+   "page": "53915702-p03",
+   "alt": "Handwriting: “This declarant cannot state the place where her said husband died”."
+  },
+  "maryMark": {
+   "src": "ink/crop-mary-mark.webp",
+   "w": 922,
+   "h": 187,
+   "page": "53915702-p04",
+   "alt": "Handwriting: “Mary her X mark Battles”."
+  },
+  "purpose": {
+   "src": "ink/crop-purpose.webp",
+   "w": 1400,
+   "h": 174,
+   "page": "53915702-p05",
+   "alt": "Handwriting: “A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth June sixteenth, seventeen hundred and sixty four”."
+  },
+  "athletic": {
+   "src": "ink/crop-athletic.webp",
+   "w": 1400,
+   "h": 126,
+   "page": "53915702-p24",
+   "alt": "Handwriting: “He was known by every body, a noted soldier, a very tall athletic man.”"
+  },
+  "lastIKnew": {
+   "src": "ink/crop-last-i-knew.webp",
+   "w": 1400,
+   "h": 321,
+   "page": "53915702-p24",
+   "alt": "Handwriting: “…moved to Stoughton Corner near Randolph Massachusetts — and that was the last I knew of her”."
+  },
+  "markPaper": {
+   "src": "remake/pic/mark-1837-page.webp",
+   "w": 580,
+   "h": 210,
+   "page": "53915702-p06",
+   "alt": "Handwriting on its paper: “Susannah her X mark Battles”, 1837.",
+   "paper": true
+  },
+  "maryMarkPaper": {
+   "src": "remake/pic/mary-mark-page.webp",
+   "w": 518,
+   "h": 230,
+   "page": "53915702-p04",
+   "alt": "Handwriting on its paper: “Mary her X mark Battles”, 1837.",
+   "paper": true
+  },
+  "sentTo": {
+   "src": "remake/pic/allen-p02-sent.webp",
+   "w": 700,
+   "h": 360,
+   "page": "53808624-p02",
+   "alt": "Printed and written: “Certificate of Pension issued the 5th day of June 1845 and sent to Amariah Spear Esq, Braintree, Vermont”.",
+   "paper": true
+  }
+ },
+ "herX": {
+  "src": "scans/her-x.webp",
+  "w": 452,
+  "h": 296
+ },
+ "plates": {
+  "angel-of-history": {
+   "src": "remake/angel.webp",
+   "w": 445,
+   "h": 891,
+   "drawn": true,
+   "label": "The angel of history: Paul Klee, Angelus Novus, 1920",
+   "caption": "the angel of history · click for the lore.",
+   "alt": "Paul Klee, Angelus Novus, 1920: an angel facing us, wings open.",
+   "credit": "Paul Klee, Angelus Novus, 1920 (Israel Museum, Jerusalem)",
+   "license": "public domain",
+   "url": null
+  },
+  "what-we-have": {
+   "src": "remake/charts/what-we-have.svg",
+   "w": 1500,
+   "h": 1304,
+   "drawn": true,
+   "label": "What we have: every file retrieved, around her life",
+   "alt": "Her life as a ring, with the country's eras inside it. In the middle, a tree of every file retrieved, 1,110, branching from her X, and a wedge of dots for each stage, tied to its stage on the ring: images, tables and notebooks.",
+   "credit": "redrawn for this site from the project’s chart “rings_tree_susannah” (remake/rings), made in the notebooks",
+   "license": "the project’s own",
+   "url": null
+  },
+  "miss-pruyn": {
+   "src": "plates/miss-pruyn.jpg",
+   "w": 800,
+   "h": 1200,
+   "label": "Miss Pruyn",
+   "shows": "a stand-in: a studio portrait of the 1860s, for a girl no one photographed",
+   "alt": "A studio portrait photograph of a young woman, Miss Pruyn, in the dress of the 1860s.",
+   "credit": "Mathew Brady studio, ca. 1860–65 · National Archives, Mathew Brady Photographs of Civil War-Era Personalities and Scenes (RG 111), 111-B-1716, NAID 525918",
+   "license": "public domain (U.S. federal record)",
+   "url": "https://nara.getarchive.net/media/miss-pruyn"
+  },
+  "american-soldier-1781": {
+   "src": "plates/american-soldier-1781.jpg",
+   "w": 1145,
+   "h": 1600,
+   "label": "The American Soldier, 1781",
+   "shows": "a stand-in: the Continental Army in 1781, the year her father joined Vose’s regiment",
+   "alt": "A painting of Continental soldiers of 1781 in blue coats, with artillerymen and infantry lines.",
+   "credit": "H. Charles McBarron Jr., The American Soldier, 1781 · U.S. Army Center of Military History, The American Soldier series",
+   "license": "public domain (U.S. Army)",
+   "url": "https://picryl.com/amp/media/the-american-soldier-1781-e9a0d1"
+  },
+  "she-married-her-stepbrother": {
+   "src": "remake/charts/she-married-her-stepbrother.svg",
+   "w": 920,
+   "h": 800,
+   "drawn": true,
+   "label": "Reader, she married her stepbrother",
+   "alt": "A ring. Inside it a family tree: Mary at the top, married first to James and then to John; her daughter Susannah and John's son Curtis below, joined by a heart and the year 1788.",
+   "credit": "drawn for this site, after the Figma prototype · from W.17245, p. 7 (Curtis Battles: “in the year 1788 married the daughter of his father’s 2d wife”)",
+   "license": "the project’s own",
+   "url": null
+  },
+  "two-braintrees-1813": {
+   "src": "remake/charts/two-braintrees-1813.svg",
+   "w": 920,
+   "h": 800,
+   "drawn": true,
+   "label": "Two Braintrees, on the boundaries of 1813",
+   "alt": "New England in 1813, Maine still a district of Massachusetts: Susannah's arc of 1813 from Braintree, Mass., to Braintree, Vt., and Lois Allen's dashed arc, about 1821, to her son at Morristown, Vt.",
+   "credit": "boundaries of April 1813 adapted from Michael Porath, us-history-maps; redrawn for this site from the project’s chart “Two Braintrees”",
+   "license": "CC BY-SA 3.0 (the boundaries, and so this map)",
+   "url": "https://poezn.github.io/us-history-maps"
+  },
+  "battles-stone": {
+   "src": "remake/pic/curtis-susan-battles-stone.webp",
+   "w": 335,
+   "h": 446,
+   "label": "Curtis and Susan Battles’s stone, Braintree Hill Cemetery, Vermont",
+   "alt": "A weathered marble headstone between two tree trunks, with two arched inscriptions: Curtis Battles, died 1847, and Susan Battles, died 1851.",
+   "credit": "photograph by a Find a Grave contributor, May 2023 · Find a Grave memorials 226130766 (Curtis) and 226130781 (Susan)",
+   "license": "© the photographer; used here with credit, not public domain",
+   "url": "https://www.findagrave.com/memorial/226130781"
+  },
+  "meeting-house": {
+   "src": "plates/meeting-house.webp",
+   "w": 600,
+   "h": 800,
+   "label": "The meeting house on Braintree Hill, Vermont",
+   "credit": "Jessamyn West, 2005",
+   "license": "CC BY-SA 3.0",
+   "alt": "A white clapboard meeting house with a square bell tower, on a grassy hilltop.",
+   "url": "https://commons.wikimedia.org/wiki/File:Braintree_hill_meeting_house.jpg"
+  },
+  "east-braintree": {
+   "src": "plates/east-braintree.webp",
+   "w": 1280,
+   "h": 1707,
+   "label": "A church in East Braintree, Vermont",
+   "credit": "Doug Kerr, 2011",
+   "license": "CC BY-SA 2.0",
+   "alt": "A small white church with a steeple under a dark sky.",
+   "url": "https://commons.wikimedia.org/wiki/File:East_Braintree,_Vermont_(6191321049).jpg"
+  },
+  "farmhouse": {
+   "src": "plates/farmhouse.webp",
+   "w": 1280,
+   "h": 960,
+   "label": "A farmhouse above the road, East Braintree, Vermont",
+   "credit": "Doug Kerr, 2011",
+   "license": "CC BY-SA 2.0",
+   "alt": "A long farmhouse on a rise, half hidden by summer weeds.",
+   "url": "https://commons.wikimedia.org/wiki/File:East_Braintree,_Vermont_(6191320953).jpg"
+  },
+  "old-ship": {
+   "src": "plates/old-ship.webp",
+   "w": 866,
+   "h": 874,
+   "label": "Old Ship Church, Hingham, Massachusetts",
+   "credit": "Frank O. Branzetti, Historic American Buildings Survey, 1941",
+   "license": "public domain",
+   "alt": "The 1681 meeting house of Hingham, with a lamp post in front.",
+   "url": "https://commons.wikimedia.org/wiki/File:Old_Ship_Church_southwest_front.jpg"
+  },
+  "old-ship-interior": {
+   "src": "plates/old-ship-interior.webp",
+   "w": 873,
+   "h": 892,
+   "label": "Inside Old Ship Church, Hingham",
+   "credit": "Historic American Buildings Survey",
+   "license": "public domain",
+   "alt": "Box pews, a gallery and timber posts inside Hingham’s meeting house.",
+   "url": "https://commons.wikimedia.org/wiki/File:General_Interior_View_Old_Ship_Church_Hingham_Massachusetts.jpg"
+  },
+  "bunker-hill": {
+   "src": "plates/bunker-hill.webp",
+   "w": 1280,
+   "h": 859,
+   "label": "The Battle of Bunker Hill, 17 June 1775",
+   "credit": "engraving after John Trumbull, c. 1798 · The Met",
+   "license": "CC0",
+   "alt": "Engraving of the battle: soldiers, smoke, a falling officer.",
+   "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Bunker_Hill_(June_17,_1775)_MET_MM1948.jpg"
+  },
+  "lexington": {
+   "src": "plates/lexington.webp",
+   "w": 1280,
+   "h": 948,
+   "label": "The Battle of Lexington, April 19th 1775, Plate I",
+   "credit": "Amos Doolittle, engraver, 1775 · photograph by Daderot",
+   "license": "public domain",
+   "alt": "Engraving of redcoats firing on the militia on Lexington green.",
+   "url": "https://commons.wikimedia.org/wiki/File:Plate_I,_The_Battle_of_Lexington,_Amos_Doolittle_engravings_of_the_Battle_of_Lexington_and_Concord,_December_1775,_reprint_by_Charles_E._Goodspeed,_Boston,_1903_-_Concord_Museum_-_Concord,_MA_-_DSC05585.JPG"
+  },
+  "warren-bridge": {
+   "src": "plates/warren-bridge.webp",
+   "w": 1280,
+   "h": 728,
+   "label": "Warren Bridge and the new Bunker Hill Monument, 17 June 1843",
+   "credit": "Boston Public Library",
+   "license": "CC BY 2.0",
+   "alt": "Engraving of crowds crossing Warren Bridge with the monument on the hill behind.",
+   "url": "https://commons.wikimedia.org/wiki/File:Warren_Bridge.jpg"
+  },
+  "fraktur-a": {
+   "src": "plates/fraktur-a.webp",
+   "w": 1280,
+   "h": 1059,
+   "label": "An illustrated family record, found in a Revolutionary War pension file",
+   "credit": "unknown maker, c. 1800 · National Archives",
+   "license": "public domain",
+   "alt": "A painted family record ringed with hearts, birds and tulips.",
+   "url": "https://commons.wikimedia.org/wiki/File:Illustrated_family_record_(Fraktur)_found_in_Revolutionary_War_Pension_and_Bounty-Land-Warrant_Application_File..._-_NARA_-_300034.jpg"
+  },
+  "fraktur-b": {
+   "src": "plates/fraktur-b.webp",
+   "w": 1280,
+   "h": 1033,
+   "label": "An illustrated family record, found in a Revolutionary War pension file",
+   "credit": "unknown maker, c. 1800 · National Archives",
+   "license": "public domain",
+   "alt": "A painted family record inside an octagon of flowers.",
+   "url": "https://commons.wikimedia.org/wiki/File:Illustrated_family_record_(Fraktur)_found_in_Revolutionary_War_Pension_and_Bounty-Land-Warrant_Application_File..._-_NARA_-_300146.jpg"
+  },
+  "fraktur-heart": {
+   "src": "plates/fraktur-heart.webp",
+   "w": 680,
+   "h": 348,
+   "label": "The heart and the two birds at the foot of an illustrated family record, found in a Revolutionary War pension file",
+   "shows": "a detail of plate fraktur-a: another family’s record, not hers",
+   "credit": "unknown maker, c. 1800 · National Archives",
+   "license": "public domain",
+   "alt": "A painted heart between two birds, below a ring of lettering.",
+   "url": "https://commons.wikimedia.org/wiki/File:Illustrated_family_record_(Fraktur)_found_in_Revolutionary_War_Pension_and_Bounty-Land-Warrant_Application_File..._-_NARA_-_300034.jpg"
+  },
+  "seal": {
+   "src": "plates/seal.webp",
+   "w": 600,
+   "h": 590,
+   "label": "Seal of the Town of Braintree, Massachusetts",
+   "credit": "town seal",
+   "license": "public domain",
+   "alt": "Round town seal reading Town of Braintree, Incorporated 1640, Massachusetts.",
+   "url": "https://commons.wikimedia.org/wiki/File:Seal_of_Braintree,_Massachusetts.png"
+  },
+  "hills": {
+   "src": "plates/hills.webp",
+   "w": 600,
+   "h": 800,
+   "label": "Braintree Hill in March",
+   "shows": "the meeting house on Braintree Hill, in July",
+   "credit": "Jessamyn West, 2005 · Wikimedia Commons",
+   "license": "CC BY-SA 3.0",
+   "alt": "A white meeting house with a square bell tower on a grassy hilltop, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:Braintree_hill_meeting_house.jpg"
+  },
+  "ledger": {
+   "src": "plates/ledger.webp",
+   "w": 1400,
+   "h": 1073,
+   "label": "A pension agent’s ledger of commissions",
+   "shows": "a stand-in: A. Grabowski’s factory account book, Poluŝin, 1896",
+   "credit": "Lota1949, 2022 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "alt": "An open handwritten account book with ruled columns, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:A.Grabowski_-kalkullibro_de_la_fabriko_de_Polu%C5%9Din_1896.jpg"
+  },
+  "poorhouse": {
+   "src": "plates/poorhouse.webp",
+   "w": 1380,
+   "h": 917,
+   "label": "The Braintree poor house, Massachusetts, where she last saw Samuel Allen",
+   "shows": "a stand-in: the crabapple orchard at Fiske Hill, Lexington",
+   "credit": "National Park Service, 2014 · Wikimedia Commons",
+   "license": "public domain",
+   "alt": "An old farmhouse beyond bare crabapple trees, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:Crabapple_orchard_at_Fiske_Hill_(2014)_(2a748dae-bf3d-46df-95ff-b9b183f6bc17).JPG"
+  },
+  "westpoint": {
+   "src": "plates/westpoint.webp",
+   "w": 1400,
+   "h": 1050,
+   "label": "West Point, 1782: the Great Chain across the Hudson",
+   "shows": "links of the Great Chain at West Point today, above the Hudson",
+   "credit": "Timt1006, 2008 · Wikimedia Commons",
+   "license": "public domain",
+   "alt": "Huge iron chain links laid in a ring on a stone platform above the river, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Great_Chain_Today.jpg"
+  },
+  "button": {
+   "src": "plates/button.webp",
+   "w": 441,
+   "h": 453,
+   "label": "A regimental button, stamped with a number no one wrote down",
+   "shows": "nine Revolutionary regimental buttons, numbered 1 to 5",
+   "credit": "credits.md lists PV News Photo, 1959 (a flag photograph): source to verify",
+   "license": "public domain (to verify)",
+   "alt": "Nine round pewter buttons stamped with regiment numbers and the letters CR, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:36-star_American_flag_with_stars_arraign_to_read_%22USA%22_(c.1865-1867).png",
+   "verify": true
+  },
+  "saltbox": {
+   "src": "plates/saltbox.webp",
+   "w": 1400,
+   "h": 1002,
+   "label": "The Battles house at Stoughton Corner",
+   "shows": "a stand-in: the Isaac Dillingham House, Brewster, Mass.",
+   "credit": "Historic American Buildings Survey · Wikimedia Commons",
+   "license": "public domain",
+   "alt": "A shingled colonial house with a central chimney, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:EAST_END_-_Isaac_Dillingham_House,_State_Route_6A,_Brewster,_Barnstable_County,_MA_HABS_MASS,1-BREW,5-2.tif"
+  },
+  "joe-davis": {
+   "src": "remake/pic/joe-davis.jpg",
+   "w": 170,
+   "h": 170,
+   "label": "Her last descendant I followed: Joe Davis, 1936–2013",
+   "credit": "from his obituary, Daniels & Hutchison Funeral Home, Middletown, Delaware, August 2013",
+   "license": "© his family or the funeral home; used here with credit, not public domain",
+   "alt": "Joe Davis outdoors, smiling, in a camouflage cap and a striped shirt.",
+   "url": "https://www.daniels-hutchison.com/obituaries/Joseph-F-Joe-Davis?obId=26367737"
+  },
+  "gravestone": {
+   "src": "plates/gravestone.webp",
+   "w": 1050,
+   "h": 1400,
+   "label": "A slate on Braintree Hill: willow, urn, and an inscription still to read",
+   "shows": "a stand-in: a broken memorial, Old South Church Cemetery, Windsor, Vt.",
+   "credit": "Artaxerxes, 2023 · Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "alt": "A weathered stone memorial in a shaded graveyard, in grey.",
+   "url": "https://commons.wikimedia.org/wiki/File:Broken_memorial_Old_South_Church_Cemetery_146_Main_Street_downtown_Windsor_VT_August_2023.jpg"
+  },
+  "father-119": {
+   "src": "remake/pic/father-119.webp",
+   "w": 1280,
+   "h": 836,
+   "label": "Hingham Church, Hingham, Mass., “oldest parish church in America”",
+   "alt": "A tinted postcard of the Hingham meetinghouse behind a stone wall and a fence.",
+   "credit": "postcard no. 7108, Detroit Publishing Co. (printed on the card) · image search, 3 Dec 2026",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "hingham-221": {
+   "src": "remake/pic/hingham-221.webp",
+   "w": 1280,
+   "h": 965,
+   "label": "The meetinghouse at Hingham",
+   "alt": "A square timber meetinghouse with a belfry, among old gravestones, under a grey sky.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "hingham-223": {
+   "src": "remake/pic/hingham-223.webp",
+   "w": 1280,
+   "h": 1075,
+   "label": "Inside the meetinghouse at Hingham",
+   "alt": "Box pews and a gallery under exposed roof timbers.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "hingham-225": {
+   "src": "remake/pic/hingham-225.webp",
+   "w": 1280,
+   "h": 961,
+   "label": "Inside the meetinghouse at Hingham, from the gallery",
+   "alt": "Rows of box pews seen from above, the roof frame overhead.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "hingham-226": {
+   "src": "remake/pic/hingham-226.webp",
+   "w": 1280,
+   "h": 961,
+   "label": "The gallery of the meetinghouse at Hingham",
+   "alt": "Wooden pews and posts in the gallery.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "weymouth-line-243": {
+   "src": "remake/pic/weymouth-line-243.webp",
+   "w": 843,
+   "h": 604,
+   "label": "A gathering under trees, with a flag",
+   "alt": "A painting of a crowd in a grove of trees, a flag on a pole above them.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "weymouth-line-247": {
+   "src": "remake/pic/weymouth-line-247.webp",
+   "w": 843,
+   "h": 644,
+   "label": "A village on its hill, a meetinghouse above the fields",
+   "alt": "A painting of green fields running up to a white meetinghouse and houses.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "bunker-hill-143": {
+   "src": "remake/pic/bunker-hill-143.webp",
+   "w": 1280,
+   "h": 955,
+   "label": "Battle at Bunker’s Hill, fought June 17th 1775",
+   "alt": "A coloured lithograph of the battle, with portraits of officers in the margin.",
+   "credit": "“Lith. & Pub. by N. Currier, 2 Spruce St. N.Y.” (printed on the sheet) · image search, 3 Dec 2026",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "buttons-186": {
+   "src": "remake/pic/buttons-186.webp",
+   "w": 1002,
+   "h": 1400,
+   "label": "Soldiers of the Continental line",
+   "alt": "A painting of soldiers in blue coats with rows of buttons, muskets at their sides.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "two-households-349": {
+   "src": "remake/pic/two-households-349.webp",
+   "w": 843,
+   "h": 943,
+   "label": "A family in front of its house",
+   "alt": "A painting of a family group, a man, a woman and children, with a large house behind them.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "peace-314": {
+   "src": "remake/pic/peace-314.webp",
+   "w": 843,
+   "h": 1201,
+   "label": "Two Women in Yellow Kerchiefs",
+   "shows": "a stand-in: two women of the 1800s, for one roof and two widows",
+   "alt": "A watercolour of two women side by side in yellow kerchiefs, pale dresses and dark aprons.",
+   "credit": "Constantin Guys (French, 1802–1892), watercolour · Art Institute of Chicago, 1933.478, Mr. and Mrs. Lewis Larned Coburn Memorial Collection",
+   "license": "CC0 public domain",
+   "url": "https://www.artic.edu/artworks/14721/two-women-in-yellow-kerchiefs"
+  },
+  "peace-316": {
+   "src": "remake/pic/peace-316.webp",
+   "w": 843,
+   "h": 642,
+   "label": "A river between wooded hills",
+   "alt": "A photograph of a river running between steep wooded hills.",
+   "credit": "image search, 3 Dec 2026 · source to confirm",
+   "license": "licence to confirm",
+   "url": null
+  },
+  "clip-cambridge": {
+   "src": "remake/pic/clip-cambridge.webp",
+   "w": 1046,
+   "h": 1714,
+   "label": "Cambridge, May 25 [1775]: the Grape Island alarm",
+   "alt": "A newspaper column beginning “Cambridge, May 25. Last Sabbath about 10 o’clock A.M. an express arrived at General Thomas’s quarters at Roxbury”.",
+   "credit": "Chronicling America, Library of Congress · which paper to confirm",
+   "license": "public domain",
+   "url": null
+  },
+  "clip-fire": {
+   "src": "remake/pic/clip-fire.webp",
+   "w": 1426,
+   "h": 1022,
+   "label": "The Boston fire, from a letter from the camp at Cambridge, May 18, 1775",
+   "alt": "A newspaper column: “Two Regular soldiers were blown up at the fire in Boston”.",
+   "credit": "Chronicling America, Library of Congress · which paper to confirm",
+   "license": "public domain",
+   "url": null
+  },
+  "wikitree": {
+   "src": "remake/pic/wikitree-curtis.webp",
+   "w": 1808,
+   "h": 1510,
+   "label": "Family Tree of Curtis Battles, the son: WikiTree, screenshot",
+   "alt": "A WikiTree page: Curtis Battles (the son), his parents Curtis Battles and Susan Bates, and their ancestors.",
+   "credit": "WikiTree, screenshot of 3 Dec 2026",
+   "license": "a tree, not a record",
+   "url": null
+  },
+  "trees-joined": {
+   "src": "remake/pic/trees-joined.webp",
+   "w": 2400,
+   "h": 1496,
+   "label": "Two WikiTree trees joined at Curtis Battles Jr.",
+   "alt": "Two WikiTree family trees side by side, joined by a line at the one man they share, Curtis Battles (about 1812 to before 1860); under them the line from Susannah to Joseph F. “Joe” Davis, formerly Lugrain.",
+   "credit": "WikiTree, screenshots of 3 Dec 2026, joined 4 Dec 2026; the lines naming living people blanked",
+   "license": "a tree, not a record",
+   "url": null
+  },
+  "tree-davis": {
+   "src": "remake/pic/tree-davis.webp",
+   "w": 1200,
+   "h": 1127,
+   "label": "Family Tree of Joseph (Lugrain) Davis: WikiTree, screenshot",
+   "alt": "A WikiTree page: Joseph F. “Joe” Davis, formerly Lugrain, his parents Joseph Leo Lugrain and Florentine Clara Reding, and their ancestors back to Roseanna Battles and Curtis Battles.",
+   "credit": "WikiTree, screenshot of 3 Dec 2026; the lines naming living people blanked",
+   "license": "a tree, not a record",
+   "url": null
+  },
+  "tree-curtis-jr": {
+   "src": "remake/pic/tree-curtis-jr.webp",
+   "w": 1120,
+   "h": 1412,
+   "label": "Curtis Battles (abt. 1812 – bef. 1860), the son: WikiTree, screenshot",
+   "alt": "A WikiTree profile: Curtis Battles, born about 1812, died before 1860 in Dubuque, Iowa, with his family tree.",
+   "credit": "WikiTree, screenshot of 3 Dec 2026",
+   "license": "a tree, not a record",
+   "url": null
+  },
+  "findagrave-susan": {
+   "src": "remake/pic/findagrave-susan.webp",
+   "w": 1200,
+   "h": 1179,
+   "label": "Susan Bates Battles, Find a Grave memorial 226130781: screenshot",
+   "alt": "A Find a Grave memorial: Susan Bates Battles, born 1763, died 15 January 1851, Braintree Hill Cemetery, with two photographs of the stone and four of her children.",
+   "credit": "Find a Grave, screenshot of 3 Dec 2026; the contributor’s name withheld",
+   "license": "a tree, not a record",
+   "url": "https://www.findagrave.com/memorial/226130781"
+  },
+  "banns-1790": {
+   "src": "plates/banns-1790.webp",
+   "w": 1600,
+   "h": 1343,
+   "label": "The banns: Stoughton town book, p.130",
+   "shows": "Purpose of Marriage Between Mr. Curtis Battles & Susanna Bates both of Stoughton, enterd March 16th 1790",
+   "credit": "Town of Stoughton, town records · Elijah Crane, Town Clerk",
+   "license": "a town record · site it came from to credit",
+   "alt": "A page of handwritten entries in a town clerk's book. One line reads Purpose of Marriage Between Mr. Curtis Battles and Susanna Bates both of Stoughton, entered March 16th 1790."
+  },
+  "will-1847": {
+   "src": "plates/will-1847.webp",
+   "w": 913,
+   "h": 683,
+   "label": "Curtis Battles's will, 2 April 1847",
+   "shows": "all the rest of my property of whatever name or nature to Susanner Battles my lawful wife",
+   "credit": "Randolph District Probate, Vermont · FamilySearch",
+   "license": "a public record",
+   "alt": "A page of a handwritten will in a probate register, the lines close together, signed Curtis Battles."
+  },
+  "inventory-1847-1": {
+   "src": "plates/inventory-1847-1.webp",
+   "w": 1200,
+   "h": 1851,
+   "label": "The inventory, 14 June 1847, first page",
+   "shows": "house, barn and 2 acres of land, $180; 1 cow, $24; 1 waggon, $20",
+   "credit": "Randolph District Probate, vol. 18, p. 414 · FamilySearch",
+   "license": "a public record",
+   "alt": "A long handwritten list of household goods with dollar amounts in a column at the right."
+  },
+  "inventory-1847-2": {
+   "src": "plates/inventory-1847-2.webp",
+   "w": 1200,
+   "h": 1865,
+   "label": "The inventory, 14 June 1847, second page",
+   "shows": "$465.49 the whole of it; James Spear and Charles Brackett, appraisers",
+   "credit": "Randolph District Probate, vol. 18, p. 414 · FamilySearch",
+   "license": "a public record",
+   "alt": "The second page of the handwritten inventory, ending in a total and two appraisers' names."
+  },
+  "census-1800": {
+   "src": "plates/census-1800.webp",
+   "w": 1600,
+   "h": 1670,
+   "label": "The 1800 census, Stoughton: Elijah Dunbar's division",
+   "shows": "Jonathan Battle, Curtis Battle, Edward Battle on three lines together",
+   "credit": "US census 1800, Norfolk County, Mass. · National Archives",
+   "license": "public domain",
+   "alt": "A ruled census page of 1800 with names down the left and tally marks in age columns; three Battle households on adjacent lines."
+  },
+  "census-1820": {
+   "src": "plates/census-1820.webp",
+   "w": 1600,
+   "h": 1231,
+   "label": "The 1820 census, Braintree, Vermont",
+   "shows": "Curtis Battles, a household of six, with Basses and Spears on the same page",
+   "credit": "US census 1820, Orange County, Vt. · National Archives",
+   "license": "public domain",
+   "alt": "A ruled census page of 1820, names down the left, counts in narrow columns; Curtis Battles among the Leeds, Curtis, Hunt and Bass households."
+  },
+  "john-battles-stone": {
+   "src": "plates/john-battles-stone.webp",
+   "w": 1200,
+   "h": 1600,
+   "label": "John Battles's stone, East Main Street Cemetery, Avon (East Stoughton)",
+   "shows": "In Memory of Mr John Battles who died Dec 14th 179-, in his 7-th year; the last figures worn",
+   "credit": "Find a Grave memorial 70193254 · a contributor's photograph",
+   "license": "the photographer's · to verify",
+   "alt": "A slate gravestone with a carved sunburst in its tympanum, lichen over the lettering, in a mown graveyard with trees behind."
+  },
+  "john-battles-stone-wide": {
+   "src": "plates/john-battles-stone-wide.webp",
+   "w": 1600,
+   "h": 1200,
+   "label": "The old ground at East Stoughton, his stone among the others",
+   "shows": "East Main Street Cemetery, Avon, Mass.",
+   "credit": "Find a Grave memorial 70193254 · a contributor's photograph",
+   "license": "the photographer's · to verify",
+   "alt": "A row of old slate stones in a mown graveyard, a stone wall and trees behind, two flags on one stone."
+  },
+  "bass-115": {
+   "src": "plates/bass-115.webp",
+   "w": 696,
+   "h": 292,
+   "label": "Bass, History of Braintree, Vermont, 1883, p. 115",
+   "shows": "Curtis Battles came to Vermont, bringing his family with him, and settled in Braintree about 1812",
+   "credit": "H. R. Bass, History of Braintree, Vermont · Internet Archive",
+   "license": "public domain",
+   "alt": "A strip of printed page from a nineteenth-century town history, the entry on Curtis Battles."
+  },
+  "bass-116": {
+   "src": "plates/bass-116.webp",
+   "w": 704,
+   "h": 1150,
+   "label": "Bass, History of Braintree, Vermont, 1883, p. 116",
+   "shows": "the children of Curtis and Susan: Charlotte, John, Beriah, Nancy, Curtis Jr., Mary, and their children",
+   "credit": "H. R. Bass, History of Braintree, Vermont · Internet Archive",
+   "license": "public domain",
+   "alt": "A printed page of genealogical entries, the Battles family in two generations."
+  },
+  "bass-117": {
+   "src": "plates/bass-117.webp",
+   "w": 710,
+   "h": 148,
+   "label": "Bass, History of Braintree, Vermont, 1883, p. 117",
+   "shows": "the end of the Battles entry",
+   "credit": "H. R. Bass, History of Braintree, Vermont · Internet Archive",
+   "license": "public domain",
+   "alt": "A short strip of printed page, the last lines of the Battles entry."
+  },
+  "john-jr-death-1865": {
+   "src": "plates/john-jr-death-1865.webp",
+   "w": 1492,
+   "h": 1092,
+   "label": "Death card: John Battles, Braintree, 7 April 1865",
+   "shows": "75 years 5 months; farmer; born Stoughton, Mass.; father Curtiss Battles; mother Susan; consumption; John S. Nichols, Town Clerk",
+   "credit": "Vermont vital records · FamilySearch",
+   "license": "a public record",
+   "alt": "A typed index card headed Death, Male, filled in by hand: Battles, John; age 75 years 5 months; farmer; Stoughton, Mass.; father Curtiss Battles; mother Susan; 1865 April 7; consumption; Braintree."
+  },
+  "file-everyone": {
+   "src": "plates/file-everyone.webp",
+   "w": 1600,
+   "h": 1267,
+   "drawn": true,
+   "label": "W.17245, James Bates: everyone in the file",
+   "shows": "every person and place named in the file, the family joined in black",
+   "credit": "Aubrey Wang, from the file, notebook 1.6",
+   "license": "the author's",
+   "alt": "A network of small circles with names, scattered; five larger circles for the family joined by heavy black lines, James Bates at the centre."
+  },
+  "file-family-folded": {
+   "src": "plates/file-family-folded.webp",
+   "w": 1425,
+   "h": 1104,
+   "drawn": true,
+   "label": "W.17245, James Bates: the family, one star per person",
+   "shows": "James, Mary, John, Curtis, Susannah: married to, widow of, parent of, child of, in law of, step kin of",
+   "credit": "Aubrey Wang, from the file, notebook 1.6",
+   "license": "the author's",
+   "alt": "Five circles, each a person, joined by labelled black lines: married to, widow of, parent of, child of, in law of, step kin of."
+  },
+  "gazette-1782-05-15": {
+   "src": "plates/gazette-1782-05-15.webp",
+   "w": 1400,
+   "h": 2158,
+   "label": "The New-Jersey Gazette, Wednesday, May 15, 1782",
+   "shows": "the week he was dying, or dead: the front page",
+   "credit": "Chronicling America, Library of Congress, sn83025471",
+   "license": "public domain",
+   "alt": "The front page of a four-column 1782 newspaper, the New-Jersey Gazette, dated Wednesday May 15 1782, dense with small type."
+  },
+  "braintree-stone": {
+   "src": "plates/braintree-stone.webp",
+   "w": 676,
+   "h": 896,
+   "label": "Their stone, Braintree Hill Cemetery",
+   "shows": "Curtis Battles died April 5 1847 aged 78 years; Susan Battles died Jan 15 1851 aged 88 years, one slate",
+   "credit": "Find a Grave memorial 226130781, a contributor's photograph; cropped from the page",
+   "license": "the photographer's · to verify",
+   "alt": "A single pale slate stone between two old maples, two inscriptions one above the other, lichen on the face."
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "_comment": "The outer arm of the ring (16 Dec 2026). One section = one paper = one piece of the arm = one screen (OuterStory.svelte). Papers dated up to 1851 sit at their year beside her life; later ones follow round the top. 'from' is where the arm leaves the ring: 3/4 of the way into S5 (1792 + 0.75 x 21). Files go in public/addendum/.",
+ "title": "The addendum",
+ "keyNote": "The outer arm: what turned up on FamilySearch, 16 Dec 2026. It spins out of S5 and runs round her later life and on past her death. One piece, one paper; click a paper to see the page.",
+ "from": 1807.75,
+ "ends": [
+  "SX",
+  "SA"
+ ],
+ "endLabels": {
+  "SX": "After her",
+  "SA": "The archive"
+ },
+ "sections": [
+  {
+   "id": "A1",
+   "year": 1842,
+   "date": "15 March 1842",
+   "short": "Curtis sues",
+   "title": "Curtis sues the town",
+   "what": "Curtis bought a farm from a man named Bass. A town road had been laid across it but never opened the way the statute required. Braintree's selectmen agreed to pay him damages and gave him a town order; the town never paid it. He sued, and the Supreme Court of Vermont held that selectmen may settle such a claim before a road is opened, so the town owed him.",
+   "card": [
+    "Curtis Battles v. Town of Braintree",
+    "14 Vermont Reports 348",
+    "Supreme Court of Vermont · decided 15 March 1842",
+    "Opinion by Williams, Ch. J. · the county court's judgment for Curtis affirmed"
+   ],
+   "reach": {
+    "text": "Still the law. The Vermont Statutes Annotated, Title 19 (Highways), § 712, Damages paid or tendered, carries one annotation under “Establishment of damages by agreement of parties”: Battles v. Town of Braintree, 14 Vt. 348 (1842). Release 83, 2022. [V] The three cases that cite it (Goodnow v. Houghton; State v. Freeman, 1891; Waite v. Starkey, 1896) cite it for the other point: a loosely drawn declaration is good enough after a verdict. [V]"
+   },
+   "todo": "The law report dates it 1842, five years before Curtis died. The original pages are not in the folder; the card stands in for them.",
+   "source": "Battles v. Town of Braintree, 14 Vt. 348 (Vt. 1842)",
+   "url": "https://hallapproved.com/vt/cases/supreme/1842/6692745/"
+  },
+  {
+   "id": "A2",
+   "year": 1847,
+   "date": "2 April 1847",
+   "short": "Curtis's will",
+   "title": "Curtis's will, for Susannah",
+   "what": "Curtis's will, three days before he died: a dollar to each lawful child, and all the rest to Susannah. Executor Augustus Flint; three witnesses; Curtis signed. On 14 June two neighbours, James Spear and Charles Brackett, took the inventory of the house: $465.49 the whole of it, the house, barn and two acres $180 of it. [V]",
+   "source": "Randolph District Probate, vol. 18 p. 414 · FamilySearch Memories 225315978",
+   "quote": "all the rest of my property of whatever name or nature to Susanner Battles my lawful wife",
+   "quoteNote": "the will, 2 April 1847",
+   "files": [
+    "addendum/curtis-will-1847.jpg",
+    "plates/inventory-1847-1.webp",
+    "plates/inventory-1847-2.webp"
+   ],
+   "alt": "The will in the probate register, then the two pages of the inventory, a handwritten list with dollar amounts down the right.",
+   "colour": "cobalt"
+  },
+  {
+   "id": "A3",
+   "year": 1850,
+   "date": "August 1850",
+   "short": "The 1850 census",
+   "title": "Susan, in the Spear house",
+   "what": "US census, Braintree, dwelling 222, family 230, line 29: Susan Battles, born Massachusetts, in the house of Arunah Spear, 54, pension agent, and Charlotte, 55, with four Spear children. Her age is written 98; by her birth in 1766 she was eighty-three. [V: the page; U: Charlotte as her daughter]",
+   "file": "addendum/census-1850-braintree.jpg",
+   "alt": "A ruled census page of 1850, names down the left; Susan Battles on line 29 in the Spear household.",
+   "source": "US census 1850, Braintree, Orange County, Vermont · FamilySearch",
+   "colour": "ceiling"
+  },
+  {
+   "id": "A4",
+   "year": 1851,
+   "date": "15 January 1851",
+   "short": "Her death card",
+   "title": "Her death card",
+   "what": "The town's card: died 15 January 1851, 88 years; Hill cemetery; on the same stone with Curtis Battles. A later true copy by the town clerk, Nellie L. Flint. The card gives her four more years than she gave herself. [V]",
+   "quote": "on same stone with Curtis Battles",
+   "quoteNote": "the card",
+   "file": "addendum/susan-death-record-1851.jpg",
+   "alt": "A typed vital-records card filled in by hand: Susan Battles, died January 15 1851, 88 years, Hill cemetery.",
+   "source": "Vermont Vital Records 1720–1908 · FamilySearch Memories 225866554",
+   "colour": "octagon"
+  },
+  {
+   "id": "A5",
+   "year": 1856,
+   "date": "11 February 1856",
+   "short": "Cousins marry",
+   "title": "Two of her grandchildren marry each other",
+   "what": "Mason Battles, Beriah's son, married Roxy Ann Battles, Curtis Jr.'s daughter: first cousins, both her grandchildren. Her mother married into the Battles house, she married its son, and now her grandchildren marry each other.",
+   "todo": "No paper in the folder for the wedding; Bass gives it twice, under Beriah and under Curtis Jr.",
+   "source": "Bass, History of Braintree, Vermont (1883), p. 116",
+   "file": "plates/bass-116.webp",
+   "alt": "A printed page of the town history, the Battles family entries."
+  },
+  {
+   "id": "A6",
+   "year": 1882,
+   "date": "28 April 1882",
+   "short": "Nancy's death",
+   "title": "Nancy Battles Bass's death record",
+   "what": "Nancy, her daughter, died 28 April 1882 at Braintree, aged 85, widowed; father Curtis Battles; mother's maiden name written Susan. She had married Hiram Bass on 5 April 1832. [V: the record; Bass p.116]",
+   "files": [
+    "addendum/nancy-battles-bass-death.jpg",
+    "addendum/nancy-battles-bass-death-detail.jpg"
+   ],
+   "alt": "A ruled register page of deaths, 1882, then a detail of Nancy's line.",
+   "source": "Vermont vital records · FamilySearch ark 1:1:XFXT-XBK"
+  }
+ ]
+}

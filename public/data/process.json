@@ -1,0 +1,1537 @@
+{
+ "kicker": "About · method · sources",
+ "title": "How this was made",
+ "sections": [
+  {
+   "blocks": [
+    {
+     "type": "aw",
+     "label": "one sentence of Aubrey’s on Benjamin’s angel"
+    }
+   ]
+  },
+  {
+   "head": "The ring, seven times",
+   "blocks": [
+    {
+     "type": "cards",
+     "items": [
+      {
+       "img": null,
+       "title": "3 Dec · no picture kept",
+       "sub": "rings_susannah_counterclockwise.svg",
+       "text": "first mockup: inner ring the country’s phases, outer ring her life, same scale; years ran counter-clockwise",
+       "note": [
+        "why dropped",
+        "years should run clockwise"
+       ]
+      },
+      {
+       "img": "remake/rings/rings_tree_susannah.webp",
+       "title": "3 Dec",
+       "sub": "rings_tree_susannah",
+       "text": "flipped clockwise; a radial tree of the indexed data inside",
+       "note": [
+        "why dropped",
+        "the tree crowded the centre"
+       ]
+      },
+      {
+       "img": "remake/rings/rings_outer_susannah.webp",
+       "title": "4 Dec, 01:23",
+       "sub": "rings_outer_susannah",
+       "text": "the data moved outside: each life segment funnels out to a pile of leaf dots, piles sized by file count; 1,110 dots, hover for the file",
+       "note": [
+        "why dropped",
+        "once the keep was made, “how much data we have” is no longer the story"
+       ]
+      },
+      {
+       "img": null,
+       "title": "4 Dec, 02:36 · no picture kept",
+       "sub": "rings_boiler_susannah (ramp)",
+       "text": "Boiler Room palette: her life as the guide’s cream→cobalt sequential ramp",
+       "note": [
+        "why dropped",
+        "a ramp reads as one thing darkening; the stages need to be told apart"
+       ]
+      },
+      {
+       "img": "remake/rings/rings_outer_susannah_eras.webp",
+       "title": "4 Dec, 05:30",
+       "sub": "rings_outer_susannah_eras",
+       "text": "the inner ring coloured by her life stage at the time, split at stage boundaries",
+       "note": [
+        "why dropped",
+        "kept the idea, changed the palette"
+       ]
+      },
+      {
+       "img": "remake/rings/rings_boiler_susannah.webp",
+       "title": "4 Dec, 14:38",
+       "sub": "rings_boiler_susannah (categorical)",
+       "text": "one guide colour per stage (wash, teal, cobalt, ceiling, octagon, warm grey, hedge, ink, lemon, band); Futura caps / typewriter / Baskerville italic; painted key with the wet edge; margin note",
+       "note": [
+        "why dropped",
+        "the data band outside"
+       ]
+      },
+      {
+       "img": "remake/rings/rings_plain_susannah.webp",
+       "title": "4 Dec, 15:20",
+       "sub": "rings_plain_susannah",
+       "text": "the same rings without the data band; the archive and the after-her in the gap at the top",
+       "note": [
+        "why dropped",
+        "— the current one, which the ring here is built after"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "1,110 → 1,036 → 89",
+   "blocks": [
+    {
+     "type": "bars",
+     "labelWidth": 0,
+     "rightWidth": 0,
+     "rows": [
+      {
+       "value": 1110,
+       "label": "",
+       "text": "**1,110** files indexed · index_by_stage.py, every file mapped to a life stage",
+       "colour": "scribble"
+      },
+      {
+       "value": 1036,
+       "label": "",
+       "text": "**1,036** copied · folders_by_stage.py, 12 folders, 640 MB",
+       "colour": "pencil"
+      },
+      {
+       "value": 89,
+       "label": "",
+       "text": "**89** kept · Aubrey, by hand, 3–4 Dec: one asset per claim",
+       "colour": "lemon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Corrections",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "was",
+      "is",
+      "source",
+      "fixed in"
+     ],
+     "rows": [
+      [
+       "Curtis Battles d. 1847 (year only)",
+       "d. 5 Apr 1847, aged 78",
+       "headstone, Find a Grave 226130766",
+       "family_clock.csv, GROUND events"
+      ],
+      [
+       "Mary’s pension $50 a year from 4 Mar 1834",
+       "$80 a year from 4 Mar 1831; certificate 13 Jan 1838 “sent Hon. H. Everett, Ho. of Reps”; $520 arrears + $40 = $560",
+       "W.17245 p.2 (the certificate)",
+       "family_clock.csv, where_everyone_was.csv"
+      ],
+      [
+       "James Bates died “in Orange Co., N.Y.”",
+       "died in service, New York, place unknown; “of Orange Co in the State of Vt” on the certificate is Mary’s address",
+       "W.17245 p.2, p.9",
+       "where_everyone_was.csv"
+      ],
+      [
+       "the Battles house at “Houghton’s Corner”",
+       "Stoughton, Mass., near Randolph; “Houghton Cor-ner” is the OCR of Leavitt Lane’s hand",
+       "W.17245 p.24; W.14550",
+       "noted, not yet changed in family_clock.csv"
+      ],
+      [
+       "her birth: Hingham (Bureau card)",
+       "she says Weymouth, “in the edge of Hingham”; the two towns meet there",
+       "W.25,345 p.12; W.17245 p.9",
+       "where_everyone_was.csv"
+      ],
+      [
+       "children: unknown",
+       "Charlotte 1792 (m. Spear), James B. 1799, Mary 1806 (m. Brown), Nancy (m. Bass); WikiTree adds a son Curtis c.1812, m. Relief Hunt 1832 Vt., Mary Ann Hunt 1850 Dubuque — unverified",
+       "Find a Grave 226130781; WikiTree",
+       "drafts"
+      ],
+      [
+       "the move north 1813",
+       "Bass 1883: “settled in Braintree about 1812, buying a farm from Samuel Bass”; “all his children were born” in Stoughton",
+       "Bass, History of Braintree, Vt., pp. 115–116",
+       "TOWN_BOOKS to confirm"
+      ],
+      [
+       "John Battles died 11 Dec 1792 (family_clock.csv)",
+       "died “on the 14th of December 1792”",
+       "W.17245 p.4, read from the page; the Bureau card, p.9",
+       "stages.js, the memento of S5"
+      ]
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "Open contradictions"
+    },
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "WikiTree: Hannah Curtis, John Battles’s first wife, d. 6 Jun 1784; Mary says she married John Battles in 1782 and “lived about ten years” with him. One is wrong. Huntoon’s Canton or the Stoughton records should settle it."
+      },
+      {
+       "t": "Her age: 70 in 1837 (her own), 78/88 in 1845 (clerk/OCR), 88 on the stone (→ b. 1763), 1766 on the Bureau card. Her own “seventy first year” wins; the stone is four years out."
+      },
+      {
+       "t": "One more open contradiction, about the descendants in the trees, concerns people who may be living; it stays out of the piece until one record settles it.",
+       "dim": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "AI usage, in one paragraph",
+   "blocks": [
+    {
+     "type": "text",
+     "paras": [
+      "Claude wrote the notebooks, the index and folder scripts, the ring generators, the CSVs and this document; read the OCR and the screenshots; and drafted the section copy on 4 Dec at Aubrey’s request, every draft marked verified / unverified / fiction. Aubrey chose the question, found the file (seed 4775), chose the stages, did the keep by hand, wrote the voice notes the stages and the spine come from, and writes the piece. Full ledger in AI_USAGE.md and the chat log."
+     ],
+     "size": "cap"
+    }
+   ]
+  },
+  {
+   "head": "The crit, answered",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "Too long; fewer parts.",
+       "t": "Five screens, each one circle, nothing to scroll. The OCR section, the radial diagram and the mirrors-as-figure left the story."
+      },
+      {
+       "k": "Start with the story; method to About, in four sentences.",
+       "t": "The cover opens on her mark inside her testimony, and screen 5 holds it. The method is here: the draw, the score, “he?”, the cross."
+      },
+      {
+       "k": "The family tree as the persistent map, closing into a circle.",
+       "t": "Top right from screen 2 (screen 1 is the cast itself), the way back; it closes on screen 4. Then everything else became a circle too."
+      },
+      {
+       "k": "One glyph per character; minor characters small.",
+       "t": "Every person is a tag with one glyph, the same everywhere; the key is bottom left."
+      },
+      {
+       "k": "Creative nonfiction; objects, not scenes; credit sources.",
+       "t": "The title says creative nonfiction. Each screen centres an object: the button, two oaths, a circle, her mark. Every picture is credited below."
+      },
+      {
+       "k": "The acts: without 3 March 1843, no pension at all.",
+       "t": "“No act, no pension” and the acts are here, under “The acts”; on the screens they are ticks inside the ring."
+      },
+      {
+       "k": "The hero graph belongs on the About page.",
+       "t": "It is here, below, still mock until the scores are re-run."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "“Everything’s a needle in this haystack.” — Tiago, at the crit"
+    }
+   ]
+  },
+  {
+   "head": "Where the drawer went: the earlier build, sorted into the ring",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "t": "The father who she mentioned",
+       "s": "Hingham, Massachusetts · 1764–1782 · Everything the files kept of her father: a card, a nickname, a coat, and one sentence of hers.",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "She married her stepbrother",
+       "s": "Stoughton Corner, Massachusetts · 1782–1813 · Curtis Battles was the son of the house her mother married into, and in 1788 she married him.",
+       "go": "S4",
+       "goLabel": "S4 · Curtis’s wife →"
+      },
+      {
+       "t": "The mother who remarried",
+       "s": "Braintree, Vermont · 31 July 1837 · Mother and daughter swore side by side in 1837, so by 1845 Susannah knew exactly what to do.",
+       "go": "S7",
+       "goLabel": "S7 · Witness for her mother →"
+      },
+      {
+       "t": "She wouldn’t get a penny. So why did she testify?",
+       "s": "Braintree, Vermont · 17 March 1845 · She swore for another family’s pension, and nothing in the file pays a witness.",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "The man she testified for and the town they both ended up in",
+       "s": "Braintree, Vermont · 1845–1851 · The man she swore for was her step-cousin, and the room was not full of strangers.",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      }
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "Off the circle, and where it is now"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "t": "Her four names",
+       "s": "Susannah · Susanah · Hannah · Susan Bates: the hand, the OCR, the OCR again, her stone",
+       "go": "SA",
+       "goLabel": "SA · The archive around her →"
+      },
+      {
+       "t": "Agents and fees",
+       "s": "claims through an agent who took a fee, against claims made direct: a mock chart",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "“Sick in hospital at New Windsor”",
+       "s": "the other line of his record, under “Battles engaged in”",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "Nathaniel Leeds",
+       "s": "who “took his place and served his time out” (to verify)",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "Hingham, 1764",
+       "s": "the Old Ship meeting house (plate IV); Susannah was born in 1766",
+       "go": "S0",
+       "goLabel": "S0 · Before her →"
+      },
+      {
+       "t": "$560, in coins",
+       "s": "fourteen half-years at $40: $80 a year from 4 March 1831 to the oath",
+       "go": "S7",
+       "goLabel": "S7 · Witness for her mother →"
+      },
+      {
+       "t": "The other acts",
+       "s": "1832, every veteran; 1843, Lois’s four days; both on the ring",
+       "go": "S6",
+       "goLabel": "S6 · Braintree, Vermont →"
+      },
+      {
+       "t": "J. K. Parish",
+       "s": "the probate clerk who certified all three oaths of 31 July 1837",
+       "go": "S7",
+       "goLabel": "S7 · Witness for her mother →"
+      },
+      {
+       "t": "Daniel Curtis",
+       "s": "W.14550, the other Stoughton Corner file, the one with the scandal (to verify)",
+       "go": "S4",
+       "goLabel": "S4 · Curtis’s wife →"
+      },
+      {
+       "t": "Randolph",
+       "s": "where the Spears lived, by report",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "Her captains",
+       "s": "Drown, Belcher, Morse, Bradley, Knowton, Sawin",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "The whole line",
+       "s": "“She was no stranger doing a favour. She was family, and the last person who remembered Samuel Allen.”",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "1851",
+       "s": "she died sixty-nine years after her father",
+       "go": "S9",
+       "goLabel": "S9 · Last years →"
+      },
+      {
+       "t": "Abigail Adams to John Adams, 24 May 1775",
+       "s": "“My Fathers family flying”, after the Grape Island alarm; Susannah was eight (to verify)",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "A newspaper page, May 1782",
+       "s": "the week her father died; scene to find",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "What the file never says",
+       "s": "where he died · of what · where he lies · who told Mary",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "The war in pictures",
+       "s": "Lexington, Bunker Hill, Warren Bridge: plates V–VII",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "The Bunker Hill Monument, 17 June 1843",
+       "s": "the nation remembered the battle in granite; her father was a line on a card",
+       "go": "S2",
+       "goLabel": "S2 · Her father at the war →"
+      },
+      {
+       "t": "The same Monday, by name",
+       "s": "the 32 other files of 17 March 1845, on the dots of “One Monday” (hover); hers, in red, the only one from Vermont",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "The form, by gender",
+       "s": "a mock chart: signed with a mark (now r1_mark, a real chart, in S8), hedges per thousand words (no series yet)",
+       "go": "S8",
+       "goLabel": "S8 · Her X →"
+      },
+      {
+       "t": "“Capt. Battles”",
+       "s": "whether Curtis held the title; to verify",
+       "go": "S4",
+       "goLabel": "S4 · Curtis’s wife →"
+      },
+      {
+       "t": "The fraktur family records",
+       "s": "other families painted theirs; hers ends with a clerk’s sentence (plates IX)",
+       "go": "S4",
+       "goLabel": "S4 · Curtis’s wife →"
+      }
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "Quotations that left the screens"
+    },
+    {
+     "type": "quote",
+     "crop": "firstLine",
+     "by": "susannah",
+     "text": "I Susanah Battles of Braintree in the County of Orange and State of Vermont",
+     "who": "the first line of 1845; the OCR spells her Susanah",
+     "go": "S8",
+     "goLabel": "S8 →"
+    },
+    {
+     "type": "quote",
+     "crop": "goodReport",
+     "by": "arannah",
+     "text": "a person of good report for truth and full credit should be given to her testimony",
+     "who": "Spear, the justice, on her",
+     "go": "S8",
+     "goLabel": "S8 →"
+    },
+    {
+     "type": "quote",
+     "crop": "athletic",
+     "by": "lane",
+     "text": "He was known by every body, a noted soldier, a very tall athletic man.",
+     "who": "Leavitt Lane, 1837",
+     "go": "S1",
+     "goLabel": "S1 →"
+    },
+    {
+     "type": "quote",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=19",
+     "by": "hobart",
+     "text": "He was a very tall, stout man. He acted as camp colour man.",
+     "who": "Edmund Hobart, 82",
+     "go": "S2",
+     "goLabel": "S2 →"
+    },
+    {
+     "type": "quote",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=22",
+     "by": "dgardner",
+     "text": "James Bates was with me in said company — a private during said term.",
+     "who": "David Gardner",
+     "go": "S2",
+     "goLabel": "S2 →"
+    },
+    {
+     "type": "quote",
+     "url": "https://catalog.archives.gov/id/53915702?objectPage=26",
+     "by": "pgardner",
+     "text": "We marched from Boston in March 1781 — to West Point.",
+     "who": "Peter Gardner",
+     "go": "S2",
+     "goLabel": "S2 →"
+    },
+    {
+     "type": "quote",
+     "crop": "purpose",
+     "by": "james",
+     "text": "A purpose of Marriage between James Bates of Hingham & Mary Hayward of Weymouth",
+     "who": "entered 16 June 1764",
+     "go": "S0",
+     "goLabel": "S0 →"
+    },
+    {
+     "type": "tags",
+     "ids": [
+      "abigail",
+      "charlotte",
+      "chloe",
+      "leeds",
+      "parish",
+      "dcurtis",
+      "marsh",
+      "hobart",
+      "lane",
+      "dgardner",
+      "pgardner"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "How I found her",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "We were each given the same archive: Revolution Crossroads, Revolutionary War pension files and newspapers of 1770–1810, OCR’d with AI and posted on Hugging Face."
+      },
+      {
+       "t": "I pulled passages more or less at random and ranked them with VADER, a sentiment model from 2014 (Hutto & Gilbert)."
+      },
+      {
+       "t": "Her deposition scored −0.992, about as sad as VADER goes.",
+       "big": true
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "diverging": true,
+     "labelWidth": 70,
+     "rightWidth": 90,
+     "rows": [
+      {
+       "label": "war",
+       "value": -20.3,
+       "right": "7 × −2.9",
+       "title": "said war, said war, said war…",
+       "hers": false
+      },
+      {
+       "label": "death",
+       "value": -2.9,
+       "right": "1 × −2.9",
+       "title": "Samuel Allen’s",
+       "hers": false
+      },
+      {
+       "label": "drown",
+       "value": -2.7,
+       "right": "1 × −2.7",
+       "title": "a captain’s surname: Elephel Drown",
+       "hers": false
+      },
+      {
+       "label": "died",
+       "value": -5.2,
+       "right": "2 × −2.6",
+       "title": "Samuel Allen; her father",
+       "hers": false
+      },
+      {
+       "label": "poor",
+       "value": -6.300000000000001,
+       "right": "3 × −2.1",
+       "title": "poor house, poor house, poor health",
+       "hers": false
+      },
+      {
+       "label": "battles",
+       "value": -4.800000000000001,
+       "right": "3 × −1.6",
+       "title": "her surname",
+       "hers": false
+      },
+      {
+       "label": "truth",
+       "value": 1.3,
+       "right": "1 × +1.3",
+       "title": "the form’s word: “contains the truth”",
+       "hers": true
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "It was counting the war seven times, a captain called Drown, and her own surname, Battles."
+      },
+      {
+       "t": "The one word it was glad about was “truth”, and that word belongs to the form."
+      },
+      {
+       "t": "I asked a chatbot why this person was writing so weird; it said a scribe took the oath down, and that “he” was probably illiterate."
+      },
+      {
+       "t": "He?",
+       "big": true
+      },
+      {
+       "t": "The machines misread her, too: Susanah, Hannah, Samuel Atkin, and an age of 88 where the first digit is a blot."
+      }
+     ]
+    },
+    {
+     "type": "ink",
+     "crop": "age",
+     "w": 620
+    },
+    {
+     "type": "ink",
+     "crop": "dancing",
+     "w": 620
+    },
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "The scribe struck out “dancing” in “those dancing towns”, and the OCR kept it anyway."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "How the numbers were made",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "**Sentence fade.** For each sentence of the 1845 deposition the project counted how many other files share a window of its words; the more files, the fainter the sentence."
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "",
+       "value": 35,
+       "opacity": 0.18,
+       "hers": false,
+       "right": "648 files",
+       "title": "648 other files share this: “I Susanah Battles of Braintree in the County of Orange and State of Vermont aged 88 years …”"
+      },
+      {
+       "label": "",
+       "value": 7,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “father to Isaac Allen of Morristown Vt.…”"
+      },
+      {
+       "label": "",
+       "value": 7,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “Samuel Allen’s father married my mother’s mother.…”"
+      },
+      {
+       "label": "",
+       "value": 39,
+       "opacity": 0.26,
+       "hers": false,
+       "right": "337 files",
+       "title": "337 other files share this: “Some time before the Revolutionary war and I did not know of any other family of that name…”"
+      },
+      {
+       "label": "",
+       "value": 9,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “that Captain Elephel Drown Capt Nathaniel Belcher and Capt.…”"
+      },
+      {
+       "label": "",
+       "value": 7,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “Joseph Morse all resided in Braintree Mass.…”"
+      },
+      {
+       "label": "",
+       "value": 32,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “and a Captain Jonathan Brad- ley lived in Roxbury near by and a Captain Knowton lived near…”"
+      },
+      {
+       "label": "",
+       "value": 51,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “I was born in Waymouth and lived in the edge of Hingham during said war and was acquainted…”"
+      },
+      {
+       "label": "",
+       "value": 104,
+       "opacity": 0.33,
+       "hers": false,
+       "right": "200 files",
+       "title": "200 other files share this: “I saw the said Sam- uel Atkin several times in Braintree poor house before I left that cou…”"
+      },
+      {
+       "label": "",
+       "value": 8,
+       "opacity": 1,
+       "hers": true,
+       "right": "hers alone",
+       "title": "no other file shares this: “my father James Bates died in the army…”"
+      },
+      {
+       "label": "",
+       "value": 9,
+       "opacity": 0.33,
+       "hers": false,
+       "right": "200 files",
+       "title": "200 other files share this: “and in presents of us Susannah Samuel Spear N.…”"
+      },
+      {
+       "label": "",
+       "value": 36,
+       "opacity": 0.1,
+       "hers": false,
+       "right": "1,242 files",
+       "title": "1242 other files share this: “Spear her X Mark Battles State of Vermont } Braintree March Orange County ss } 17th 1845 t…”"
+      }
+     ],
+     "labelWidth": 0,
+     "rightWidth": 110,
+     "unit": "words"
+    },
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "**Sentiment.** VADER (vaderSentiment 3.3.2) on the OCR of pp. 12–13: compound -0.992, negative 0.131, neutral 0.862, positive 0.008."
+      },
+      {
+       "t": "**Mirrors.** Same-day searches for 17 March 1845 (32 files) and 31 July 1837 (34); a pattern for women whose fathers died in the service (8); “Bunker Hill” (3,985 files, none from Hingham); the justice’s name (9 other files)."
+      },
+      {
+       "t": "**Ages and weekdays** are computed against her Bureau birth date, 4 October 1766; dates given only as a month or a year get no weekday."
+      },
+      {
+       "t": "**The map** draws DATA/where_everyone_was.csv as it is, row by row; its `placeholder` rows are hollow."
+      },
+      {
+       "t": "**People and spellings** come from the project’s relation tables, checked by eye against the pages."
+      },
+      {
+       "t": "**The ground under her** (the memento mori): the soil from the USDA’s Soil Data Access (SSURGO), the rock from Macrostrat, the height from Open-Meteo, all asked live when you open a stage; sunrise, sunset and the moon are worked out in the browser for each day and place, in local mean time."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Charts still holding mock data",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "t": "Widows’ depositions signed by mark vs signature",
+       "s": "not drawn yet · no series"
+      },
+      {
+       "t": "Hedges (“I think”, “as near as I can recollect”) by gender",
+       "s": "not drawn yet · no series"
+      },
+      {
+       "t": "Mary’s 1837 declaration: the form vs her voice",
+       "s": "not drawn yet · no series"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "From the brief, to verify",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "t": "“the 80,000 Revolutionary War pension files the Smithsonian put online” *— the opening line*",
+       "s": "SX, An X. · This bundle credits the scans to the National Archives and the OCR to Revolution Crossroads on Hugging Face; check the count and who put them online."
+      },
+      {
+       "t": "“took his place and served his time out” *— Nathaniel Leeds*",
+       "s": "S8, the town; the map, S2 · Which file and page?"
+      },
+      {
+       "t": "“well supplied with cartridges and was desirous to engage” *— Samuel Allen*",
+       "s": "not on a stage yet · Which file and page?"
+      },
+      {
+       "t": "“My Fathers family flying” *— Abigail Adams, 24 May 1775*",
+       "s": "S2, every page fetched · Letter to John Adams; check the wording against the Adams Papers."
+      },
+      {
+       "t": "“Capt. Battles” *— Curtis Battles*",
+       "s": "not on a stage yet · W.17245 p. 34 is not in this bundle."
+      },
+      {
+       "t": "Daniel Curtis, W.14550: the Stoughton Corner scandal *— Daniel Curtis*",
+       "s": "the map, S1–S5 · File not in this bundle."
+      },
+      {
+       "t": "Asa Smith, S.22519: Orange County, a child’s memory *— Asa Smith*",
+       "s": "S8, the town · File not in this bundle."
+      },
+      {
+       "t": "Spear at West Randolph in 1849, in 11 files 1832–57 *— Arunah Spear*",
+       "s": "S8, the Spears; the map, S9 · q4_4 counts 13 pages in 10 files, 1832–57; C10_spear_files.csv has 71 files, 1774–1866, most of them another Spear’s; the mirror data here has 9 other files, without years."
+      },
+      {
+       "t": "The button picture’s source and licence *— plates_for_figma/credits.md*",
+       "s": "S2, the buttons · credits.md gives a 36-star flag photograph; the picture is nine numbered regimental buttons."
+      },
+      {
+       "t": "The keep’s pictures: their sources and licences *— figma_remake_part1*",
+       "s": "S1–S4 · The image searches of 3 December kept the pictures, not where they came from (keep.js)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Where the brief and the page disagree",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "t": "$80 a year from 4 March 1831: $520 arrears + $40 = $560",
+       "s": "the page wins over the brief’s “Mary’s pension: $50 a year from 4 March 1834” · W.17245 p. 2"
+      },
+      {
+       "t": "14 December 1792",
+       "s": "the page wins over the brief’s “John Battles died 11 December 1792” · W.17245 p. 4 and the card, p. 9"
+      },
+      {
+       "t": "Chloe (Hough) Martin died in North Carolina, Anson County, leaving three children",
+       "s": "the page wins over the brief’s “Chloe Martin died in Vermont” · W.5337; S.31232"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Where the archive disagrees with itself",
+   "blocks": [
+    {
+     "type": "readings",
+     "groups": [
+      {
+       "title": "Her age in 1845",
+       "rows": [
+        [
+         "88",
+         "the OCR of her deposition; the first digit is an ink blot (W.25,345 p. 12)"
+        ],
+        [
+         "78",
+         "from the Bureau’s birth date, 4 October 1766 (W.17245 p. 9)"
+        ],
+        [
+         "“in my seventy first year”",
+         "her own oath of 1837 (W.17245 p. 6)"
+        ],
+        [
+         "born 1763",
+         "her memorial (Find a Grave 226130781)"
+        ]
+       ]
+      },
+      {
+       "title": "Her name",
+       "rows": [
+        [
+         "Susannah",
+         "the handwriting"
+        ],
+        [
+         "Susanah",
+         "the OCR, first line of 1845"
+        ],
+        [
+         "Hannah",
+         "the OCR of Spear’s certificate"
+        ],
+        [
+         "Susan",
+         "her memorial"
+        ]
+       ]
+      },
+      {
+       "title": "When her father died",
+       "rows": [
+        [
+         "about 1779",
+         "Mary, 1837 (p. 3)"
+        ],
+        [
+         "when she was about fifteen",
+         "Susannah, 1837 (p. 6)"
+        ],
+        [
+         "1782",
+         "the certificate (p. 2)"
+        ],
+        [
+         "May or June 1782, at West Point",
+         "the Bureau card (p. 9)"
+        ]
+       ]
+      },
+      {
+       "title": "When John Battles died",
+       "rows": [
+        [
+         "14 December 1792",
+         "Mary (p. 4) and the card (p. 9)"
+        ],
+        [
+         "11 December 1792",
+         "the entity tagger; DATA/family_clock.csv"
+        ]
+       ]
+      },
+      {
+       "title": "Mary’s pension",
+       "rows": [
+        [
+         "$80 a year from 4 March 1831",
+         "the certificate (p. 2)"
+        ],
+        [
+         "$50 a year from 1834",
+         "the family clock, from the tagger"
+        ]
+       ]
+      },
+      {
+       "title": "The justice of the peace",
+       "rows": [
+        [
+         "Arannah · Aranah",
+         "the page (W.25,345 p. 14)"
+        ],
+        [
+         "Annunah · Amanah · Amariah · Abrahan",
+         "the machines"
+        ]
+       ]
+      },
+      {
+       "title": "The man she swore about",
+       "rows": [
+        [
+         "Samuel Allen",
+         "the page"
+        ],
+        [
+         "Samuel Atkin",
+         "the OCR of p. 13"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Chronology",
+   "blocks": [
+    {
+     "type": "table",
+     "head": [
+      "date",
+      "day",
+      "age",
+      "what",
+      "source"
+     ],
+     "rows": [
+      [
+       "16 June 1764",
+       "Sat",
+       "",
+       "James Bates of Hingham and Mary Hayward of Weymouth: intention of marriage recorded",
+       "W.17245 p. 5"
+      ],
+      [
+       "4 October 1766",
+       "Sat",
+       "0",
+       "Susannah born, Hingham",
+       "W.17245 p. 9 (Bureau card)"
+      ],
+      [
+       "19 April 1775",
+       "Wed",
+       "8",
+       "Lexington alarm; James Bates out under Capt. Loring, Col. Greaton, eight months",
+       "W.17245 pp. 9, 17"
+      ],
+      [
+       "21 May 1775",
+       "Sun",
+       "8",
+       "Grape Island alarm at Weymouth; Susannah is eight",
+       "Abigail Adams, letter of 24 May 1775"
+      ],
+      [
+       "17 June 1775",
+       "Sat",
+       "8",
+       "Bunker Hill. “Battles engaged in: Lexington, Bunker Hill”",
+       "W.17245 p. 9"
+      ],
+      [
+       "5 March 1776",
+       "Tue",
+       "9",
+       "Dorchester Heights; Bates stationed on the coast at Dorchester and Nantasket",
+       "W.17245 pp. 6, 19"
+      ],
+      [
+       "1 December 1776",
+       "Sun",
+       "10",
+       "Bates enlists for three and a half months, Capt. Job Cushing, Col. Lovell",
+       "W.17245 pp. 9, 22"
+      ],
+      [
+       "7 October 1777",
+       "Tue",
+       "11",
+       "Saratoga (Bemis Heights): Capt. Wilder’s Hingham company under Gen. Lincoln",
+       "Wilder files; W.17245 p. 6"
+      ],
+      [
+       "1780",
+       "",
+       "13",
+       "Bates “one of the six months men furnished from Hingham in 1780”",
+       "W.17245 p. 24"
+      ],
+      [
+       "March 1781",
+       "",
+       "14",
+       "Three-year men march from Boston to West Point; Bates in Capt. Hitchcock’s company, Col. Vose’s regiment",
+       "W.17245 p. 26"
+      ],
+      [
+       "December 1781",
+       "",
+       "15",
+       "“Sick in hospital at New Windsor”",
+       "Massachusetts Soldiers and Sailors, vol. 1"
+      ],
+      [
+       "May or June 1782",
+       "",
+       "15",
+       "James Bates dies in the service, “May or June 1782”, at West Point, N.Y. Susannah is fifteen",
+       "W.17245 pp. 6, 9"
+      ],
+      [
+       "1782",
+       "",
+       "15",
+       "Mary marries John Battles; the household moves to Stoughton",
+       "W.17245 pp. 4, 24"
+      ],
+      [
+       "1788",
+       "",
+       "21",
+       "Susannah, twenty-one, marries Curtis Battles, the son of the house",
+       "W.17245 pp. 7, 9"
+      ],
+      [
+       "14 December 1792",
+       "Fri",
+       "26",
+       "John Battles dies",
+       "W.17245 pp. 4, 9"
+      ],
+      [
+       "1813",
+       "",
+       "46",
+       "Susannah, Curtis and Mary go north to Braintree, Vermont",
+       "W.25,345 p. 13"
+      ],
+      [
+       "4 March 1831",
+       "Fri",
+       "64",
+       "Mary’s pension is dated from here: $80 a year",
+       "W.17245 p. 2"
+      ],
+      [
+       "31 July 1837",
+       "Mon",
+       "70",
+       "Mary, 95, Susannah, 70, and Curtis swear at the Probate Court, Braintree, Vt.",
+       "W.17245 pp. 3–8"
+      ],
+      [
+       "4 March 1843",
+       "Sat",
+       "76",
+       "A new act of Congress takes effect; Lois Allen, Samuel’s widow, dies four days later",
+       "W.25,345"
+      ],
+      [
+       "17 March 1845",
+       "Mon",
+       "78",
+       "Susannah, 78, makes her mark before Arunah Spear",
+       "W.25,345 p. 13"
+      ],
+      [
+       "5 April 1847",
+       "Mon",
+       "80",
+       "Curtis Battles dies, aged 78",
+       "headstone; Find a Grave 226130766"
+      ],
+      [
+       "15 January 1851",
+       "Wed",
+       "84",
+       "Susannah dies, Braintree Hill",
+       "Find a Grave 226130781"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "head": "The people",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "people",
+     "items": [
+      {
+       "glyph": "x",
+       "her": true,
+       "t": "**Susannah Battles** Born Bates, 4 October 1766; she swore in 1837 and in 1845, and signed both times with an X."
+      },
+      {
+       "glyph": "button",
+       "her": false,
+       "t": "**James Bates** Her father, a private of the Massachusetts line, who died in the service in May or June 1782."
+      },
+      {
+       "glyph": "xcircle",
+       "her": false,
+       "t": "**Mary Battles** Her mother, born Mary Hayward of Weymouth, widow first of James Bates and then of John Battles."
+      },
+      {
+       "glyph": "roof",
+       "her": false,
+       "t": "**John Battles** Her mother’s second husband from 1782, Curtis’s father, dead on 14 December 1792 (W.17245 p. 4)."
+      },
+      {
+       "glyph": "door",
+       "her": false,
+       "t": "**Curtis Battles** The son of the house her mother married into, and her husband from 1788."
+      },
+      {
+       "glyph": "blank",
+       "her": false,
+       "t": "**Hannah Curtis** John Battles’s first wife and Curtis’s mother, who gave him her surname for a name; WikiTree has her dying in June 1784, two years after Mary says she married John."
+      },
+      {
+       "glyph": "seal",
+       "her": false,
+       "t": "**the Spears** The justice who took her oath, the two who watched her make her mark, the agent the certificate went to, and a letter: five Spears in W.25,345."
+      },
+      {
+       "glyph": "cartridge",
+       "her": false,
+       "t": "**Samuel, Lois and Isaac Allen** The soldier she remembered, his widow, and their son, who claimed four days of her pension in 1845: her oath is in his file."
+      },
+      {
+       "glyph": "blank",
+       "her": false,
+       "t": "**her mother’s mother** Mary’s mother, who married Samuel Allen’s father; the file never names her."
+      },
+      {
+       "glyph": "blank",
+       "her": false,
+       "t": "**Samuel Allen’s father** He married her grandmother, which folds the Allens into her family; the file never names him."
+      },
+      {
+       "glyph": "cartridge",
+       "her": false,
+       "t": "**Samuel Allen** A soldier “from report”, whom she last saw in the Braintree poor house before 1813."
+      },
+      {
+       "glyph": "tally",
+       "her": false,
+       "t": "**Lois Allen** Samuel’s widow, who died four days after the act of 3 March 1843 took effect."
+      },
+      {
+       "glyph": "coin",
+       "her": false,
+       "t": "**Isaac Allen** Of Morristown, Vermont: Samuel and Lois’s son, the claimant, and her step-cousin."
+      },
+      {
+       "glyph": "seal",
+       "her": false,
+       "t": "**Arunah Spear** The justice of the peace for Orange County who took her oath and vouched for her truthfulness."
+      },
+      {
+       "glyph": "seal",
+       "her": false,
+       "t": "**Saml Spear** One of the two Spears who watched her make the cross."
+      },
+      {
+       "glyph": "seal",
+       "her": false,
+       "t": "**N. B. Spear** The other witness to her mark, who signs a letter to the pension office as Nathan Spear."
+      },
+      {
+       "glyph": "seal",
+       "her": false,
+       "t": "**Stephen Spear** He signs a letter about Isaac’s claim to the Commissioner of Pensions (W.25,345 p. 24)."
+      },
+      {
+       "glyph": "corner",
+       "her": false,
+       "t": "**Ferrand F. Merrill** Vermont’s Deputy Secretary of State, who certified Spear in Montpelier four days later."
+      },
+      {
+       "glyph": "corner",
+       "her": false,
+       "t": "**J. K. Parish** The probate clerk at Braintree who certified all three oaths of 31 July 1837 (W.17245 p. 8)."
+      },
+      {
+       "glyph": "flag",
+       "her": false,
+       "t": "**the Hingham five** Five old men of Hingham who swore in 1837 that they remembered James Bates."
+      },
+      {
+       "glyph": "flag",
+       "her": false,
+       "t": "**Lot Marsh** Of Hingham, seventy-nine in 1837, who called James “the infant”, ironically."
+      },
+      {
+       "glyph": "flag",
+       "her": false,
+       "t": "**Edmund Hobart** Of Hingham, eighty-two in 1837, who remembered James as camp colour man."
+      },
+      {
+       "glyph": "flag",
+       "her": false,
+       "t": "**Leavitt Lane** Of Hingham, seventy-six in 1837, Mary’s old neighbour, who lost track of her at Stoughton Corner."
+      },
+      {
+       "glyph": "flag",
+       "her": false,
+       "t": "**David Gardner** Of Hingham, who served with James in the same company."
+      },
+      {
+       "glyph": "flag",
+       "her": false,
+       "t": "**Peter Gardner** Of Hingham, who enlisted with James and marched with him from Boston to West Point in March 1781."
+      },
+      {
+       "glyph": "half",
+       "her": false,
+       "t": "**Nathaniel Leeds** The man who “took his place and served his time out”."
+      },
+      {
+       "glyph": "corner",
+       "her": false,
+       "t": "**Isaac Gardner** W.24267: another file from her father’s company, cited for the march to West Point."
+      },
+      {
+       "glyph": "letter",
+       "her": false,
+       "t": "**Abigail Adams** She wrote from the Braintree–Weymouth shore on 24 May 1775, after the Grape Island alarm."
+      },
+      {
+       "glyph": "date",
+       "her": false,
+       "t": "**Chloe Martin** Born Chloe Hough; she died in North Carolina on 17 March 1845, the day of the oath, leaving three children."
+      },
+      {
+       "glyph": "corner",
+       "her": false,
+       "t": "**Daniel Curtis** W.14550: the other Stoughton Corner file, the one with the scandal."
+      },
+      {
+       "glyph": "corner",
+       "her": false,
+       "t": "**Asa Smith** S.22519: an Orange County file that holds a child’s memory."
+      },
+      {
+       "glyph": "blank",
+       "her": false,
+       "t": "**Charlotte Battles** Her daughter, born 1792, who married Arunah Spear on 10 November 1819 (Bass 1883, p. 115)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Pictures and scenes to find",
+   "blocks": [
+    {
+     "type": "credits",
+     "ids": [
+      "meeting-house",
+      "east-braintree",
+      "farmhouse",
+      "old-ship",
+      "old-ship-interior",
+      "bunker-hill",
+      "lexington",
+      "warren-bridge",
+      "fraktur-a",
+      "fraktur-b",
+      "fraktur-heart",
+      "seal",
+      "hills",
+      "ledger",
+      "poorhouse",
+      "westpoint",
+      "button",
+      "saltbox",
+      "gravestone",
+      "father-119",
+      "hingham-221",
+      "hingham-223",
+      "hingham-225",
+      "hingham-226",
+      "weymouth-line-243",
+      "weymouth-line-247",
+      "bunker-hill-143",
+      "buttons-186",
+      "two-households-349",
+      "peace-314",
+      "peace-316",
+      "clip-cambridge",
+      "clip-fire",
+      "wikitree",
+      "trees-joined",
+      "tree-davis",
+      "tree-curtis-jr",
+      "findagrave-susan",
+      "banns-1790",
+      "will-1847",
+      "inventory-1847-1",
+      "inventory-1847-2",
+      "census-1800",
+      "census-1820",
+      "john-battles-stone",
+      "john-battles-stone-wide",
+      "bass-115",
+      "bass-116",
+      "bass-117",
+      "john-jr-death-1865",
+      "file-everyone",
+      "file-family-folded",
+      "gazette-1782-05-15",
+      "braintree-stone"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Pictures marked “stand-in” show a real, credited place or object in place of the one the files describe; a line drawing, marked “Scene to find”, is a placeholder drawn in code. No picture here was made by AI."
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "t": "A newspaper page from the week he died, May 1782",
+       "s": "S2 · Her father at the war · Chronicling America"
+      },
+      {
+       "t": "The justice’s table and chair, Braintree, 17 March 1845",
+       "s": "S8 · Her X, the room · the crit’s “a chair”"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Sources",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "National Archives: Samuel Allen, W.25,345, claim of Isaac Allen (NAID 53808624).",
+       "url": "https://catalog.archives.gov/id/53808624"
+      },
+      {
+       "t": "National Archives: James Bates, W.17245, claim of Mary Battles (NAID 53915702).",
+       "url": "https://catalog.archives.gov/id/53915702"
+      },
+      {
+       "t": "Find a Grave memorial 226130781: Susan Bates Battles, 1763–1851.",
+       "url": "https://www.findagrave.com/memorial/226130781"
+      },
+      {
+       "t": "Revolution Crossroads datasets on Hugging Face: OCR of the pension files and of Chronicling America, with tagged entities."
+      },
+      {
+       "t": "Chronicling America, Library of Congress: newspaper pages, public domain."
+      },
+      {
+       "t": "*Massachusetts Soldiers and Sailors of the Revolutionary War*, vol. 1, “Bates, James”."
+      },
+      {
+       "t": "Abigail Adams to John Adams, 24 May 1775."
+      },
+      {
+       "t": "C. J. Hutto and E. Gilbert, “VADER”, ICWSM 2014."
+      },
+      {
+       "t": "USDA-NRCS Soil Data Access (SSURGO); Macrostrat (CC BY 4.0); Open-Meteo elevation (Copernicus DEM, CC BY 4.0): asked live for the memento mori."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Thinking with",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "Walter Benjamin, “On the Concept of History” (1940), thesis IX: the angel of history."
+      },
+      {
+       "t": "Carlo Ginzburg, “Clues: Roots of an Evidential Paradigm”: reading the small, involuntary detail."
+      },
+      {
+       "t": "Natalie Zemon Davis, *Fiction in the Archives* (1987): every deposition is also a story someone shaped."
+      },
+      {
+       "t": "Michel-Rolph Trouillot, *Silencing the Past* (1995): what the archive was built not to keep."
+      },
+      {
+       "t": "Lev Manovich, “Database as Symbolic Form”: a database, not a narrative."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Credits",
+   "blocks": [
+    {
+     "type": "list",
+     "style": "lines",
+     "items": [
+      {
+       "t": "Research, writing and data: Aubrey, for PGDV 5200 Data Visualization at Parsons (Project 02, Revolution Crossroads)."
+      },
+      {
+       "t": "Built with Svelte; set in Instrument Serif and EB Garamond. The rings keep the colours of The Boiler Room’s style sheet, prototype 00."
+      },
+      {
+       "t": "Visual direction includes the song “Smith, Johnson, Williams, Brown” (artist credit to add)."
+      },
+      {
+       "t": "Machines: OCR and entity tagging in the dataset, VADER, a chatbot for one wrong pronoun, and AI help with the drafts and with building this prototype; every draft is marked V, U or F, and no image here was made by AI."
+      },
+      {
+       "t": "Scans: U.S. National Archives, public domain; pictures as credited above."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "note",
+     "text": "Paul Klee, *Angelus Novus*, 1920 (Israel Museum, Jerusalem); public domain."
+    }
+   ]
+  }
+ ]
+}

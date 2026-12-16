@@ -1,0 +1,360 @@
+{
+ "id": "S5",
+ "panels": [
+  {
+   "head": "Eight children.",
+   "people": [
+    "susannah",
+    "curtis",
+    "charlotte"
+   ],
+   "events": [
+    "1792-12-14",
+    "1813-06-01"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "tree",
+     "w": 900,
+     "aria": "Her eight children as a tree in flower, in Bass’s order, with her twenty-five grandchildren on the twigs; two pink vines join cousins who married",
+     "intro": "Eight children and twenty-five grandchildren, in Bass’s order. Point at anyone.",
+     "root": {
+      "her": "Susannah Battles",
+      "him": "Curtis Battles",
+      "sub": "m. 1788, Stoughton"
+     },
+     "children": [
+      {
+       "n": 1,
+       "name": "Lucy",
+       "dated": false,
+       "text": "No year in Bass. m. (1) Nathan Henry; (2) Reuben Rano. “Dead” by 1883.",
+       "kids": []
+      },
+      {
+       "n": 2,
+       "name": "Charlotte",
+       "person": "charlotte",
+       "dated": true,
+       "age": 25,
+       "text": "b. 1792 (Find a Grave). m. 10 Nov 1819, Arunah Spear. d. 1876.",
+       "kids": []
+      },
+      {
+       "n": 3,
+       "name": "John",
+       "dated": true,
+       "text": "Born about 1790: his death record gives 75 years 5 months in April 1865. m. 10 Feb 1825, Eunice Neff. d. 7 Apr 1865, consumption. Eight children.",
+       "kids": [
+        {
+         "name": "Susan",
+         "text": "b. 19 Sep 1825. m. John Rano of Granville, and lived there. d. 19 Sep 1874."
+        },
+        {
+         "name": "John Jr.",
+         "text": "b. 15 Jun 1829. m. 22 Jun 1862, Jane Chatbourn of Granville. d. 25 Dec 1865."
+        },
+        {
+         "name": "Patience",
+         "text": "b. 15 Sep 1831. m. 26 May 1860, John Brown."
+        },
+        {
+         "name": "Mary",
+         "young": true,
+         "text": "b. 31 Jan, d. 5 Mar 1833. Five weeks."
+        },
+        {
+         "name": "Mary H.",
+         "text": "b. 27 Dec 1836. m. 2 May 1855, Caleb N. Stockwell of South Royalston, Mass., and lives there."
+        },
+        {
+         "name": "Lucinda B.",
+         "text": "b. 1 May 1839. m. 25 Dec 1858, Melvin Watson of Granville. d. there 22 Oct 1872."
+        },
+        {
+         "name": "Lanora Jane",
+         "text": "b. 15 Jun 1842. m. Edmund Chatbourn of Granville; lives there."
+        },
+        {
+         "name": "William L.",
+         "text": "b. 12 Oct 1849. Married; lives at Lowell, Mass."
+        }
+       ],
+       "age": 23
+      },
+      {
+       "n": 4,
+       "name": "James Bates",
+       "dated": true,
+       "age": 32,
+       "text": "b. 20 Jul 1799. m. (1) 1 Dec 1831, Hannah Spear; (2) 21 Jul 1849, Esther Thayer. d. 14 Apr 1883. Four children.",
+       "kids": [
+        {
+         "name": "Mary Maria",
+         "text": "b. 9 Jan 1833. m. 22 Apr 1849, William Sumner. d. about 1855."
+        },
+        {
+         "name": "William James",
+         "young": true,
+         "text": "b. 23 Jun 1837. d. 3 May 1839, not yet two."
+        },
+        {
+         "name": "Rosina Rhoda",
+         "text": "b. 9 Mar 1840. m. Rensellear Hurd of Maine; lives in Lowell, Mass."
+        },
+        {
+         "name": "Charles James",
+         "text": "b. 23 Nov 1842. m. about 1866, Mrs. Jane (Chatbourn) Battles; lives in Lowell, Mass."
+        }
+       ]
+      },
+      {
+       "n": 5,
+       "name": "Nancy",
+       "dated": false,
+       "text": "No year in Bass. m. 5 Apr 1832, Hiram Bass. d. 28 Apr 1882.",
+       "kids": []
+      },
+      {
+       "n": 6,
+       "name": "Beriah",
+       "dated": true,
+       "age": 36,
+       "text": "b. 2 Jan 1803. m. 12 Sep 1821, Betsey Hunt. d. 17 Jun 1879. Nine children.",
+       "kids": [
+        {
+         "name": "Jason",
+         "text": "b. 11 Mar 1822. m. 26 Jun 1849, Emily M. Cushman. Four children: Joseph Densmore, Dana Judson, Flora Emma, Ida May."
+        },
+        {
+         "name": "Ira",
+         "text": "b. 21 Jan 1824. m. 2 Jan 1842, Sally Burridge. Two children: George William, killed 27 May 1863 at the siege of Port Hudson, La.; and Emariah."
+        },
+        {
+         "name": "Almon",
+         "text": "m. (1) 5 Dec 1850, Rachel Lamanda Riford; (2) 11 Jan 1880, Marion F. Hall of Brookfield. Moved to Benton Harbor, Mich., in 1872. Four children.",
+         "dated": false
+        },
+        {
+         "name": "Elvira M.",
+         "text": "m. 28 Mar 1853, Milo Spear; survives him at Nashua, Iowa.",
+         "dated": false
+        },
+        {
+         "name": "Emery",
+         "young": true,
+         "text": "b. 21 Mar 1831. “Killed by cars,” 11 Mar 1851, two months after his grandmother."
+        },
+        {
+         "name": "Mason",
+         "text": "b. 27 Jun 1833. m. 11 Feb 1856, Roxy Ann Battles, his cousin. Two children: Emery Curtis, Leaphy Betsey."
+        },
+        {
+         "name": "Betsey E.",
+         "text": "m. 1 Jan 1852, Samuel Riford Jr.; survives him.",
+         "dated": false
+        },
+        {
+         "name": "Charlotte M.",
+         "text": "b. Sep 1839. m. 18 Aug 1859, Thomas Flanders of Rochester. d. 26 Jun 1871."
+        },
+        {
+         "name": "Joseph",
+         "young": true,
+         "text": "b. Jun 1841. d. 1 Oct 1848, aged seven."
+        }
+       ]
+      },
+      {
+       "n": 7,
+       "name": "Mary",
+       "dated": true,
+       "age": 39,
+       "text": "b. 1 Jan 1806. m. 19 Dec 1822, William H. Brown. d. 9 Mar 1881.",
+       "kids": []
+      },
+      {
+       "n": 8,
+       "name": "Curtis Jr.",
+       "dated": false,
+       "text": "No year in Bass. m. 28 Mar 1832, Relief Hunt. Went West about 1843; “now dead”. Four children.",
+       "kids": [
+        {
+         "name": "Azro",
+         "text": "Went West, married, and lives there.",
+         "dated": false
+        },
+        {
+         "name": "Allen",
+         "text": "b. Jun 1837. m. Mary Jane Sumner and settled West; now in Minn."
+        },
+        {
+         "name": "Roxy Ann",
+         "text": "b. 29 Jan 1839. m. 11 Feb 1856, Mason Battles, her cousin."
+        },
+        {
+         "name": "Dora Ann",
+         "text": "b. Jun 1841. Went to Iowa; married and died there."
+        }
+       ]
+      }
+     ],
+     "loops": [
+      {
+       "a": [
+        "Beriah",
+        "Mason"
+       ],
+       "b": [
+        "Curtis Jr.",
+        "Roxy Ann"
+       ],
+       "label": "cousins, m. 1856",
+       "marks": [
+        "V"
+       ],
+       "note": "Bass gives the wedding in both entries: Mason (p. 116) and Roxy Ann (pp. 116–117), 11 Feb 1856."
+      },
+      {
+       "a": [
+        "James Bates",
+        "Charles James"
+       ],
+       "b": [
+        "John",
+        "John Jr."
+       ],
+       "label": "his cousin’s widow, m. c.1866",
+       "marks": [
+        "U"
+       ],
+       "note": "Bass: Charles James m. about 1866 “Mrs. Jane (Chatbourn) Battles”; John Jr. m. Jane Chatbourn in 1862 and d. Dec 1865. That she is the same Jane is our reading."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Bass, History of Braintree, Vermont, 1883, pp. 115–117; Find a Grave 226130781 (Charlotte).",
+     "style": "src"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "1800",
+       "t": "Stoughton: Curtis 31, Susannah 33, her mother Mary 58; two boys and three girls under ten. Eight in the house.",
+       "s": "US census, Stoughton, Elijah Dunbar’s division [V]"
+      },
+      {
+       "k": "1820",
+       "t": "Braintree, Vt., 7 August: Curtis 51, Susannah 53, Mary 78; Beriah 17, Curtis Jr. and Mary under 16. Six in the house; one in agriculture, one in manufactures.",
+       "s": "US census, Braintree, Orange Co. [V]"
+      }
+     ]
+    }
+   ],
+   "margin": "WikiTree gives Curtis Jr. a birth “c.1812”; Bass gives no year, so the tree gives none."
+  },
+  {
+   "head": "The pages.",
+   "people": [
+    "susannah",
+    "curtis",
+    "mary"
+   ],
+   "events": [],
+   "places": [
+    "stoughton",
+    "braintreeVT"
+   ],
+   "drop": 0.2,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "census-1800",
+       "h": 0.5,
+       "doc": true
+      },
+      {
+       "id": "census-1820",
+       "h": 0.5,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "1800, Stoughton, Elijah Dunbar's division: Jonathan, Curtis and Edward Battle on three lines together; eight in Curtis's house. 1820, Braintree, Vermont: six in the house, among the Leeds, Hunts, Spears and Basses. [V: US census]"
+     ]
+    },
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "bass-115",
+       "h": 0.22,
+       "doc": true
+      },
+      {
+       "id": "bass-116",
+       "h": 0.6,
+       "doc": true
+      },
+      {
+       "id": "bass-117",
+       "h": 0.12,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "Bass, History of Braintree, Vermont, 1883, pp. 115–117: the Battles entry, the children and their children. [V]"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "A son's card.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "john-jr-death-1865",
+       "h": 0.42,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "John, the first son: farmer, 75 years 5 months, born Stoughton, died of consumption at Braintree, 7 April 1865. Father Curtiss Battles; mother Susan. By the card's age he was born about November 1789; death-card ages are approximate. [V: Vermont vital records; U: the arithmetic]"
+     ]
+    }
+   ]
+  }
+ ]
+}

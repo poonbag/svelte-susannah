@@ -1,0 +1,299 @@
+{
+ "id": "SX",
+ "panels": [
+  {
+   "head": "How she was found.",
+   "people": [
+    "susannah",
+    "samuelSpear",
+    "nathan"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53808624-p13",
+       "h": 0.7,
+       "crop": "herMark"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "text",
+         "paras": [
+          "8 Nov 2026, a random draw of pages (seed 4775, draw 37), scored by VADER for sentiment; hers was the most negative page in the draw, at −0.992, and the score was wrong — it was the clerk’s formula, not her grief. [V: WORKED_EXAMPLE]"
+         ],
+         "size": "cap"
+        }
+       ],
+       "width": "medium"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "The line.",
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [
+    "stoughton",
+    "braintreeVT"
+   ],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "trees-joined",
+       "h": 0.44,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "line",
+     "items": [
+      {
+       "t": "Susannah & Curtis",
+       "end": false
+      },
+      {
+       "t": "Curtis Jr., born in Stoughton: “m. March 28, 1832, Relief Hunt; went West about 1843; now dead”",
+       "arrow": "[V: Bass 1883, p.116: a printed source, not a tree]",
+       "end": false
+      },
+      {
+       "t": "m. Mary Ann Hunt at Dubuque, Iowa, December 1850",
+       "arrow": "[U: WikiTree]",
+       "end": false
+      },
+      {
+       "t": "Roseanna Battles (c.1857–1936), m. Edward Lugrin, born at Lugrin, Haute-Savoie, France",
+       "arrow": "[U: the trees]",
+       "end": false
+      },
+      {
+       "t": "Edward Lugrain (1891–1958)",
+       "arrow": "[U: the trees]",
+       "end": false
+      },
+      {
+       "t": "Joseph Leo Lugrain (1910–1960), m. Florentine Reding",
+       "arrow": "[U: the trees]",
+       "end": false
+      },
+      {
+       "t": "Joseph F. “Joe” Davis, formerly Lugrain",
+       "arrow": "[U: the trees]",
+       "end": true
+      }
+     ]
+    }
+   ],
+   "margin": "Bass names four children of Curtis Jr., Azro, Allen, Roxy Ann and Dora Ann, and no Roseanna [V: Bass 1883, pp. 116–117]; she was born after the book’s informant lost touch, which fits c.1857 and the second marriage. [U: the inference]"
+  },
+  {
+   "head": "The trees.",
+   "people": [
+    "curtis"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.24,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "pics",
+         "items": [
+          {
+           "id": "tree-davis",
+           "h": 0.42,
+           "doc": true
+          }
+         ]
+        },
+        {
+         "type": "note",
+         "text": "a tree, not a record.",
+         "style": "src"
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "pics",
+         "items": [
+          {
+           "id": "tree-curtis-jr",
+           "h": 0.42,
+           "doc": true
+          }
+         ]
+        },
+        {
+         "type": "note",
+         "text": "a tree, not a record.",
+         "style": "src"
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "pics",
+         "items": [
+          {
+           "id": "findagrave-susan",
+           "h": 0.42,
+           "doc": true
+          }
+         ]
+        },
+        {
+         "type": "note",
+         "text": "a tree, not a record.",
+         "style": "src"
+        }
+       ]
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "Two Joe Davises.",
+   "people": [],
+   "events": [],
+   "places": [],
+   "drop": 0.1,
+   "blocks": [
+    {
+     "type": "text",
+     "paras": [
+      "The Joe Davis of the obituary and WikiTree’s Joe Davis, formerly Lugrain, do not agree on birth year, parents, wife or state. [U]"
+     ],
+     "size": "cap"
+    },
+    {
+     "type": "table",
+     "head": [
+      "",
+      "the obituary",
+      "the tree"
+     ],
+     "rows": [
+      [
+       "born",
+       "8 May 1936",
+       "c.1930"
+      ],
+      [
+       "parents",
+       "Millard and Theresa Davis",
+       "Lugrain and Reding"
+      ],
+      [
+       "wife",
+       "named; not named here",
+       "another name; not named here"
+      ],
+      [
+       "state",
+       "Delaware",
+       "Iowa: Dubuque"
+      ]
+     ],
+     "firstColHead": true
+    },
+    {
+     "type": "note",
+     "text": "Until one record joins them, this is not him.",
+     "style": "flag"
+    }
+   ],
+   "width": "wide"
+  },
+  {
+   "head": "The grave.",
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "iframe",
+     "src": "https://maps.google.com/maps?q=43.97005,-72.68810&t=k&z=18&output=embed",
+     "w": 560,
+     "h": 420,
+     "title": "Satellite view: Braintree Hill Cemetery, Hockman Hill Road, Braintree, Vermont, at 43.97005 N, 72.68810 W"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Braintree Hill Cemetery, Hockman Hill Road; the photographer stood here in May 2023. [V]"
+     ],
+     "size": "cap"
+    },
+    {
+     "type": "distance",
+     "lat": 43.97005,
+     "lon": -72.6881,
+     "to": "her grave"
+    }
+   ]
+  },
+  {
+   "head": "Misread.",
+   "people": [
+    "susannah"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.14,
+   "blocks": [
+    {
+     "type": "note",
+     "text": "The machines misread her, too: Susanah, Hannah, Samuel Atkin, and an age of 88 where the first digit is a blot."
+    },
+    {
+     "type": "ink",
+     "crop": "dancing",
+     "w": 560
+    },
+    {
+     "type": "note",
+     "text": "The scribe struck out “dancing” in “those dancing towns”, and the OCR kept it anyway."
+    }
+   ]
+  }
+ ]
+}

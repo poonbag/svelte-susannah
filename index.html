@@ -1,0 +1,29 @@
+<!doctype html>
+<!--
+  The page you see in development (npm run dev). It plays the part of your Webflow page:
+  an empty <div data-her-mark> that the app draws into, and the two Google fonts.
+  On Webflow you paste almost exactly this <div> into a Code Embed (tutorial step 30).
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <title>Her Mark · Susannah Battles, 1766–1851</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap"
+    />
+    <style>
+      /* only for this test page: no white border round the app */
+      body { margin: 0; background: #eaf0ed; }
+    </style>
+  </head>
+  <body>
+    <!-- the app draws itself in here; data-base says where the data and pictures live -->
+    <div data-her-mark data-base="/"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

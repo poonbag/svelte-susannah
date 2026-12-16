@@ -1,0 +1,602 @@
+{
+ "id": "S7",
+ "panels": [
+  {
+   "head": "Two crosses.",
+   "people": [
+    "mary",
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "ink",
+       "crop": "maryMarkPaper",
+       "w": 300,
+       "caption": "Mary",
+       "page": "53915702-p04"
+      },
+      {
+       "type": "ink",
+       "crop": "markPaper",
+       "w": 330,
+       "caption": "Susannah",
+       "page": "53915702-p06",
+       "her": true
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "ink",
+     "crop": "curtisSigns",
+     "w": 280,
+     "caption": "Curtis, in his own hand",
+     "page": "53915702-p07"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "In 1837 there were two crosses on the paperwork, mother’s and daughter’s. Curtis signed his name. [V]"
+     ],
+     "size": "cap"
+    }
+   ]
+  },
+  {
+   "head": "Loosely and inartificially drawn.",
+   "people": [
+    "curtis"
+   ],
+   "events": [
+    "1842-03-15"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.2,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "This declaration is very loosely and inartificially drawn. It may be considered, however, as containing the substance of a good declaration, and all the facts which would be necessary to a recovery, if they had been properly set forth. The consideration of the promise, the authority of the agents who made the promise, the promise and the breach, are set forth, and, after a verdict, we are inclined to sustain it. The judgment of the county court is therefore affirmed.",
+     "who": "Williams, Ch. J., 15 March 1842"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Curtis Battles v. Town of Braintree, 14 Vt. 348: the county court’s judgment for Curtis, affirmed. I. B. Peck for him; E. Weston and L. B. Vilas for the town. [V]"
+     ],
+     "size": "cap"
+    }
+   ]
+  },
+  {
+   "head": "Fifty-five years on, Susannah and her mother file for her father’s pension.",
+   "people": [
+    "mary",
+    "susannah"
+   ],
+   "events": [
+    "law-1831-03-04",
+    "law-1836-07-04",
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53915702-p02",
+       "h": 0.72,
+       "crop": "money"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "coins",
+         "total": "$560",
+         "parts": [
+          [
+           "$520",
+           "arrears"
+          ],
+          [
+           "$40",
+           "allowance"
+          ]
+         ],
+         "n": 14,
+         "value": 40,
+         "title": "$40 of arrears: half-year {i} from 4 March 1831",
+         "lastTitle": "$40: the semi-annual allowance ending 4 March 1838",
+         "dates": [
+          [
+           "4 March 1831",
+           "the pension is dated from"
+          ],
+          [
+           "4 Sept 1837",
+           "arrears end"
+          ],
+          [
+           "1838",
+           "certificate issued"
+          ]
+         ],
+         "fig": "$80 a year, back-dated six and a half years.",
+         "page": "53915702-p02"
+        },
+        {
+         "type": "text",
+         "paras": [
+          "$80 a year from 4 March 1831; certificate 13 January 1838; sent Hon. H. Everett, Ho. of Reps; $520 + $40 = $560. [V: W.17245 p.2]"
+         ],
+         "size": "cap"
+        }
+       ],
+       "width": "wide"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "70 years.",
+   "people": [
+    "susannah",
+    "mary"
+   ],
+   "events": [
+    "1766-10-04",
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0.32,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "I resided with my Mother … from my birth until this time",
+     "who": "Susannah, 1837",
+     "by": "susannah",
+     "page": "53915702-p06"
+    },
+    {
+     "type": "timeline",
+     "from": 1764,
+     "to": 1840,
+     "ticks": [
+      1770,
+      1780,
+      1790,
+      1800,
+      1810,
+      1820,
+      1830,
+      1840
+     ],
+     "w": 560,
+     "rows": [
+      {
+       "label": "",
+       "from": "1766-10-04",
+       "to": "1837-07-31",
+       "tone": "her",
+       "title": "Susannah with her mother, 1766–1837"
+      }
+     ],
+     "events": [
+      {
+       "at": 1775.3,
+       "label": "father to war",
+       "event": "1775-04-19"
+      },
+      {
+       "at": 1782.37,
+       "label": "he dies; Mary remarries",
+       "event": "1782-05-15"
+      },
+      {
+       "at": 1788.41,
+       "label": "she marries Curtis",
+       "event": "1788-06-01"
+      },
+      {
+       "at": 1792.95,
+       "label": "John dies",
+       "event": "1792-12-14"
+      },
+      {
+       "at": 1813.42,
+       "label": "north to Vermont",
+       "event": "1813-06-01"
+      },
+      {
+       "at": 1837.58,
+       "label": "they swear together",
+       "event": "1837-07-31"
+      }
+     ],
+     "aria": "Seventy years in her mother’s house, 1766–1837, with what happened inside them"
+    },
+    {
+     "type": "note",
+     "text": "years with her mother; she never left"
+    }
+   ]
+  },
+  {
+   "head": "Persons of credibility.",
+   "people": [
+    "parish",
+    "mary",
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53915702-p08",
+       "h": 0.7
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "quote",
+         "text": "& that all of said persons are known to be persons of credibility",
+         "who": "the clerk of the Probate Court",
+         "by": "parish",
+         "page": "53915702-p08",
+         "scan": false
+        }
+       ],
+       "width": "narrow"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "The catalyst.",
+   "people": [
+    "mary",
+    "parish",
+    "hingham",
+    "susannah"
+   ],
+   "events": [
+    "law-1836-07-04",
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0.12,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "4 July 1836",
+       "t": "An Act gives pensions to the widows of Revolutionary soldiers. [V: p.3]"
+      },
+      {
+       "k": "3 March 1837",
+       "t": "The explanatory Act lets in widows who had remarried, provided they were widows again. [V: p.2, p.3]"
+      },
+      {
+       "k": "J. H. Parish",
+       "t": "of Randolph, clerk of the Probate Court, gets the case up. [V: p.34]"
+      },
+      {
+       "k": "1 Aug 1837",
+       "t": "“I herewith forward to the Department the declaration of widow Mary Bates.” [V: p.34]"
+      },
+      {
+       "k": "Mr. Savil",
+       "t": "searches Hingham’s records; finds the intention, not the marriage; finds Susannah’s birth, 1766. [V: p.34]"
+      },
+      {
+       "k": "75 to 82",
+       "t": "The five Hingham men who swore for James. [V: pp.17–26]"
+      }
+     ]
+    }
+   ],
+   "width": "wide",
+   "margin": "The clerk who signs the oaths writes J. K. Parish (p.8); the drafts and pension_flow.csv have J. H."
+  },
+  {
+   "head": "The same day.",
+   "people": [
+    "mary",
+    "susannah"
+   ],
+   "events": [
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0.4,
+   "blocks": [
+    {
+     "type": "ring",
+     "items": [
+      {
+       "name": "Mary and Susannah Battles, W.17245 · Vermont · theirs",
+       "page": "53915702-p03",
+       "hers": true
+      },
+      {
+       "name": "Samuel Hewes, W.23259 · N.H. · inside: Isa Davis, Betty Newell",
+       "url": "https://catalog.archives.gov/id/54860504?objectPage=26"
+      },
+      {
+       "name": "Benjamin Pierce, R.8240 · New Hampshire · inside: Amos Merton, Timothy Merton, Royall Tyler",
+       "url": "https://catalog.archives.gov/id/196399586?objectPage=23"
+      },
+      {
+       "name": "William Smith, R.9874 · Massachusetts · inside: Hon S Miller, George Luther, Wm Smith",
+       "url": "https://catalog.archives.gov/id/196680178?objectPage=8"
+      },
+      {
+       "name": "Benjamin Ball, W.23515 · Continental Mass. · inside: John Sergeant, Leavitt, G. Paulinus",
+       "url": "https://catalog.archives.gov/id/53876199?objectPage=2"
+      },
+      {
+       "name": "William G Bryant, S.3049 · Va. · inside: Horatio Mancey",
+       "url": "https://catalog.archives.gov/id/54090770?objectPage=14"
+      },
+      {
+       "name": "Daniel Teaney, W.6252 · Pennsylvania · inside: Captain Edwards, Daniel Keane, W. W. Tyler",
+       "url": "https://catalog.archives.gov/id/196738879?objectPage=37"
+      },
+      {
+       "name": "Edmond Love, S.4563 · North Carolina · inside: Ira A. Smith, Armstrong, Edmond Love",
+       "url": "https://catalog.archives.gov/id/196210679?objectPage=16"
+      },
+      {
+       "name": "Peter Karr, W.5892 · New Jersey · inside: J. L. Edwards, Peter Harr, Phil Dickinson",
+       "url": "https://catalog.archives.gov/id/196095502?objectPage=59"
+      },
+      {
+       "name": "John Stanclift, S.14612 · Connecticut · inside: Colonel Bradley, Captain Wright, Ebenezer D. Garrison",
+       "url": "https://catalog.archives.gov/id/196710341?objectPage=41"
+      },
+      {
+       "name": "Jacob Vanmeter, W.8798 · Va. · inside: Jacob Vanmeter",
+       "url": "https://catalog.archives.gov/id/111455773?objectPage=39"
+      },
+      {
+       "name": "Henry Miller, W.3283 · Pennsylvania · inside: Henry Miller, Jacob Barrick, Mary M. Miller",
+       "url": "https://catalog.archives.gov/id/196253981?objectPage=2"
+      },
+      {
+       "name": "Rufus Davis, W.23714 · Mass. Navy · inside: Sason Butler, Rufus Davis, Thomas Durdham",
+       "url": "https://catalog.archives.gov/id/54129807?objectPage=60"
+      },
+      {
+       "name": "Daniel Sutherland, S.32545 · North Carolina · inside: F. Ruder, E. Woodruff, James Manders",
+       "url": "https://catalog.archives.gov/id/144286885?objectPage=3"
+      },
+      {
+       "name": "Conrad Stengel, W.5926 · Pennsylvania · inside: Catharine Brenge~~r~~, C. Stengel, N. Corey",
+       "url": "https://catalog.archives.gov/id/144256865?objectPage=25"
+      },
+      {
+       "name": "Prosper Rose, S.35 · Connecticut · inside: Capt Joshua Dawner, Joseph Lord I know Ward, Brother Rose",
+       "url": "https://catalog.archives.gov/id/144226464?objectPage=94"
+      },
+      {
+       "name": "Samuel Humphrey, S.28771 · Continental Conn. · inside: Mr. Cole, Humphrey, Col. S.",
+       "url": "https://catalog.archives.gov/id/54959456?objectPage=21"
+      },
+      {
+       "name": "Samuel Brees, S.22143 · New Jersey · inside: Jacob Sex, Admiral C. Phillips, John L. Sprague",
+       "url": "https://catalog.archives.gov/id/54042595?objectPage=2"
+      },
+      {
+       "name": "Samuel Ramsey, S.21437 · Georgia · inside: J. L. Edwards, Samuel Ramsay",
+       "url": "https://catalog.archives.gov/id/144219606?objectPage=17"
+      },
+      {
+       "name": "Timothy Ross, S.21898 · Massachusetts · inside: John Baker, Joseph Newell, B.C. Perkins",
+       "url": "https://catalog.archives.gov/id/196305835?objectPage=48"
+      },
+      {
+       "name": "Robert Layton, S.46638 · Virginia · inside: Wm Smith, Jn. Brockenbrough, Robert Layton",
+       "url": "https://catalog.archives.gov/id/196159600?objectPage=98"
+      },
+      {
+       "name": "William Becker, S.12190 · New York · inside: Wm. Becker, J. L. Edwards, Elias Holliday",
+       "url": "https://catalog.archives.gov/id/53932942?objectPage=19"
+      },
+      {
+       "name": "Charles Wood, S.42084 · N. C. · inside: A. D. HILLER, Philip Taylor, William Lytle",
+       "url": "https://catalog.archives.gov/id/111760892?objectPage=17"
+      },
+      {
+       "name": "Stephen Webster, W.15467 · N.H. · inside: Mary, Anna Choeat, Taylor",
+       "url": "https://catalog.archives.gov/id/111531855?objectPage=41"
+      },
+      {
+       "name": "Jacob Becker, S.12135 · New York · inside: Jacob Becker, Mr. Becker, J. L. Edwards",
+       "url": "https://catalog.archives.gov/id/53932606?objectPage=38"
+      },
+      {
+       "name": "John Cottrill, S.39597 · Va. · inside: John Coats",
+       "url": "https://catalog.archives.gov/id/54308186?objectPage=62"
+      },
+      {
+       "name": "John Hardyman, R.14719 · Va. Va. Sea Service · inside: J. H. Meath",
+       "url": "https://catalog.archives.gov/id/54792259?objectPage=10"
+      },
+      {
+       "name": "Francis Lang, W.10188 · Maryland · inside: Wm. Johnson, Geo. C. Whiting, Francis Lang",
+       "url": "https://catalog.archives.gov/id/196149615?objectPage=31"
+      },
+      {
+       "name": "Sampson Wood, S.42079 · N.C. · inside: Sampson Wood, William Lytle, Walter A. Wood",
+       "url": "https://catalog.archives.gov/id/111766264?objectPage=7"
+      },
+      {
+       "name": "William Morgan, W.15085 · Massachusetts · inside: William Ferson, Mark, John Howard",
+       "url": "https://catalog.archives.gov/id/196280542?objectPage=17"
+      },
+      {
+       "name": "Abiel Sherman, S.49291 · New York · inside: Henry Sherman, Olive, Henry Howard",
+       "url": "https://catalog.archives.gov/id/196616518?objectPage=27"
+      },
+      {
+       "name": "James Butler, R.1545 · [BLANK] · inside: James Butler, Jacob Kneply, Henry D. Willett",
+       "url": "https://catalog.archives.gov/id/54127888?objectPage=8"
+      },
+      {
+       "name": "John Hatcher, W.7677 · Va. · inside: John Hatcher, Captain Thomas Thwest, Martha Davis",
+       "url": "https://catalog.archives.gov/id/54822666?objectPage=16"
+      },
+      {
+       "name": "John Bowers, R.1073 · Conn. · inside: Barney Bowers, Sarah Bowers, Ephrus Bowers",
+       "url": "https://catalog.archives.gov/id/54021328?objectPage=11"
+      },
+      {
+       "name": "a file the data counts but does not name",
+       "blank": true
+      }
+     ],
+     "center": "35",
+     "sub": "files",
+     "size": 190
+    },
+    {
+     "type": "note",
+     "text": "files sworn on 31 July 1837"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "Her file.",
+   "people": [
+    "mary",
+    "susannah",
+    "james",
+    "curtis",
+    "lane",
+    "marsh",
+    "hobart",
+    "dgardner",
+    "pgardner"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "pagegrid",
+     "pages": [
+      "53915702-p01",
+      "53915702-p02",
+      "53915702-p03",
+      "53915702-p04",
+      "53915702-p05",
+      "53915702-p06",
+      "53915702-p07",
+      "53915702-p08",
+      "53915702-p09",
+      "53915702-p24"
+     ],
+     "remote": [
+      {
+       "n": 17,
+       "title": "Lot Marsh remembers Bates (p. 17)",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=17"
+      },
+      {
+       "n": 19,
+       "title": "Edmund Hobart remembers Bates (p. 19)",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=19"
+      },
+      {
+       "n": 22,
+       "title": "David Gardner remembers Bates (p. 22)",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=22"
+      },
+      {
+       "n": 26,
+       "title": "Peter Gardner remembers Bates (p. 26)",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=26"
+      }
+     ],
+     "hers": [
+      "53915702-p06",
+      "53915702-p08",
+      "53915702-p09"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "No act, no pension.",
+   "people": [
+    "lois",
+    "isaac"
+   ],
+   "events": [
+    "law-1843-03-03",
+    "1843-03-08"
+   ],
+   "places": [],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "icons",
+     "items": [
+      {
+       "glyph": "act",
+       "t": "**3 March 1843**"
+      },
+      {
+       "days": 4,
+       "t": "4 days"
+      },
+      {
+       "glyph": "tally",
+       "t": "Lois dies"
+      },
+      {
+       "glyph": "coin",
+       "t": "Isaac is owed"
+      }
+     ]
+    }
+   ],
+   "width": "narrow"
+  }
+ ]
+}

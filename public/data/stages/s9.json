@@ -1,0 +1,212 @@
+{
+ "id": "S9",
+ "panels": [
+  {
+   "head": "The stone.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1847-04-05",
+    "1851-01-15"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "braintree-stone",
+       "h": 0.8
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "One slate for the two of them, on Braintree Hill: Curtis Battles, died April 5, 1847, aged 78 years; Susan Battles, died Jan. 15, 1851, aged 88 years. [V: Find a Grave 226130781]"
+     ]
+    },
+    {
+     "type": "list",
+     "style": "inline",
+     "items": [
+      {
+       "t": "226130766",
+       "url": "https://www.findagrave.com/memorial/226130766"
+      },
+      {
+       "t": "226130781",
+       "url": "https://www.findagrave.com/memorial/226130781"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "What he left in his will.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1847-04-05"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "will-1847",
+       "h": 0.4,
+       "doc": true
+      },
+      {
+       "id": "inventory-1847-1",
+       "h": 0.62,
+       "doc": true
+      },
+      {
+       "id": "inventory-1847-2",
+       "h": 0.62,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Curtis’s will, 2 April 1847, three days before he died: a dollar to each lawful child, “all the rest of my property of whatever name or nature to Susanner Battles my lawful wife.” [V: Randolph District Probate; FamilySearch] On 14 June two neighbours, James Spear and Charles Brackett, counted what that was. [V: inventory, recorded vol. 18 p. 414, 31 July 1847]"
+     ],
+     "size": "cap"
+    },
+    {
+     "type": "note",
+     "text": "Two acres, not the Bass farm; $172.87 of it owed to him on paper. Thirty-three pieces of linen for two people.",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "What was in the house.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1847-04-05"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.12,
+   "blocks": [
+    {
+     "type": "img",
+     "src": "remake/charts/inventory-glyphs.svg",
+     "alt": "The inventory of 14 June 1847 as a wall of small pictures: a house, a barn, two acres, a cow, a waggon, a stove, three beds, six woolen sheets, sixteen sheets, eleven pillow cases, three bedsteads, a clock, two looking glasses, two bureaus, a chest, two tables, a rocking chair, seven chairs, crockery, kettles, a pot, ten tin pans, tubs, a pail, five barrels, a saw, a shovel, an axe, nine cord of wood, a pig, and three notes.",
+     "w": 900
+    },
+    {
+     "type": "note",
+     "text": "Everything two neighbours counted in the house on 14 June 1847, one picture per thing. [V: the inventory]",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "Four words.",
+   "people": [
+    "susannah"
+   ],
+   "events": [
+    "1851-01-15"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.32,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "killed by cars, March 11, 1851",
+     "who": ""
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Her grandson Emery, nineteen, eight weeks after her burial. [V: Bass p.116]"
+     ],
+     "size": "cap"
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "The dates.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1847-04-05",
+    "1851-01-15"
+   ],
+   "places": [],
+   "drop": 0.1,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "days",
+     "items": [
+      {
+       "k": "Monday 5 April 1847",
+       "t": "Curtis, 78 [V: headstone; Find a Grave 226130766]"
+      },
+      {
+       "k": "Wednesday 15 January 1851",
+       "t": "her: the stone says 88; she had said 84 [V: Find a Grave 226130781; her age from 1766, her own count (W.17245 p.6; W.25,345 p.12)]"
+      }
+     ]
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "Braintree Hill.",
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "meeting-house",
+       "h": 0.56
+      },
+      {
+       "id": "hills",
+       "h": 0.36
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

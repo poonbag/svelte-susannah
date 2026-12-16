@@ -1,0 +1,546 @@
+{
+ "id": "S6",
+ "panels": [
+  {
+   "head": "Two Braintrees.",
+   "people": [
+    "susannah",
+    "curtis",
+    "mary",
+    "lois"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeMA",
+    "braintreeVT"
+   ],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "img",
+     "src": "remake/charts/two-braintrees.webp",
+     "alt": "The two Braintrees on a grid of latitude and longitude: Braintree, Mass., at 42.2 N, 71.0 W, and Braintree, Vt., at 44.0 N, 72.7 W, joined by her arc of 1813 and Lois Allen’s, to her son, about 1821",
+     "h": 0.6
+    },
+    {
+     "type": "note",
+     "text": "240 km apart, as the crow flies",
+     "style": "lead"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "She lived within fifteen miles of the first for forty-six years and died in the second. [V]"
+     ],
+     "size": "cap"
+    },
+    {
+     "type": "note",
+     "text": "08_two_braintrees: placed as drawn, recoloured",
+     "style": "src"
+    }
+   ],
+   "margin": "The drafts give 190 km; the two points they name, 42.22 N 71.00 W and 44.00 N 72.68 W, are 240 km (149 miles) apart as the crow flies."
+  },
+  {
+   "head": "The country, 1813.",
+   "people": [
+    "susannah",
+    "lois"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeMA",
+    "braintreeVT"
+   ],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "img",
+       "src": "remake/charts/two-braintrees-country.webp",
+       "alt": "The United States in 1813 with New England boxed, and the box drawn again large: Braintree, Mass., to Braintree, Vt., her arc of 1813, and Lois Allen’s to Morristown, Vt.",
+       "h": 0.42
+      },
+      {
+       "type": "img",
+       "src": "remake/charts/two-braintrees-1813.webp",
+       "alt": "The two Braintrees on the boundaries of 1813, the year she went north: Braintree, Vt., with Johnson, Morristown and Montpelier to the north; Braintree, Mass., with Chelsea and Stoughton; her arc of 1813, and Lois Allen’s, to her son, about 1821",
+       "h": 0.42
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "note",
+     "text": "08_two_braintrees, the zoom pair: placed as drawn, recoloured; boundaries as of April 1813",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "Braintree to Braintree.",
+   "people": [
+    "susannah",
+    "samuelAllen",
+    "james",
+    "arannah"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeMA",
+    "braintreeVT",
+    "stoughton",
+    "hingham",
+    "weymouth",
+    "boston",
+    "westPoint"
+   ],
+   "drop": 0.12,
+   "blocks": [
+    {
+     "type": "map",
+     "extent": {
+      "lat0": 41.3,
+      "lat1": 44.3,
+      "lon0": -74.3,
+      "lon1": -70.5
+     },
+     "w": 340,
+     "h": 370,
+     "points": [
+      {
+       "lat": 42.24,
+       "lon": -70.89,
+       "name": "Hingham",
+       "title": "Hingham, Mass.: edge of Hingham during the war",
+       "at": [
+        8,
+        12,
+        "start"
+       ],
+       "big": false
+      },
+      {
+       "lat": 42.22,
+       "lon": -70.94,
+       "name": "Weymouth",
+       "title": "Weymouth, Mass.: born here, 1766",
+       "at": [
+        8,
+        -2,
+        "start"
+       ],
+       "big": false
+      },
+      {
+       "lat": 42.22,
+       "lon": -71,
+       "name": "Braintree",
+       "title": "Braintree, Mass.: the poor house; Samuel Allen",
+       "at": [
+        -8,
+        4,
+        "end"
+       ],
+       "big": true
+      },
+      {
+       "lat": 42.12,
+       "lon": -71.1,
+       "name": "Stoughton",
+       "title": "Stoughton, Mass.: the Battles house",
+       "at": [
+        -8,
+        14,
+        "end"
+       ],
+       "big": false
+      },
+      {
+       "lat": 42.36,
+       "lon": -71.06,
+       "name": "Boston",
+       "title": "Boston, Mass.: Lexington, Bunker Hill",
+       "at": [
+        8,
+        -6,
+        "start"
+       ],
+       "big": false
+      },
+      {
+       "lat": 41.48,
+       "lon": -74.02,
+       "name": "New Windsor",
+       "title": "New Windsor, N.Y.: father sick in hospital, Dec 1781",
+       "at": [
+        8,
+        4,
+        "start"
+       ],
+       "big": false
+      },
+      {
+       "lat": 44.03,
+       "lon": -72.68,
+       "name": "Braintree",
+       "title": "Braintree, Vt.: her X, 1845; the grave, 1851",
+       "at": [
+        -8,
+        -4,
+        "end"
+       ],
+       "big": true
+      },
+      {
+       "lat": 43.92,
+       "lon": -72.66,
+       "name": "West Randolph",
+       "title": "West Randolph, Vt.: Spear, 1849",
+       "at": [
+        -8,
+        14,
+        "end"
+       ],
+       "big": false
+      }
+     ],
+     "arc": [
+      [
+       42.22,
+       -71
+      ],
+      [
+       44.03,
+       -72.68
+      ]
+     ],
+     "aria": "Braintree to Braintree: her places in Massachusetts and New York, and the arc north to Braintree, Vermont"
+    },
+    {
+     "type": "note",
+     "text": "0 surnames on both sides: the file of surnames has no rows",
+     "style": "dim"
+    },
+    {
+     "type": "note",
+     "text": "C11, rebuilt from its CSVs",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "Vermont fever.",
+   "people": [
+    "susannah",
+    "curtis",
+    "mary"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "img",
+       "src": "remake/charts/vermont-files.webp",
+       "alt": "Pension files of Massachusetts veterans: 17,779 in all; 4,254, or 24 %, name Vermont somewhere (NARA)",
+       "h": 0.29
+      },
+      {
+       "type": "img",
+       "src": "remake/charts/vermont-papers.webp",
+       "alt": "New England newspapers naming Vermont, per thousand pages, 1770–1810 (Library of Congress), with the year Braintree, Vt., was chartered marked",
+       "h": 0.29
+      },
+      {
+       "type": "img",
+       "src": "remake/charts/vermont-towns.webp",
+       "alt": "Vermont towns named in the newspapers by decade, 1770s to 1810s (entity tagger): Bennington, Braintree, Brattleboro, Burlington and others, rising to the 1800s",
+       "h": 0.29
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "img",
+       "src": "remake/charts/r5-migration.webp",
+       "alt": "43 % of the 3,744 files sworn in Vermont belong to soldiers who served from Massachusetts, more than served from Vermont itself (9 %); and where Massachusetts’s soldiers were living when they claimed, Vermont 11 % (n = 1,620)",
+       "h": 0.25
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "kicker",
+         "text": "21 Vermont files, by the year each says its claimant “removed”"
+        },
+        {
+         "type": "timeline",
+         "from": 1768,
+         "to": 1847,
+         "ticks": [
+          1770,
+          1780,
+          1790,
+          1800,
+          1810,
+          1820,
+          1830,
+          1840
+         ],
+         "w": 480,
+         "points": [
+          {
+           "at": 1770,
+           "title": "1770: 1 file"
+          },
+          {
+           "at": 1775,
+           "title": "1775: 2 files"
+          },
+          {
+           "at": 1775,
+           "title": "1775: 2 files"
+          },
+          {
+           "at": 1776,
+           "title": "1776: 1 file"
+          },
+          {
+           "at": 1778,
+           "title": "1778: 1 file"
+          },
+          {
+           "at": 1779,
+           "title": "1779: 1 file"
+          },
+          {
+           "at": 1780,
+           "title": "1780: 1 file"
+          },
+          {
+           "at": 1782,
+           "title": "1782: 1 file"
+          },
+          {
+           "at": 1784,
+           "title": "1784: 1 file"
+          },
+          {
+           "at": 1793,
+           "title": "1793: 1 file"
+          },
+          {
+           "at": 1794,
+           "title": "1794: 2 files"
+          },
+          {
+           "at": 1794,
+           "title": "1794: 2 files"
+          },
+          {
+           "at": 1804,
+           "title": "1804: 2 files"
+          },
+          {
+           "at": 1804,
+           "title": "1804: 2 files"
+          },
+          {
+           "at": 1810,
+           "title": "1810: 1 file"
+          },
+          {
+           "at": 1815,
+           "title": "1815: 1 file"
+          },
+          {
+           "at": 1819,
+           "title": "1819: 2 files"
+          },
+          {
+           "at": 1819,
+           "title": "1819: 2 files"
+          },
+          {
+           "at": 1825,
+           "title": "1825: 1 file"
+          },
+          {
+           "at": 1844,
+           "title": "1844: 1 file"
+          },
+          {
+           "at": 1845,
+           "title": "1845: 1 file"
+          }
+         ],
+         "stack": true,
+         "markers": [
+          {
+           "at": 1813.42,
+           "label": "1813: she left",
+           "her": true
+          }
+         ],
+         "aria": "21 Vermont files by the year they say the claimant removed, 1770 to 1845; she left Massachusetts in 1813"
+        }
+       ]
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "note",
+     "text": "05, r5: placed as drawn, recoloured · q3_3: rebuilt from its CSV, a regex, noisy",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "The farm.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.36,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "bought of Samuel Bass … the farm subsequently owned by Henry Bass … Samuel Bass built the house and barn, and while they were being built he occupied the Block House.",
+     "who": ""
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Bass 1883, p. 115. [V]"
+     ],
+     "size": "cap"
+    }
+   ],
+   "width": "medium"
+  },
+  {
+   "head": "North.",
+   "people": [
+    "susannah",
+    "curtis",
+    "mary"
+   ],
+   "events": [
+    "1813-06-01"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "farmhouse",
+       "h": 0.42
+      },
+      {
+       "id": "east-braintree",
+       "h": 0.42
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "East Braintree, Vermont, today"
+    }
+   ]
+  },
+  {
+   "head": "The acts.",
+   "people": [
+    "mary",
+    "lois",
+    "isaac",
+    "samuelAllen"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.22,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "stairs",
+     "items": [
+      {
+       "k": "1818",
+       "t": "veterans in need",
+       "event": "law-1818-03-18"
+      },
+      {
+       "k": "1832",
+       "t": "every veteran, by length of service",
+       "event": "law-1832-06-07"
+      },
+      {
+       "k": "1836",
+       "t": "widows married before the service ended",
+       "event": "law-1836-07-04",
+       "tag": "mary"
+      },
+      {
+       "k": "1838",
+       "t": "widows married before 1794, five years",
+       "event": "law-1838-07-07"
+      },
+      {
+       "k": "1843",
+       "t": "one more year, from 4 March",
+       "event": "law-1843-03-03",
+       "tag": "lois",
+       "tagNote": "4 days"
+      },
+      {
+       "k": "1844",
+       "t": "four more years",
+       "event": "law-1844-06-17"
+      },
+      {
+       "k": "1848",
+       "t": "widows, for life",
+       "event": "law-1848-02-02"
+      },
+      {
+       "k": "1853",
+       "t": "any date of marriage",
+       "event": "law-1853-02-03"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

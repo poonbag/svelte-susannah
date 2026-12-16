@@ -1,0 +1,630 @@
+{
+ "id": "S4",
+ "panels": [
+  {
+   "head": "His sentence.",
+   "people": [
+    "curtis",
+    "susannah",
+    "mary",
+    "john",
+    "parish"
+   ],
+   "events": [
+    "1788-06-01",
+    "1837-07-31"
+   ],
+   "places": [],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53915702-p07",
+       "h": 0.92,
+       "crop": "y1788",
+       "text": "afterwards in the year 1788 married the daughter of his father’s 2d wife Susannah Bates"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "kicker",
+         "text": "The transcription"
+        },
+        {
+         "type": "text",
+         "paras": [
+          "I Curtis Battles of Braintree in Orange County & State of Vermont testify & say that my Father married for a second wife, the widow Mary Bates then of Hingham Mass. and that this deponent ==afterwards in the year 1788 married the daughter of his fathers 2d wife Susannah Bates== and that in the year 1792 the Father of this deponent died. I resided with my Father for several years previous to his death, and his widow the Mother of my wife has constantly resided in my family since the death of my father, and is according to our reckoning ninety five years of age.",
+          "I further testify she is now a widow & has been since 1792 … [V: W.17245 p.7, read from the page]"
+         ],
+         "size": "cap"
+        },
+        {
+         "type": "ref",
+         "text": "sworn at the Probate Court, Braintree, 31 July 1837, before J. K. Parish",
+         "page": "53915702-p07"
+        },
+        {
+         "type": "note",
+         "text": "On the page, “afterwards” stands in the left margin [V: W.17245 p.7], put in after the line was written. [U: an inference from where it stands]",
+         "style": "margin"
+        }
+       ],
+       "width": "wide"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "The clerk's line.",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [
+    "1790-03-16"
+   ],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.16,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "banns-1790",
+       "h": 0.6,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "Stoughton town records, p.130: “Purpose of Marriage Between Mr. Curtis Battles & Susanna Bates both of Stoughton, enterd March 16th 1790.” Attest Elijah Crane, Town Clerk. [V] Curtis, in 1837, said 1788. [V: W.17245 p.7]"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "The living quarters.",
+   "people": [
+    "mary",
+    "john",
+    "susannah",
+    "curtis"
+   ],
+   "events": [],
+   "places": [
+    "stoughton"
+   ],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "diagram",
+     "units": 4,
+     "w": 320,
+     "height": 6.26,
+     "nodes": [
+      {
+       "shape": "rect",
+       "x": 0,
+       "y": 5.06,
+       "w": 4,
+       "h": 1.2,
+       "label": "lean-to kitchen",
+       "sub": "Mary · Susannah",
+       "hers": true,
+       "title": "lean-to kitchen: Mary · Susannah · invented"
+      },
+      {
+       "shape": "rect",
+       "x": 0,
+       "y": 3.0399999999999996,
+       "w": 2,
+       "h": 1.6,
+       "label": "hall",
+       "sub": "all four",
+       "hers": false,
+       "title": "hall: all four · invented"
+      },
+      {
+       "shape": "rect",
+       "x": 2,
+       "y": 3.0399999999999996,
+       "w": 2,
+       "h": 1.6,
+       "label": "parlour",
+       "sub": "John",
+       "hers": false,
+       "title": "parlour: John · invented"
+      },
+      {
+       "shape": "rect",
+       "x": 0,
+       "y": 1.2200000000000002,
+       "w": 2,
+       "h": 1.4,
+       "label": "chamber over hall",
+       "sub": "Mary & John",
+       "hers": false,
+       "title": "chamber over hall: Mary & John · invented"
+      },
+      {
+       "shape": "rect",
+       "x": 2,
+       "y": 1.2200000000000002,
+       "w": 2,
+       "h": 1.4,
+       "label": "chamber over parlour",
+       "sub": "Susannah & Curtis",
+       "hers": true,
+       "title": "chamber over parlour: Susannah & Curtis · invented"
+      },
+      {
+       "shape": "rect",
+       "x": 0,
+       "y": -2.220446049250313e-16,
+       "w": 4,
+       "h": 0.8,
+       "label": "garret",
+       "sub": "",
+       "hers": false,
+       "title": "garret:  · invented"
+      }
+     ],
+     "links": [],
+     "blueprint": true,
+     "aria": "A Stoughton farmhouse of the 1780s, floor by floor: a typical plan, not theirs"
+    },
+    {
+     "type": "note",
+     "text": "rooms and who slept where: invented, every row of the table [F: C13_rooms.csv: source = invented]",
+     "style": "src"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "a typical plan, not theirs. [U]"
+     ],
+     "size": "cap"
+    }
+   ],
+   "id": "house"
+  },
+  {
+   "head": "The diamond.",
+   "people": [
+    "mary",
+    "john",
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1782-10-01",
+    "1788-06-01"
+   ],
+   "places": [],
+   "drop": 0.34,
+   "blocks": [
+    {
+     "type": "diagram",
+     "w": 220,
+     "box": [
+      0,
+      0,
+      160,
+      140
+     ],
+     "nodes": [
+      {
+       "id": "mary",
+       "x": 30,
+       "y": 30,
+       "label": "Mary",
+       "above": true
+      },
+      {
+       "id": "john",
+       "x": 130,
+       "y": 30,
+       "label": "John Battles",
+       "above": true
+      },
+      {
+       "id": "susannah",
+       "x": 30,
+       "y": 110,
+       "label": "Susannah",
+       "below": true,
+       "hers": true
+      },
+      {
+       "id": "curtis",
+       "x": 130,
+       "y": 110,
+       "label": "Curtis Battles",
+       "below": true
+      }
+     ],
+     "links": [
+      {
+       "from": "mary",
+       "to": "john",
+       "label": "1782",
+       "kind": "married"
+      },
+      {
+       "from": "mary",
+       "to": "susannah",
+       "kind": "parent"
+      },
+      {
+       "from": "john",
+       "to": "curtis",
+       "kind": "parent"
+      },
+      {
+       "from": "susannah",
+       "to": "curtis",
+       "label": "1788",
+       "kind": "married",
+       "tone": "love",
+       "draw": true
+      }
+     ],
+     "aria": "Mary and John Battles married in 1782; their children Susannah and Curtis married in 1788: the square closes"
+    },
+    {
+     "type": "note",
+     "text": "W.17245 · confirmed",
+     "style": "src"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "W 5566",
+       "t": "Aaron Powell, Virginia",
+       "s": "unread — part 2",
+       "url": "https://catalog.archives.gov/id/196428600"
+      },
+      {
+       "k": "W 22654",
+       "t": "Uriel Wilbur, R.I.",
+       "s": "unread — part 2",
+       "url": "https://catalog.archives.gov/id/111705900"
+      },
+      {
+       "k": "W 20016",
+       "t": "John Patch, Massachusetts",
+       "s": "unread — part 2",
+       "url": "https://catalog.archives.gov/id/196355762"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "The file, folded.",
+   "people": [
+    "james",
+    "mary",
+    "john",
+    "curtis",
+    "susannah"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.22,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "file-everyone",
+       "h": 0.62,
+       "doc": true
+      },
+      {
+       "id": "file-family-folded",
+       "h": 0.62,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "size": "cap",
+     "paras": [
+      "Everyone named in W.17245, then the family alone, one star per person. [V: the file]"
+     ]
+    }
+   ]
+  },
+  {
+   "head": null,
+   "people": [
+    "james",
+    "mary",
+    "john",
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1782-10-01",
+    "1788-06-01"
+   ],
+   "places": [],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "statement",
+     "top": "This is a ring",
+     "bottom": [
+      "reader, she married",
+      "her stepbrother"
+     ],
+     "bottomTone": "love",
+     "core": {
+      "type": "diagram",
+      "w": 250,
+      "box": [
+       0,
+       0,
+       264,
+       264
+      ],
+      "circle": [
+       132,
+       132,
+       80
+      ],
+      "nodes": [
+       {
+        "id": "mary",
+        "x": 132.0,
+        "y": 52.0,
+        "glyph": "xcircle",
+        "label": "Mary",
+        "below": false,
+        "hers": false
+       },
+       {
+        "id": "john",
+        "x": 208.1,
+        "y": 107.3,
+        "glyph": "roof",
+        "label": "John",
+        "below": false,
+        "hers": false
+       },
+       {
+        "id": "curtis",
+        "x": 179.0,
+        "y": 196.7,
+        "glyph": "door",
+        "label": "Curtis",
+        "below": true,
+        "hers": false
+       },
+       {
+        "id": "susannah",
+        "x": 85.0,
+        "y": 196.7,
+        "glyph": "x",
+        "label": "Susannah",
+        "below": true,
+        "hers": true
+       },
+       {
+        "id": "james",
+        "x": 55.9,
+        "y": 107.3,
+        "glyph": "button",
+        "label": "James",
+        "below": true,
+        "hers": false
+       }
+      ],
+      "links": [
+       {
+        "from": "james",
+        "to": "mary",
+        "kind": "married"
+       },
+       {
+        "from": "mary",
+        "to": "john",
+        "kind": "married"
+       },
+       {
+        "from": "john",
+        "to": "curtis",
+        "kind": "parent"
+       },
+       {
+        "from": "mary",
+        "to": "susannah",
+        "kind": "parent"
+       },
+       {
+        "from": "susannah",
+        "to": "curtis",
+        "kind": "married",
+        "tone": "love",
+        "draw": true
+       }
+      ],
+      "heart": [
+       132.0,
+       196.7
+      ],
+      "aria": "The family as a ring: James, Mary, John, Curtis, Susannah; the chord of 1788 closes it"
+     }
+    }
+   ],
+   "kind": "bare"
+  },
+  {
+   "head": "Four dates.",
+   "people": [
+    "mary",
+    "john",
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1782-10-01",
+    "1788-06-01",
+    "1792-12-14",
+    "1813-06-01"
+   ],
+   "places": [
+    "stoughton",
+    "braintreeVT"
+   ],
+   "drop": 0.5,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "dates",
+     "items": [
+      {
+       "k": "1782",
+       "t": "Mary m. John",
+       "tone": "home",
+       "event": "1782-10-01"
+      },
+      {
+       "k": "1788",
+       "t": "she m. Curtis",
+       "tone": "love",
+       "event": "1788-06-01",
+       "big": true
+      },
+      {
+       "k": "1792",
+       "t": "John dies",
+       "tone": "loss",
+       "event": "1792-12-14"
+      },
+      {
+       "k": "1813",
+       "t": "to Vermont",
+       "tone": "home",
+       "event": "1813-06-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "Forbidden?",
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "events": [
+    "1788-06-01"
+   ],
+   "places": [],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "img",
+     "src": "charts/forbidden-step-marriages.svg",
+     "alt": "By decade of the claim: 14 files describe a step-family marriage pattern; 1 says ‘married his/her step-’ outright. Grey any signal, red the explicit phrase",
+     "w": 560
+    },
+    {
+     "type": "note",
+     "text": "forbidden_step_marriages.svg, recoloured · read each file before you count it",
+     "style": "src"
+    },
+    {
+     "type": "tagline",
+     "id": "dcurtis",
+     "text": "W.14550: the other Stoughton Corner file, the one with the scandal",
+     "size": "s"
+    }
+   ]
+  },
+  {
+   "head": "Ever after?",
+   "people": [
+    "curtis",
+    "susannah"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "fraktur-a",
+       "h": 0.27,
+       "w": 0.2,
+       "n": "IX"
+      },
+      {
+       "id": "fraktur-heart",
+       "h": 0.19,
+       "w": 0.36
+      },
+      {
+       "id": "fraktur-b",
+       "h": 0.27,
+       "w": 0.2
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "others sent hearts: other families painted their records; hers ends with a clerk’s sentence"
+    }
+   ]
+  },
+  {
+   "head": "The son’s tree.",
+   "people": [
+    "curtis",
+    "susannah",
+    "john",
+    "hannah"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.1,
+   "blocks": [
+    {
+     "type": "pics",
+     "items": [
+      {
+       "id": "wikitree",
+       "h": 0.66,
+       "doc": true
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "paras": [
+      "a tree, not a record. [U]"
+     ],
+     "size": "cap"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1775 @@
+{
+ "id": "SA",
+ "panels": [
+  {
+   "head": "Revolution Crossroads.",
+   "people": [],
+   "events": [],
+   "places": [],
+   "drop": 0.0,
+   "blocks": [
+    {
+     "type": "kicker",
+     "text": "the project this piece comes from"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "A partnership between the Smithsonian Institution and the Library of Congress that uses AI to connect records held in separate collections, surface overlooked relationships, and support new research into the Revolutionary era."
+     ]
+    },
+    {
+     "type": "text",
+     "paras": [
+      "This piece is one reading of one file in the third collection below: W.17245, James Bates, and the pages where Susannah signs with her X."
+     ]
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "the data",
+       "t": "Revolution Crossroads on Hugging Face: the datasets, models and dataset cards the piece was built from",
+       "url": "https://huggingface.co/RevolutionCrossroads"
+      }
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "Core source collections"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "1",
+       "t": "Smithsonian collections: objects and catalog records from multiple museums and research units."
+      },
+      {
+       "k": "2",
+       "t": "Library of Congress, Chronicling America: digitized historic newspapers. The complete collection spans 1690–1963; the Revolution Crossroads dataset focuses on 1770–1810."
+      },
+      {
+       "k": "3",
+       "t": "National Archives, Revolutionary War pension files: military-service and family-history records, including handwritten documents that are difficult to search at scale."
+      }
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "Why publish the data on Hugging Face?"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "·",
+       "t": "To make public cultural-heritage data easier to use in machine-learning and computational research."
+      },
+      {
+       "k": "·",
+       "t": "To provide downloadable, structured datasets rather than requiring researchers to work across several institutional systems and APIs."
+      },
+      {
+       "k": "·",
+       "t": "To keep documentation close to the data through dataset cards, which describe provenance, structure, intended uses and limitations."
+      },
+      {
+       "k": "·",
+       "t": "Hugging Face organizes work through models, datasets, Spaces and storage buckets."
+      }
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "Guiding historical question"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "How did the United States develop its bureaucracy and institutions? What were people reading, and how did interpretation, or misinterpretation, help shape the country? Historic newspapers are useful here because they show what information circulated publicly, how events were framed, and which ideas moved between places and communities."
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "From the Revolution Crossroads session"
+    },
+    {
+     "type": "text",
+     "paras": [
+      "Session focus: how metadata, digitization and AI shape what researchers can find, connect and interpret in cultural-heritage collections."
+     ]
+    },
+    {
+     "type": "subhead",
+     "text": "People"
+    },
+    {
+     "type": "list",
+     "style": "rows",
+     "items": [
+      {
+       "k": "Kelly Revak",
+       "t": "Revolution Crossroads project manager and an archivist and metadata specialist. Central question: how does metadata determine what becomes discoverable and interpretable?"
+      },
+      {
+       "k": "Sarah Snyder",
+       "t": "Director of Digital Programs."
+      },
+      {
+       "k": "Stella Fritzell",
+       "t": "Postdoctoral Fellow; using Revolution Crossroads to inform related research."
+      },
+      {
+       "k": "Mike Trizna",
+       "t": "Smithsonian data scientist who has worked with the National Museum of Natural History and across Smithsonian research centers."
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Open source vs. open weights. “Open weights” means a model’s learned parameters are available. It does not necessarily mean that its training data, training code or full development process is open. A project can therefore be open-weight without being fully open-source."
+    }
+   ]
+  },
+  {
+   "head": "Every date.",
+   "people": [
+    "susannah",
+    "mary",
+    "isaac"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "entities",
+     "counts": [
+      [
+       205,
+       "in all"
+      ],
+      [
+       119,
+       "W.25,345"
+      ],
+      [
+       86,
+       "W.17245"
+      ],
+      [
+       162,
+       "dates"
+      ],
+      [
+       29,
+       "temporal events"
+      ],
+      [
+       14,
+       "named events"
+      ]
+     ],
+     "groups": [
+      {
+       "n": 2,
+       "series": "W.25,345",
+       "page": "53808624-p02",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=2",
+       "items": [
+        [
+         "calendar_date",
+         "4th day of March, 1843"
+        ],
+        [
+         "calendar_date",
+         "8th March, 1843"
+        ],
+        [
+         "calendar_date",
+         "5th day of June 1843"
+        ],
+        [
+         "named_event",
+         "Act of March 3, 1843"
+        ]
+       ]
+      },
+      {
+       "n": 4,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=4",
+       "items": [
+        [
+         "calendar_date",
+         "October the Twenty sixth in the year of our Lord one thousand seven hundred & eighty"
+        ],
+        [
+         "calendar_date",
+         "1780 Octo<sup>r</sup> 26"
+        ],
+        [
+         "calendar_date",
+         "Sept 15<sup>th</sup> 1844"
+        ]
+       ]
+      },
+      {
+       "n": 7,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=7",
+       "items": [
+        [
+         "calendar_date",
+         "Eleventh day of November A.D. 1824"
+        ],
+        [
+         "named_event",
+         "Revolutionary War"
+        ],
+        [
+         "temporal_event",
+         "two or three years"
+        ],
+        [
+         "temporal_event",
+         "eight months"
+        ],
+        [
+         "calendar_date",
+         "1775"
+        ],
+        [
+         "temporal_event",
+         "two years"
+        ],
+        [
+         "calendar_date",
+         "1818"
+        ]
+       ]
+      },
+      {
+       "n": 8,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=8",
+       "items": [
+        [
+         "calendar_date",
+         "first day of January 1794"
+        ]
+       ]
+      },
+      {
+       "n": 9,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=9",
+       "items": [
+        [
+         "calendar_date",
+         "first day of December A.D. 1843"
+        ],
+        [
+         "calendar_date",
+         "30th day of November A.D. 1844"
+        ],
+        [
+         "calendar_date",
+         "11th day of November A.D. 1844"
+        ]
+       ]
+      },
+      {
+       "n": 10,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=10",
+       "items": [
+        [
+         "calendar_date",
+         "8th day of March A.D. 1843"
+        ]
+       ]
+      },
+      {
+       "n": 12,
+       "series": "W.25,345",
+       "page": "53808624-p12",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=12",
+       "items": [
+        [
+         "calendar_date",
+         "June 1845"
+        ],
+        [
+         "named_event",
+         "Revolutionary war"
+        ]
+       ]
+      },
+      {
+       "n": 13,
+       "series": "W.25,345",
+       "page": "53808624-p13",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=13",
+       "items": [
+        [
+         "calendar_date",
+         "1813"
+        ]
+       ]
+      },
+      {
+       "n": 15,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=15",
+       "items": [
+        [
+         "named_event",
+         "REVOLUTIONARY WAR"
+        ],
+        [
+         "calendar_date",
+         "Apr. 19. 1775"
+        ],
+        [
+         "calendar_date",
+         "Dec. 31. 1775"
+        ],
+        [
+         "calendar_date",
+         "Mar. 4. 1776"
+        ],
+        [
+         "calendar_date",
+         "Dec. 1. 1776"
+        ],
+        [
+         "calendar_date",
+         "Aug. 14. 1777"
+        ],
+        [
+         "calendar_date",
+         "Feb. 26. 1778"
+        ],
+        [
+         "calendar_date",
+         "Nov. 11. 1844"
+        ],
+        [
+         "calendar_date",
+         "Oct. 26. 1782"
+        ],
+        [
+         "calendar_date",
+         "Oct. 10. 1818"
+        ],
+        [
+         "calendar_date",
+         "Mar. 8. 1843"
+        ]
+       ]
+      },
+      {
+       "n": 16,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=16",
+       "items": [
+        [
+         "calendar_date",
+         "1870"
+        ],
+        [
+         "calendar_date",
+         "1919 Apr. 19"
+        ],
+        [
+         "calendar_date",
+         "S. 1843"
+        ]
+       ]
+      },
+      {
+       "n": 17,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=17",
+       "items": [
+        [
+         "calendar_date",
+         "10th Oct. 1818"
+        ],
+        [
+         "calendar_date",
+         "July 7, 1838"
+        ]
+       ]
+      },
+      {
+       "n": 18,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=18",
+       "items": [
+        [
+         "calendar_date",
+         "July 7 '98"
+        ]
+       ]
+      },
+      {
+       "n": 19,
+       "series": "W.25,345",
+       "page": "53808624-p19",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=19",
+       "items": [
+        [
+         "calendar_date",
+         "7 May 1838"
+        ],
+        [
+         "calendar_date",
+         "3 March 1843"
+        ],
+        [
+         "calendar_date",
+         "4 March 1843"
+        ],
+        [
+         "calendar_date",
+         "8 March 1843"
+        ]
+       ]
+      },
+      {
+       "n": 20,
+       "series": "W.25,345",
+       "page": "53808624-p20",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=20",
+       "items": [
+        [
+         "calendar_date",
+         "May 7. 1845"
+        ],
+        [
+         "temporal_event",
+         "May"
+        ],
+        [
+         "temporal_event",
+         "May"
+        ],
+        [
+         "calendar_date",
+         "one thousand eight hundred and forty five"
+        ]
+       ]
+      },
+      {
+       "n": 21,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=21",
+       "items": [
+        [
+         "named_event",
+         "revolutionary war"
+        ],
+        [
+         "calendar_date",
+         "October 22. 1841"
+        ]
+       ]
+      },
+      {
+       "n": 23,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=23",
+       "items": [
+        [
+         "calendar_date",
+         "May 2 1845"
+        ],
+        [
+         "calendar_date",
+         "1778"
+        ],
+        [
+         "calendar_date",
+         "1779"
+        ],
+        [
+         "calendar_date",
+         "March 4 1776"
+        ],
+        [
+         "calendar_date",
+         "Dec 1st 1776"
+        ],
+        [
+         "calendar_date",
+         "March 1st 1777"
+        ]
+       ]
+      },
+      {
+       "n": 24,
+       "series": "W.25,345",
+       "page": "53808624-p24",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=24",
+       "items": [
+        [
+         "calendar_date",
+         "1778"
+        ],
+        [
+         "temporal_event",
+         "This week"
+        ]
+       ]
+      },
+      {
+       "n": 25,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=25",
+       "items": [
+        [
+         "named_event",
+         "Bunker Hill Battle"
+        ],
+        [
+         "named_event",
+         "Battle of Stillwater"
+        ]
+       ]
+      },
+      {
+       "n": 26,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=26",
+       "items": [
+        [
+         "calendar_date",
+         "March 20 1845"
+        ]
+       ]
+      },
+      {
+       "n": 27,
+       "series": "W.25,345",
+       "page": "53808624-p27",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=27",
+       "items": [
+        [
+         "calendar_date",
+         "March 21 1845"
+        ]
+       ]
+      },
+      {
+       "n": 28,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=28",
+       "items": [
+        [
+         "calendar_date",
+         "Feb 26. 1778"
+        ]
+       ]
+      },
+      {
+       "n": 29,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=29",
+       "items": [
+        [
+         "calendar_date",
+         "1871"
+        ],
+        [
+         "calendar_date",
+         "1872"
+        ],
+        [
+         "calendar_date",
+         "1873"
+        ],
+        [
+         "calendar_date",
+         "1874"
+        ],
+        [
+         "calendar_date",
+         "1875"
+        ],
+        [
+         "calendar_date",
+         "1876"
+        ],
+        [
+         "calendar_date",
+         "1877"
+        ],
+        [
+         "calendar_date",
+         "1878"
+        ],
+        [
+         "calendar_date",
+         "1879"
+        ],
+        [
+         "calendar_date",
+         "1880"
+        ],
+        [
+         "calendar_date",
+         "1881"
+        ],
+        [
+         "calendar_date",
+         "1882"
+        ],
+        [
+         "calendar_date",
+         "1883"
+        ],
+        [
+         "calendar_date",
+         "1884"
+        ],
+        [
+         "calendar_date",
+         "1885"
+        ],
+        [
+         "calendar_date",
+         "1886"
+        ],
+        [
+         "calendar_date",
+         "1887"
+        ],
+        [
+         "calendar_date",
+         "1888"
+        ],
+        [
+         "calendar_date",
+         "1889"
+        ],
+        [
+         "calendar_date",
+         "1890"
+        ],
+        [
+         "calendar_date",
+         "1891"
+        ],
+        [
+         "calendar_date",
+         "1892"
+        ],
+        [
+         "calendar_date",
+         "1893"
+        ],
+        [
+         "calendar_date",
+         "1894"
+        ],
+        [
+         "calendar_date",
+         "1895"
+        ],
+        [
+         "calendar_date",
+         "1896"
+        ],
+        [
+         "calendar_date",
+         "1897"
+        ],
+        [
+         "calendar_date",
+         "1898"
+        ],
+        [
+         "calendar_date",
+         "1899"
+        ],
+        [
+         "calendar_date",
+         "1900"
+        ]
+       ]
+      },
+      {
+       "n": 31,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=31",
+       "items": [
+        [
+         "calendar_date",
+         "Oct 22 1844"
+        ],
+        [
+         "calendar_date",
+         "April 19 to Dec 31. 1778"
+        ],
+        [
+         "calendar_date",
+         "March 4. 1778"
+        ],
+        [
+         "calendar_date",
+         "Dec 1. 1778 to March 1. 1779"
+        ],
+        [
+         "calendar_date",
+         "Aug 11. 1779 - June 28 days"
+        ],
+        [
+         "calendar_date",
+         "Feb 26. 1778"
+        ]
+       ]
+      },
+      {
+       "n": 32,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=32",
+       "items": [
+        [
+         "calendar_date",
+         "1775"
+        ],
+        [
+         "calendar_date",
+         "1775"
+        ],
+        [
+         "calendar_date",
+         "10 of October 1818"
+        ],
+        [
+         "calendar_date",
+         "1782"
+        ]
+       ]
+      },
+      {
+       "n": 36,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=36",
+       "items": [
+        [
+         "named_event",
+         "civil war"
+        ],
+        [
+         "calendar_date",
+         "1776"
+        ]
+       ]
+      },
+      {
+       "n": 37,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=37",
+       "items": [
+        [
+         "calendar_date",
+         "Dec 13 the 1844"
+        ],
+        [
+         "calendar_date",
+         "1818"
+        ],
+        [
+         "temporal_event",
+         "14 day of Sept"
+        ],
+        [
+         "temporal_event",
+         "18 day of Sept"
+        ],
+        [
+         "temporal_event",
+         "Oct 22"
+        ],
+        [
+         "temporal_event",
+         "14 of Nov"
+        ],
+        [
+         "temporal_event",
+         "Nov 14"
+        ],
+        [
+         "calendar_date",
+         "1844"
+        ]
+       ]
+      },
+      {
+       "n": 39,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=39",
+       "items": [
+        [
+         "temporal_event",
+         "4th September"
+        ]
+       ]
+      },
+      {
+       "n": 40,
+       "series": "W.25,345",
+       "page": "53808624-p40",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=40",
+       "items": [
+        [
+         "calendar_date",
+         "March 3, 1843"
+        ],
+        [
+         "calendar_date",
+         "10th — day of October, 1818"
+        ],
+        [
+         "calendar_date",
+         "4th March, 1843"
+        ]
+       ]
+      },
+      {
+       "n": 41,
+       "series": "W.25,345",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=41",
+       "items": [
+        [
+         "calendar_date",
+         "Jan. 26, 1796"
+        ],
+        [
+         "calendar_date",
+         "September 16, 1776"
+        ],
+        [
+         "calendar_date",
+         "November 9, 1800"
+        ]
+       ]
+      },
+      {
+       "n": 2,
+       "series": "W.17245",
+       "page": "53915702-p02",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=2",
+       "items": [
+        [
+         "calendar_date",
+         "1708"
+        ],
+        [
+         "calendar_date",
+         "1782"
+        ],
+        [
+         "calendar_date",
+         "4th day of March, 1834"
+        ],
+        [
+         "calendar_date",
+         "4th of Sept 1837"
+        ],
+        [
+         "temporal_event",
+         "March"
+        ],
+        [
+         "temporal_event",
+         "March"
+        ],
+        [
+         "named_event",
+         "Revolutionary Claim"
+        ],
+        [
+         "calendar_date",
+         "July 4, 1836"
+        ],
+        [
+         "calendar_date",
+         "Mar. 3, 1837"
+        ]
+       ]
+      },
+      {
+       "n": 3,
+       "series": "W.17245",
+       "page": "53915702-p03",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=3",
+       "items": [
+        [
+         "calendar_date",
+         "July 4. 1836"
+        ],
+        [
+         "calendar_date",
+         "3. March 1837"
+        ],
+        [
+         "named_event",
+         "War of the Revolution"
+        ],
+        [
+         "named_event",
+         "Lexington fight"
+        ],
+        [
+         "calendar_date",
+         "1779"
+        ],
+        [
+         "calendar_date",
+         "1779"
+        ],
+        [
+         "temporal_event",
+         "summer of 1764"
+        ]
+       ]
+      },
+      {
+       "n": 4,
+       "series": "W.17245",
+       "page": "53915702-p04",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=4",
+       "items": [
+        [
+         "calendar_date",
+         "1782"
+        ],
+        [
+         "calendar_date",
+         "11th of December 1792"
+        ],
+        [
+         "calendar_date",
+         "4th day of July 1836"
+        ]
+       ]
+      },
+      {
+       "n": 5,
+       "series": "W.17245",
+       "page": "53915702-p05",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=5",
+       "items": [
+        [
+         "calendar_date",
+         "June, sixteenth, seventeen hundred and sixty four"
+        ],
+        [
+         "calendar_date",
+         "June 16 1764"
+        ],
+        [
+         "calendar_date",
+         "October 30th 1837"
+        ]
+       ]
+      },
+      {
+       "n": 6,
+       "series": "W.17245",
+       "page": "53915702-p06",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=6",
+       "items": [
+        [
+         "calendar_date",
+         "1788"
+        ],
+        [
+         "calendar_date",
+         "1792"
+        ]
+       ]
+      },
+      {
+       "n": 7,
+       "series": "W.17245",
+       "page": "53915702-p07",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=7",
+       "items": [
+        [
+         "calendar_date",
+         "1788"
+        ],
+        [
+         "calendar_date",
+         "1792"
+        ],
+        [
+         "calendar_date",
+         "1792"
+        ]
+       ]
+      },
+      {
+       "n": 9,
+       "series": "W.17245",
+       "page": "53915702-p09",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=9",
+       "items": [
+        [
+         "named_event",
+         "REVOLUTIONARY WAR"
+        ],
+        [
+         "calendar_date",
+         "1775"
+        ],
+        [
+         "calendar_date",
+         "1776"
+        ],
+        [
+         "calendar_date",
+         "1776"
+        ],
+        [
+         "calendar_date",
+         "Dec 1, 1776"
+        ],
+        [
+         "calendar_date",
+         "1780"
+        ],
+        [
+         "calendar_date",
+         "Jan. 1781"
+        ],
+        [
+         "calendar_date",
+         "May or June 1782"
+        ],
+        [
+         "calendar_date",
+         "July 31, 1837"
+        ],
+        [
+         "calendar_date",
+         "June 16, 1764"
+        ],
+        [
+         "calendar_date",
+         "May or June 1782"
+        ],
+        [
+         "calendar_date",
+         "1782"
+        ],
+        [
+         "calendar_date",
+         "1782"
+        ],
+        [
+         "calendar_date",
+         "Dec 14, 1792"
+        ],
+        [
+         "calendar_date",
+         "Oct 4, 1766"
+        ],
+        [
+         "calendar_date",
+         "1788"
+        ]
+       ]
+      },
+      {
+       "n": 10,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=10",
+       "items": [
+        [
+         "temporal_event",
+         "Oct 27"
+        ],
+        [
+         "calendar_date",
+         "1870"
+        ]
+       ]
+      },
+      {
+       "n": 11,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=11",
+       "items": [
+        [
+         "calendar_date",
+         "second day of November, A. D. 1837"
+        ]
+       ]
+      },
+      {
+       "n": 13,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=13",
+       "items": [
+        [
+         "calendar_date",
+         "July 2, 1837"
+        ],
+        [
+         "calendar_date",
+         "June 16, 1764"
+        ]
+       ]
+      },
+      {
+       "n": 14,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=14",
+       "items": [
+        [
+         "calendar_date",
+         "1831"
+        ],
+        [
+         "temporal_event",
+         "July 24"
+        ]
+       ]
+      },
+      {
+       "n": 17,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=17",
+       "items": [
+        [
+         "calendar_date",
+         "1775"
+        ]
+       ]
+      },
+      {
+       "n": 18,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=18",
+       "items": [
+        [
+         "calendar_date",
+         "October 31, 1837"
+        ],
+        [
+         "calendar_date",
+         "Oct. 31. 1837"
+        ]
+       ]
+      },
+      {
+       "n": 19,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=19",
+       "items": [
+        [
+         "named_event",
+         "war of the Revolution"
+        ],
+        [
+         "calendar_date",
+         "1776"
+        ]
+       ]
+      },
+      {
+       "n": 20,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=20",
+       "items": [
+        [
+         "named_event",
+         "war of the Revolution"
+        ],
+        [
+         "calendar_date",
+         "1776"
+        ]
+       ]
+      },
+      {
+       "n": 21,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=21",
+       "items": [
+        [
+         "calendar_date",
+         "3 Oct 31. 1837"
+        ]
+       ]
+      },
+      {
+       "n": 22,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=22",
+       "items": [
+        [
+         "calendar_date",
+         "1776"
+        ],
+        [
+         "calendar_date",
+         "1777"
+        ],
+        [
+         "temporal_event",
+         "the first day of December"
+        ],
+        [
+         "temporal_event",
+         "April"
+        ]
+       ]
+      },
+      {
+       "n": 23,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=23",
+       "items": [
+        [
+         "calendar_date",
+         "Oct 31st, 1837"
+        ]
+       ]
+      },
+      {
+       "n": 24,
+       "series": "W.17245",
+       "page": "53915702-p24",
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=24",
+       "items": [
+        [
+         "calendar_date",
+         "1780"
+        ]
+       ]
+      },
+      {
+       "n": 25,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=25",
+       "items": [
+        [
+         "temporal_event",
+         "October 31"
+        ],
+        [
+         "calendar_date",
+         "1837"
+        ]
+       ]
+      },
+      {
+       "n": 26,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=26",
+       "items": [
+        [
+         "temporal_event",
+         "three years"
+        ],
+        [
+         "calendar_date",
+         "1781"
+        ],
+        [
+         "calendar_date",
+         "1781"
+        ],
+        [
+         "calendar_date",
+         "March 1781"
+        ],
+        [
+         "temporal_event",
+         "summer"
+        ],
+        [
+         "temporal_event",
+         "winter"
+        ],
+        [
+         "temporal_event",
+         "winter"
+        ]
+       ]
+      },
+      {
+       "n": 27,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=27",
+       "items": [
+        [
+         "calendar_date",
+         "May or June 1782"
+        ],
+        [
+         "temporal_event",
+         "January"
+        ]
+       ]
+      },
+      {
+       "n": 28,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=28",
+       "items": [
+        [
+         "calendar_date",
+         "October 31st, 1837"
+        ]
+       ]
+      },
+      {
+       "n": 29,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=29",
+       "items": [
+        [
+         "calendar_date",
+         "1764"
+        ],
+        [
+         "calendar_date",
+         "1757"
+        ]
+       ]
+      },
+      {
+       "n": 30,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=30",
+       "items": [
+        [
+         "temporal_event",
+         "10/24"
+        ],
+        [
+         "temporal_event",
+         "Jun 27"
+        ]
+       ]
+      },
+      {
+       "n": 32,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=32",
+       "items": [
+        [
+         "calendar_date",
+         "May 19 1745"
+        ],
+        [
+         "calendar_date",
+         "1780"
+        ],
+        [
+         "calendar_date",
+         "August 1767"
+        ],
+        [
+         "temporal_event",
+         "revolution"
+        ],
+        [
+         "temporal_event",
+         "revolution"
+        ]
+       ]
+      },
+      {
+       "n": 34,
+       "series": "W.17245",
+       "page": null,
+       "url": "https://catalog.archives.gov/id/53915702?objectPage=34",
+       "items": [
+        [
+         "calendar_date",
+         "1766"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "width": "wide"
+  },
+  {
+   "head": "What VADER counted.",
+   "people": [
+    "susannah"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.2,
+   "blocks": [
+    {
+     "type": "bars",
+     "diverging": true,
+     "labelWidth": 70,
+     "rightWidth": 90,
+     "rows": [
+      {
+       "label": "war",
+       "value": -20.3,
+       "right": "7 × −2.9",
+       "title": "said war, said war, said war…",
+       "hers": false
+      },
+      {
+       "label": "death",
+       "value": -2.9,
+       "right": "1 × −2.9",
+       "title": "Samuel Allen’s",
+       "hers": false
+      },
+      {
+       "label": "drown",
+       "value": -2.7,
+       "right": "1 × −2.7",
+       "title": "a captain’s surname: Elephel Drown",
+       "hers": false
+      },
+      {
+       "label": "died",
+       "value": -5.2,
+       "right": "2 × −2.6",
+       "title": "Samuel Allen; her father",
+       "hers": false
+      },
+      {
+       "label": "poor",
+       "value": -6.300000000000001,
+       "right": "3 × −2.1",
+       "title": "poor house, poor house, poor health",
+       "hers": false
+      },
+      {
+       "label": "battles",
+       "value": -4.800000000000001,
+       "right": "3 × −1.6",
+       "title": "her surname",
+       "hers": false
+      },
+      {
+       "label": "truth",
+       "value": 1.3,
+       "right": "1 × +1.3",
+       "title": "the form’s word: “contains the truth”",
+       "hers": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "head": "The form talking.",
+   "people": [
+    "susannah"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "bars",
+     "rows": [
+      {
+       "label": "",
+       "value": 35,
+       "opacity": 0.18,
+       "hers": false,
+       "right": "648 files",
+       "title": "648 other files share this: “I Susanah Battles of Braintree in the County of Orange and State of Vermont aged 88 years …”"
+      },
+      {
+       "label": "",
+       "value": 7,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “father to Isaac Allen of Morristown Vt.…”"
+      },
+      {
+       "label": "",
+       "value": 7,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “Samuel Allen’s father married my mother’s mother.…”"
+      },
+      {
+       "label": "",
+       "value": 39,
+       "opacity": 0.26,
+       "hers": false,
+       "right": "337 files",
+       "title": "337 other files share this: “Some time before the Revolutionary war and I did not know of any other family of that name…”"
+      },
+      {
+       "label": "",
+       "value": 9,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “that Captain Elephel Drown Capt Nathaniel Belcher and Capt.…”"
+      },
+      {
+       "label": "",
+       "value": 7,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “Joseph Morse all resided in Braintree Mass.…”"
+      },
+      {
+       "label": "",
+       "value": 32,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “and a Captain Jonathan Brad- ley lived in Roxbury near by and a Captain Knowton lived near…”"
+      },
+      {
+       "label": "",
+       "value": 51,
+       "opacity": 1,
+       "hers": false,
+       "right": "no other file",
+       "title": "no other file shares this: “I was born in Waymouth and lived in the edge of Hingham during said war and was acquainted…”"
+      },
+      {
+       "label": "",
+       "value": 104,
+       "opacity": 0.33,
+       "hers": false,
+       "right": "200 files",
+       "title": "200 other files share this: “I saw the said Sam- uel Atkin several times in Braintree poor house before I left that cou…”"
+      },
+      {
+       "label": "",
+       "value": 8,
+       "opacity": 1,
+       "hers": true,
+       "right": "hers alone",
+       "title": "no other file shares this: “my father James Bates died in the army…”"
+      },
+      {
+       "label": "",
+       "value": 9,
+       "opacity": 0.33,
+       "hers": false,
+       "right": "200 files",
+       "title": "200 other files share this: “and in presents of us Susannah Samuel Spear N.…”"
+      },
+      {
+       "label": "",
+       "value": 36,
+       "opacity": 0.1,
+       "hers": false,
+       "right": "1,242 files",
+       "title": "1242 other files share this: “Spear her X Mark Battles State of Vermont } Braintree March Orange County ss } 17th 1845 t…”"
+      }
+     ],
+     "labelWidth": 0,
+     "rightWidth": 110,
+     "unit": "words"
+    },
+    {
+     "type": "note",
+     "text": "her deposition, a bar a sentence: the more files share its words, the fainter"
+    }
+   ]
+  },
+  {
+   "head": "The archive disagrees.",
+   "people": [
+    "susannah",
+    "mary",
+    "james",
+    "john",
+    "arannah",
+    "samuelAllen"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "readings",
+     "groups": [
+      {
+       "title": "Her age in 1845",
+       "rows": [
+        [
+         "88",
+         "the OCR of her deposition; the first digit is an ink blot (W.25,345 p. 12)"
+        ],
+        [
+         "78",
+         "from the Bureau’s birth date, 4 October 1766 (W.17245 p. 9)"
+        ],
+        [
+         "“in my seventy first year”",
+         "her own oath of 1837 (W.17245 p. 6)"
+        ],
+        [
+         "born 1763",
+         "her memorial (Find a Grave 226130781)"
+        ]
+       ]
+      },
+      {
+       "title": "Her name",
+       "rows": [
+        [
+         "Susannah",
+         "the handwriting"
+        ],
+        [
+         "Susanah",
+         "the OCR, first line of 1845"
+        ],
+        [
+         "Hannah",
+         "the OCR of Spear’s certificate"
+        ],
+        [
+         "Susan",
+         "her memorial"
+        ]
+       ]
+      },
+      {
+       "title": "When her father died",
+       "rows": [
+        [
+         "about 1779",
+         "Mary, 1837 (p. 3)"
+        ],
+        [
+         "when she was about fifteen",
+         "Susannah, 1837 (p. 6)"
+        ],
+        [
+         "1782",
+         "the certificate (p. 2)"
+        ],
+        [
+         "May or June 1782, at West Point",
+         "the Bureau card (p. 9)"
+        ]
+       ]
+      },
+      {
+       "title": "When John Battles died",
+       "rows": [
+        [
+         "14 December 1792",
+         "Mary (p. 4) and the card (p. 9)"
+        ],
+        [
+         "11 December 1792",
+         "the entity tagger; DATA/family_clock.csv"
+        ]
+       ]
+      },
+      {
+       "title": "Mary’s pension",
+       "rows": [
+        [
+         "$80 a year from 4 March 1831",
+         "the certificate (p. 2)"
+        ],
+        [
+         "$50 a year from 1834",
+         "the family clock, from the tagger"
+        ]
+       ]
+      },
+      {
+       "title": "The justice of the peace",
+       "rows": [
+        [
+         "Arannah · Aranah",
+         "the page (W.25,345 p. 14)"
+        ],
+        [
+         "Annunah · Amanah · Amariah · Abrahan",
+         "the machines"
+        ]
+       ]
+      },
+      {
+       "title": "The man she swore about",
+       "rows": [
+        [
+         "Samuel Allen",
+         "the page"
+        ],
+        [
+         "Samuel Atkin",
+         "the OCR of p. 13"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

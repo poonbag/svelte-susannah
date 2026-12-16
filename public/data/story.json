@@ -1,0 +1,847 @@
+{
+ "start": {
+  "slides": [
+   {
+    "kicker": "1 / 3 · you must stop somewhere",
+    "title": "Should I call her?",
+    "text": [
+     "I asked Haolong. I'd found her living descendant, the one closest in age to me, on Facebook, and then her number on a dodgy background checks site.",
+     "Haolong shook his head. You must draw the line somewhere, he said.",
+     "For the past eight weeks, I'd been engrossed in researching the life of a white woman who has been dead for over two centuries.",
+     "I have about 70 jupyter notebooks on her."
+    ],
+    "image": {
+     "src": "remake/pic/slide-1-facebook.webp",
+     "plate": "",
+     "alt": "A screenshot of a Facebook post welcoming a new member to a business networking group, with a photo of four people in front of a red wall. The new member's name and face are blurred.",
+     "caption": "a screenshot from Facebook, 3 December 2026 · her name and face blurred"
+    }
+   },
+   {
+    "kicker": "a school assignment",
+    "title": "Susannah Battles, 1766–1851",
+    "text": [
+     "In the sixth week, I made a breakthrough.",
+     "Discovering she married her stepbrother hit me like a high.",
+     "My phone buzzed. It was Pizza Hut. Nobody has texted me in weeks.",
+     "Sometimes I feel like I don't exist.",
+     "I felt, as the days got colder and shorter, that I had begun to know her in a familiar, familial way. Susan Battles, born Susannah Bates has become something of a friend to me. It was hard to say goodbye now that the project is over."
+    ],
+    "image": {
+     "src": "remake/pic/slide-2-regex.webp",
+     "plate": "",
+     "alt": "A screenshot of a Jupyter notebook. One line is sharp: a regular expression that searches the pension files for whore, harlot, strumpet, prostitute and lewd woman. Everything around it is blurred.",
+     "caption": "one of the notebooks: a search of the pension files, 8 December 2026"
+    }
+   },
+   {
+    "cover": true
+   }
+  ],
+  "kicker": "In the era of big data and getting tracked by literally everything, rebuilding one person's whole life from an archive? Not even new, bestie.",
+  "title": "SPILLING THE TEA ON A DEAD WHITE LADY",
+  "subtitle": "this X is the ONLY thing she ever wrote",
+  "lead": "At the start of the semester the Smithsonian gave our lecturer Thiago a call. They'd dumped about 80,000 Revolutionary War pension applications onto a HuggingFace database and were like, do something with this.",
+  "punch": "I just wanted to give the data a face, to humanise it. Then things got unhinged.",
+  "begin": "Here's what I'm ethically allowed to disclose.",
+  "beginWhat": "the cast, then her life, stage by stage",
+  "beginOr": "or click a stage of her life on the ring",
+  "about": "About · method · sources"
+ },
+ "ring": {
+  "keyTitle": "",
+  "keyNote": "1764–1851; Revolutionary War periods marked in Susannah time.",
+  "angel": {
+   "src": "remake/angel.webp",
+   "caption": "the angel of history · click for the lore.",
+   "alt": "Paul Klee, Angelus Novus, 1920: an angel facing us, wings open."
+  },
+  "pictures": [
+   {
+    "stage": "S1",
+    "plate": "miss-pruyn",
+    "at": [
+     94.4,
+     45.4
+    ]
+   },
+   {
+    "stage": "S2",
+    "plate": "american-soldier-1781",
+    "at": [
+     94.4,
+     57.7
+    ]
+   },
+   {
+    "stage": "S3",
+    "plate": "saltbox",
+    "at": [
+     94.4,
+     69.9
+    ]
+   },
+   {
+    "stage": "S4",
+    "plate": "she-married-her-stepbrother",
+    "size": 2.4,
+    "at": [
+     69.4,
+     25.2
+    ]
+   },
+   {
+    "stage": "S5",
+    "plate": "peace-314",
+    "at": [
+     65.3,
+     85.2
+    ]
+   },
+   {
+    "stage": "S6",
+    "plate": "two-braintrees-1813",
+    "size": 2.86,
+    "at": [
+     7.0,
+     66.0
+    ],
+    "back": true
+   },
+   {
+    "stage": "S7",
+    "plate": "battles-stone",
+    "at": [
+     0,
+     44.4
+    ]
+   },
+   {
+    "stage": "S9",
+    "plate": "meeting-house",
+    "at": [
+     0,
+     31.2
+    ]
+   },
+   {
+    "stage": "SX",
+    "plate": "joe-davis",
+    "at": [
+     -0.3,
+     17.6
+    ]
+   },
+   {
+    "stage": "SA",
+    "plate": "angel-of-history",
+    "size": 1.15,
+    "at": [
+     13.6,
+     16.3
+    ]
+   }
+  ]
+ },
+ "key": {
+  "marks": [
+   [
+    "V",
+    "a page says it"
+   ],
+   [
+    "U",
+    "a tree or an inference"
+   ],
+   [
+    "F",
+    "invented"
+   ]
+  ],
+  "verify": "to verify",
+  "lit": "lit"
+ },
+ "stages": [
+  {
+   "id": "S0",
+   "feel": "record",
+   "name": "Before her",
+   "years": "1764–66",
+   "y0": 1764,
+   "y1": 1766,
+   "colour": "wash",
+   "slot": "Her parents: a purpose of marriage, June 16, 1764, in fair, legible figures.",
+   "story": [
+    "Mum was twenty-two. [V] Dad was nineteen, and a physically big man; the men he served with called him “the infant,” ironically, as a bit. [U/V: age from p.32, later hand; “the infant” from Lot Marsh, p.17] Two years and four months after the notice, they had Susannah. [V]"
+   ],
+   "people": [
+    "james",
+    "mary"
+   ],
+   "ringLabel": [
+    "Before her"
+   ]
+  },
+  {
+   "id": "S1",
+   "feel": "home",
+   "name": "A child in Hingham",
+   "years": "1766–75",
+   "y0": 1766,
+   "y1": 1775,
+   "colour": "teal",
+   "slot": "A girl between two towns. Her family lived in Hingham and prayed in Weymouth.",
+   "story": [
+    "Hingham in 1766 was a hundred and thirty years old, a shipwright’s and farmer’s town on the South Shore with a wooden meetinghouse that is STILL standing today. The Bateses lived at its ragged edge, where it ran out into Weymouth. She was only eight when the war came up the beach at the end of her road."
+   ],
+   "memento": {
+    "date": "1766-10-04",
+    "place": "Hingham, Mass.",
+    "pre": true,
+    "note": "Born on Saturday. [V: weekday computed]",
+    "lat": 42.2418,
+    "lon": -70.8898
+   },
+   "people": [
+    "susannah",
+    "james",
+    "mary",
+    "hingham"
+   ],
+   "ringLabel": [
+    "A child",
+    "in Hingham"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S2",
+   "feel": "loss",
+   "brand": "DADDY",
+   "name": "Her father at the war",
+   "years": "1775–82",
+   "y0": 1775,
+   "y1": 1782,
+   "colour": "cobalt",
+   "slot": "Her dad was the tallest guy in the company in the Revolutionary War; seventy years on, she remembers his buttons.",
+   "story": [
+    "It was a camp colour man’s duty to carry the flags that marked the company’s tent. Her father was tall, a human semaphore, the man you could see from anywhere in camp. A tall man is also a target. [U]",
+    "Mary “cannot state the place where her said husband died but she was informed of the fact by Genl. Lincoln’s post”; she had it as 1779 (p.3). [V] Susannah, fifteen, “remembers the buttons on his clothes were stamped the No. of the Regt.” (p.6). [V] The Pension Bureau’s card: “He died in service in May or June 1782” (p.9). [V] The roll: “sick in hospital at New Windsor,” December 1781. [V: Mass. Soldiers & Sailors] Three accounts, three different years. [V]"
+   ],
+   "margin": "Gardner tries to remember: “in the month of May or June 1782, which I cannot state with certainty” (pp.26–27).",
+   "memento": {
+    "date": null,
+    "text": "May or June 1782",
+    "place": "West Point, N.Y.",
+    "pre": true,
+    "lat": 41.3915,
+    "lon": -73.956
+   },
+   "people": [
+    "james",
+    "susannah",
+    "mary",
+    "hobart",
+    "lane",
+    "pgardner",
+    "marsh",
+    "abigail"
+   ],
+   "ringLabel": [
+    "Her father",
+    "at the war"
+   ],
+   "map": {
+    "head": "The marches.",
+    "path": {
+     "who": "james",
+     "from": [
+      {
+       "lat": 42.2418,
+       "lon": -70.8898,
+       "place": "Hingham, Mass."
+      }
+     ]
+    },
+    "margin": "died in service, New York; his wife never found out where."
+   },
+   "fiction": {
+    "head": "",
+    "note": "invented in its form; every phrase is the file’s",
+    "end": "the end of the loop",
+    "body": [
+     "She first married to James Bates who was a soldier. She first married to James Bates who was a soldier in the war of the Revolution, was in the Lexington fight. Was in the Lexington fight, Bunker Hill, and at several places near Boston. Near Boston the first years of the war. Continued in service as this declarant believes until his death in 1779. Until his death in 1779 being then in some part of the State of New York. This declarant believes. This declarant cannot state the place. She was informed of the fact. She was informed of the fact by General Lincoln’s post. By the post. Her said husband was in service about all the time from the commencement until his death. Until his death. About 1779. [V: all phrases from p.3, in the file’s own order, with the file’s own repetitions]",
+     "—",
+     "*Over.* She further declares that she afterwards married John Battles in the year 1782. With whom she lived about ten years. When he died. On the 11th of December. Since that time she has never married. Was a widow on the 4th day of July 1836. Still remains. Her Mary X Battles mark. [V: p.4]",
+     "—",
+     "The daughter, beside her, in her seventy-first year as she truly believes: *She remembers the buttons on his clothes were stamped the No. of the Regt.* Her Susannah X Battles mark. [V: p.6]",
+     "—",
+     "The Department, in Washington, four months later, in a different hand: *He died in service in May or June 1782.* [V: p.9] Nobody told her. The money came anyway: five hundred and sixty dollars, back-dated to a March seven years earlier, to a house on a hill where a woman of ninety-five sat in a chair and could not say where her husband was buried, which was true in 1782 and true in 1837 and is true right now. [V/F: the chair]"
+    ]
+   }
+  },
+  {
+   "id": "S3",
+   "feel": "home",
+   "name": "The Battles house",
+   "years": "1782–90",
+   "y0": 1782,
+   "y1": 1790.2,
+   "colour": "ceiling",
+   "slot": "The year her dad died, Susannah’s mum remarried a widower named John Battles, and they moved fifteen miles inland.",
+   "story": [
+    "Mary Bates was forty years old when the post from General Lincoln’s camp informed her of her husband’s death. [V: age from p.3; U: assumes 1782 for both] By October 1782 she was no longer Mary Bates but Mary Battles. She moved in with her new husband John into a house at the corner of Stoughton, where the road runs down to Randolph. [V: Lane; U: the month] John was sixty-six, with two dead wives behind him and a thirteen-year-old son. [V: John b. 4 Feb 1716, Find a Grave 70193254; U: the wives; V: Curtis b. 1769]",
+    "Had Mary known John while James was still alive? All this and more the dataset cannot answer. But we do know that she did not wait around. [U: assumes 1782 for both]",
+    "Second and subsequent marriages are well recorded because of the children. Sixty years on, it would be these children, these stepchildren, testifying to these marriages. After the Revolutionary War, both men and women married again, soon and close by. [U: STEP_FAMILIES, 39 files read]"
+   ],
+   "blank": "q2_5, STEP_FAMILIES",
+   "margin": "Born 1769, Curtis was thirteen in October 1782; he was twenty-one in March 1790. John Battles’s stone at East Stoughton (now Avon) reads died Dec. 14th, 179-, the last figure worn; Find a Grave reads 1791, the file says 1792. [V]",
+   "memento": {
+    "date": null,
+    "text": "1782",
+    "place": "Stoughton Corner, Mass.",
+    "pre": true,
+    "ground": "The ground at Stoughton Corner is mapped as 'Urban land, 0 to 15 percent slopes' (Norfolk and Suffolk Counties, Massachusetts): Urban land (99%), none, excavated and filled land, frost action none; a spade meets no restriction recorded. Under it, by the state bedrock map, medium-grained hornblende diorite, Neoproterozoic (Macrostrat map unit 3892302, source 482); the USGS map of Massachusetts calls the same ground Dedham Granite (map unit 2940555); the surficial map puts ice-contact sand and gravel, Late Pleistocene, on top (map unit 4164285). Elevation 71 m (USGS EPQS, fetched 16 Dec 2026). [V: SSURGO 791818; Macrostrat; USGS EPQS]",
+    "lat": 42.1251,
+    "lon": -71.1023
+   },
+   "people": [
+    "mary",
+    "john",
+    "susannah",
+    "curtis",
+    "lane",
+    "hannah"
+   ],
+   "ringLabel": [
+    "The Battles",
+    "house"
+   ],
+   "map": {
+    "head": "Where.",
+    "lit": [
+     "Stoughton, Mass."
+    ],
+    "line": [
+     "edge of Hingham, Weymouth line",
+     "Stoughton, Mass."
+    ],
+    "margin": "Houghton Corner near Randolph — an OCR mistranscription of Leavitt Lane’s handwriting for Stoughton Corner [V] The drafts say fifteen miles inland, over the Blue Hills; the table’s two points are 12 miles apart as the crow flies."
+   }
+  },
+  {
+   "id": "S4",
+   "feel": "love",
+   "brand": "the boy she grew up with",
+   "mood": "romance",
+   "name": "Her brother her lover",
+   "years": "1790–92",
+   "y0": 1790.2,
+   "y1": 1792,
+   "colour": "octagon",
+   "slot": "Seven and a half years after her mum married John Battles, she married her stepbrother Curtis. [V: banns entered 16 March 1790, Stoughton town book p.130]",
+   "story": [
+    "In the pension files there is one sentence of Curtis’s, sworn before the Probate Court at Braintree, Vermont, in 1837, for his mother-in-law’s pension claim, and written down by the court: “my Father married for a second wife, the widow Mary Bates then of Hingham Mass. and … this deponent afterwards in the year 1788 married the daughter of his father’s 2d wife Susannah Bates.” [V: W.17245 p.7; U: the sitting, July 1837]",
+    "Did they marry in 1788? That’s what Curtis remembers, forty-nine years later. The Stoughton town records says otherwise: “Purpose of Marriage Between Mr. Curtis Battles & Susanna Bates both of Stoughton, enterd March 16th 1790.” [V: Stoughton town records p.130, attested Elijah Crane, Town Clerk]"
+   ],
+   "fiction": {
+    "head": "",
+    "body": [
+     "Her mum and the catechism both told her what her body was for. In winter, the kitchen was the only warm room, and the stairs were narrow. Whenever Susannah went up while Curtis was coming down, they both had to turn sideways and be, for one second, chest to chest in the dark, breathing each other’s breath.",
+     "Afterwards — she lay with her cheek on his chest and counted his heartbeat and thought that she would have to marry him now, and that marrying him would be no hardship whatsoever."
+    ]
+   },
+   "memento": {
+    "date": null,
+    "text": "March 1790",
+    "place": "Stoughton Corner, Mass.",
+    "pre": true,
+    "ground": "The ground at Stoughton Corner is mapped as 'Urban land, 0 to 15 percent slopes' (Norfolk and Suffolk Counties, Massachusetts): Urban land (99%), none, excavated and filled land, frost action none; a spade meets no restriction recorded. Under it, by the state bedrock map, medium-grained hornblende diorite, Neoproterozoic (Macrostrat map unit 3892302, source 482); the USGS map of Massachusetts calls the same ground Dedham Granite (map unit 2940555); the surficial map puts ice-contact sand and gravel, Late Pleistocene, on top (map unit 4164285). Elevation 71 m (USGS EPQS, fetched 16 Dec 2026). [V: SSURGO 791818; Macrostrat; USGS EPQS]",
+    "lat": 42.1251,
+    "lon": -71.1023
+   },
+   "people": [
+    "curtis",
+    "susannah",
+    "mary",
+    "john"
+   ],
+   "ringLabel": [
+    "Her brother",
+    "her lover"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S5",
+   "feel": "loss",
+   "name": "Eight children",
+   "years": "1792–1813",
+   "y0": 1792,
+   "y1": 1813,
+   "colour": "warmgrey",
+   "slot": "Eight children, all born in Stoughton; twenty-five grandchildren by 1883. And old Mary Battles was there for all of it. Four generations in a house. [V: Bass pp.115–117; 1800 and 1820 census]",
+   "story": [],
+   "memento": {
+    "date": "1792-12-14",
+    "place": "Stoughton Corner, Mass.",
+    "pre": true,
+    "lat": 42.1251,
+    "lon": -71.1023
+   },
+   "people": [
+    "susannah",
+    "curtis",
+    "mary",
+    "john",
+    "charlotte",
+    "hannah",
+    "samuelAllen"
+   ],
+   "ringLabel": [
+    "Eight children"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S6",
+   "feel": "home",
+   "name": "The migration wave",
+   "years": "1813–37",
+   "y0": 1813,
+   "y1": 1837,
+   "colour": "hedge",
+   "slot": "After the peace, people from Massachusetts went north to Vermont, to where the land was. The town they moved to in Vermont is named after Braintree, Massachusetts.",
+   "story": [
+    "Curtis Battles “came to Vermont, bringing his family with him, and settled in Braintree about 1812, and bought of Samuel Bass, father of Jonathan Bass, the farm subsequently owned by Henry Bass, now by Allen H. Flint. Samuel Bass built the house and barn, and while they were being built he occupied the Block House.” [V: Bass p.115] Susannah dates the move to 1813: “before I left that country, which was in 1813.” [V: W.25,345 p.12] So the house she died in was built by a Bass, bought from a Bass, and went BACK to a Bass, and this whole exchange was also chronicled by a Bass — and her daughter Nancy married Hiram Bass on 5 April 1832. Small town. [V: Bass p.116]",
+    "Eastern Massachusetts towns had been splitting the same farms for five generations; Vermont land was cheap, freshly surveyed, and hyped by proprietors who needed settlers to keep their charters; after 1800 the turnpike roads meant that the hill towns of Orange County were a week’s cart ride from the South Shore."
+   ],
+   "blank": "r5_migration",
+   "memento": {
+    "date": null,
+    "text": "June 1813",
+    "place": "on the road",
+    "pre": false,
+    "lat": null,
+    "lon": null
+   },
+   "people": [
+    "susannah",
+    "curtis",
+    "mary",
+    "samuelAllen",
+    "lois",
+    "isaac"
+   ],
+   "ringLabel": [
+    "The migration",
+    "wave"
+   ],
+   "map": {
+    "head": "Where.",
+    "line": [
+     "Braintree, Mass.",
+     "Braintree, Orange Co., Vt."
+    ]
+   }
+  },
+  {
+   "id": "S7",
+   "feel": "record",
+   "brand": "The Battles fought the law and won",
+   "name": "Battles v. Town of Braintree",
+   "years": "1837–45",
+   "y0": 1837,
+   "y1": 1845,
+   "colour": "ink",
+   "slot": "In 1842 Curtis sued the town, and his case is still cited in Vermont highway law.",
+   "story": [
+    "In 1842 Curtis sued the town. The local council had laid a road across the farm before he bought it, and had never opened it the way the statute said; Bass, selling, told him there was a claim on the town for damages, and the town had drawn the order, but never paid it. The county court sided with him. The Chief Justice of Vermont upheld the county court's decision. [V: Curtis Battles v. Town of Braintree, 14 Vt. 348, Williams Ch. J., 15 March 1842]"
+   ],
+   "margin": "The pages read “the 14th of December” (p.4) and “as I verily believe” (p.6); the drafts have the 11th and “truly”.",
+   "memento": {
+    "date": "1837-07-31",
+    "place": "Braintree, Vt.",
+    "pre": false,
+    "lat": 43.962,
+    "lon": -72.705
+   },
+   "people": [
+    "mary",
+    "susannah",
+    "curtis",
+    "parish",
+    "hingham",
+    "lois",
+    "isaac"
+   ],
+   "ringLabel": [
+    "Battles v.",
+    "Town of Braintree"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S8",
+   "feel": "her",
+   "brand": "Keeping it in the family",
+   "name": "Her X",
+   "years": "1845",
+   "y0": 1845,
+   "y1": 1846,
+   "colour": "lemon",
+   "slot": "Monday, 17 March 1845: the page my randomizer pulled. Susan Battles testifies that she last saw Isaac Allen’s father, a Revolutionary War veteran, in a Massachusetts poorhouse 32 years ago.",
+   "story": [
+    "It is March in Vermont and the thaw has brought the mud. Asked about Samuel Allen’s war, she gives the names of five captains and where each of them *lived* — Braintree, Roxbury, “the corner of Weymouth and Hingham and Braintree near a place called the Cacheret” — and will not say that any of them commanded anything, only that they “were so called in the time of said war.” [V: p.12] Her statement is a map of her girlhood. [V, LEG2] And then, unasked: *my father James Bates died in the army.* [V]",
+    "The justice of the peace who is taking her deposition happens to be her son-in-law, Arunah Spear, who married Charlotte Battles. And when the money comes back from Washington, a fraction of it comes back as Arunah’s commission. [V: Bass; W.25,345] The Spears came up from Braintree, Massachusetts, when the town was new; half her kids married them; small town. [V/U]"
+   ],
+   "margin": "So her X didn’t pay her, but it paid the family firm, and the family firm was who fed her.",
+   "memento": {
+    "date": "1845-03-17",
+    "place": "Braintree, Vt.",
+    "pre": false,
+    "lat": 43.962,
+    "lon": -72.705
+   },
+   "people": [
+    "susannah",
+    "arannah",
+    "samuelSpear",
+    "nathan",
+    "charlotte",
+    "merrill",
+    "isaac",
+    "samuelAllen",
+    "lois",
+    "chloe"
+   ],
+   "ringLabel": [
+    "Her X"
+   ],
+   "map": {
+    "margin": "The CSV puts Amariah Spear at Branford, Conn.; the certificate on W.25,345 p. 2 reads “Braintree, Vermont”.",
+    "head": "Where"
+   }
+  },
+  {
+   "id": "S9",
+   "feel": "loss",
+   "name": "Last years",
+   "years": "1846–51",
+   "y0": 1846,
+   "y1": 1851,
+   "colour": "band",
+   "slot": "Eight weeks after she was buried, a grandson named Emery, nineteen, was killed by the cars in the valley below. The railroad had shown up while she was dying. [V: Bass p.116]",
+   "story": [
+    "Curtis died in April, when the ground was opening; she died in January, when the ground was hard, so her body would have waited in the vault by the meetinghouse until the thaw. [V: dates; U: the vault; the May photographs are the only evidence of the season]"
+   ],
+   "margin": "Her oath of 1837 reads “as I verily believe” (W.17245 p.6).",
+   "memento": {
+    "date": "1851-01-15",
+    "also": "1847-04-05",
+    "place": "Braintree Hill, Vt.",
+    "pre": false,
+    "lat": 43.97005,
+    "lon": -72.6881
+   },
+   "people": [
+    "susannah",
+    "curtis"
+   ],
+   "ringLabel": [
+    "Last years"
+   ],
+   "map": {
+    "head": "Where"
+   }
+  },
+  {
+   "id": "SA",
+   "feel": "record",
+   "name": "The archive around her",
+   "years": "1764–2026",
+   "gap": true,
+   "colour": "scribble",
+   "slot": "",
+   "story": [],
+   "lines": [
+    [
+     "80,000",
+     "The archive: M804, the Revolutionary War pension files, about 80,000 of them. Eighty thousand. [V, from STORY_threads]"
+    ],
+    [
+     "*",
+     "The OCR asterisk: *you can’t word-search a picture.* Be so for real. [V, from STORY_threads]"
+    ],
+    [
+     "VADER",
+     "A sentiment model from 2014 (Hutto & Gilbert), which scores words as positive (+) or negative (–). Literally. [V, from STORY_threads]"
+    ],
+    [
+     "4775 · 37",
+     "Seed 4775, draw 37, 8 Nov 2026. A random draw. Had the seed been 4776, we'd have never met her. [V: WORKED_EXAMPLE]"
+    ],
+    [
+     "−0.992",
+     "The sentiment score VADER gave to Susannah's oath. –1 is max [V: WORKED_EXAMPLE]"
+    ],
+    [
+     "Ginzburg",
+     "The evidential paradigm: reading the small, involuntary detail. The buttons. [V, from STORY_threads]"
+    ]
+   ],
+   "margin": "The count of 80,000, and who put the files online, are still on the list to verify (how this was made).",
+   "memento": {
+    "date": null,
+    "text": "",
+    "place": "the archive",
+    "pre": false,
+    "lat": null,
+    "lon": null
+   },
+   "people": [
+    "susannah"
+   ],
+   "ringLabel": [
+    "The archive",
+    "around her"
+   ],
+   "map": {
+    "head": "No place."
+   }
+  },
+  {
+   "id": "SX",
+   "feel": "record",
+   "name": "Where we are now",
+   "years": "1851–2026",
+   "gap": true,
+   "colour": "floor",
+   "slot": "Susannah’s son, Curtis Jr., went to Iowa and married twice, has a daughter named Roseanna who married a man from an Alpine village called Lugrin, three generations of Lugrains in Dubuque, and then a Joe Davis who was “formerly Lugrain” and never says why. [U: the trees]",
+   "story": [
+    "Lugrin is a small commune in Haute-Savoie, in the far east of France, on the south shore of Lake Geneva, with the mountains rising behind it. The Lugrains took their surname from the place. Susannah’s granddaughter in Dubuque, Iowa married a man whose name came from a French mountain village on a Swiss lake. The family passed on the name of the little village through three generations in Iowa until one of them changed it to Davis. [U: the trees]"
+   ],
+   "margin": "From the X of 1845 to its finding in November 2026 is 181 years, not two hundred and fifteen.",
+   "memento": {
+    "date": null,
+    "text": "the day of the photographs, May 2023 (the day to come)",
+    "place": "Braintree Hill, Vt.",
+    "pre": false,
+    "note": "Maples in leaf; dandelions open. Spring ate. [V: the photographs]",
+    "lat": 43.97005,
+    "lon": -72.6881
+   },
+   "people": [
+    "susannah",
+    "isaac",
+    "samuelAllen",
+    "arannah"
+   ],
+   "ringLabel": [
+    "Where we",
+    "are now"
+   ],
+   "map": {
+    "head": "Massachusetts → Vermont → Iowa → ?",
+    "inset": false,
+    "extent": {
+     "lat0": 38.4,
+     "lat1": 46.4,
+     "lon0": -92.2,
+     "lon1": -69.6
+    },
+    "trail": [
+     {
+      "lat": 42.1251,
+      "lon": -71.1023,
+      "name": "Stoughton, Mass.",
+      "at": [
+       -8,
+       15,
+       "end"
+      ]
+     },
+     {
+      "lat": 44.0,
+      "lon": -72.6833,
+      "name": "Braintree, Vt.",
+      "at": [
+       0,
+       -10,
+       "middle"
+      ]
+     },
+     {
+      "lat": 42.5,
+      "lon": -90.67,
+      "name": "Dubuque, Iowa",
+      "at": [
+       0,
+       17,
+       "middle"
+      ]
+     }
+    ],
+    "end": "?",
+    "margin": "The sheet widens for this stage alone, to take Dubuque (42.50 N, 90.67 W); its coastline is drawn for the Northeast only, so the west is blank.",
+    "off": true
+   }
+  }
+ ],
+ "eras": [
+  {
+   "name": "Imperial crisis",
+   "from": 1764,
+   "to": 1775
+  },
+  {
+   "name": "War of Independence",
+   "from": 1775,
+   "to": 1783
+  },
+  {
+   "name": "Confederation",
+   "from": 1783,
+   "to": 1789
+  },
+  {
+   "name": "Federalist republic",
+   "from": 1789,
+   "to": 1801
+  },
+  {
+   "name": "Jefferson’s republic",
+   "from": 1801,
+   "to": 1812
+  },
+  {
+   "name": "War of 1812",
+   "from": 1812,
+   "to": 1815
+  },
+  {
+   "name": "Era of Good Feelings",
+   "from": 1815,
+   "to": 1825
+  },
+  {
+   "name": "Jacksonian era",
+   "from": 1825,
+   "to": 1841
+  },
+  {
+   "name": "Pension acts",
+   "from": 1841,
+   "to": 1851
+  }
+ ],
+ "marks": [
+  {
+   "date": "1766-10-04",
+   "y": 1766.7561643835616,
+   "text": "1766 · born",
+   "her": false
+  },
+  {
+   "date": "1782-05-15",
+   "y": 1782.3671232876711,
+   "text": "1782 · father dies",
+   "her": false
+  },
+  {
+   "date": "1790-03-16",
+   "y": 1790.205,
+   "text": "1790 · marries Curtis",
+   "her": false
+  },
+  {
+   "date": "1791-12-14",
+   "y": 1791.95,
+   "text": "1791 · John Battles dies",
+   "her": false
+  },
+  {
+   "date": "1813-06-01",
+   "y": 1813.4136986301369,
+   "text": "1813 · leaves Massachusetts",
+   "short": "1813 · north",
+   "her": false
+  },
+  {
+   "date": "1837-07-31",
+   "y": 1837.5780821917808,
+   "text": "1837 · her mark, for her mother",
+   "short": "1837 · her mark",
+   "her": true
+  },
+  {
+   "date": "1845-03-17",
+   "y": 1845.2054794520548,
+   "text": "1845 · her X, 17 March",
+   "short": "1845 · her X",
+   "her": true
+  },
+  {
+   "date": "1851-01-15",
+   "y": 1851.0383561643835,
+   "text": "1851 · dies",
+   "her": false
+  }
+ ],
+ "acts": [
+  {
+   "date": "1818-03-18",
+   "y": 1818.2082191780821,
+   "text": "act of 1818"
+  },
+  {
+   "date": "1832-06-07",
+   "y": 1832.431693989071,
+   "text": "1832"
+  },
+  {
+   "date": "1836-07-04",
+   "y": 1836.5054644808743,
+   "text": "1836: widows"
+  },
+  {
+   "date": "1843-03-03",
+   "y": 1843.1671232876713,
+   "text": "1843"
+  },
+  {
+   "date": "1848-02-02",
+   "y": 1848.0874316939892,
+   "text": "1848"
+  }
+ ],
+ "feels": {
+  "loss": "loss",
+  "love": "love",
+  "home": "home",
+  "record": "the record",
+  "her": "her"
+ },
+ "castLines": {
+  "susannah": "a woman, both exemplary and not",
+  "james": "the revolutionary war veteran, and the first husband",
+  "mary": "a woman who knows how easily men die",
+  "john": "her mother's second lover",
+  "curtis": "her mother's second lover's son, and the man she would be buried with"
+ },
+ "grave": {
+  "lat": 43.97005,
+  "lon": -72.6881,
+  "name": "Braintree Hill Cemetery, Hockman Hill Road, Braintree, Vermont"
+ },
+ "birth": "1766-10-04",
+ "death": "1851-01-15"
+}

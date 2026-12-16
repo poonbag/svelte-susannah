@@ -1,0 +1,2461 @@
+{
+ "where": [
+  {
+   "stage": "S0",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1764-06-16",
+   "to": "1766",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'James Bates of Hingham'; intention of marriage recorded by the Hingham town clerk",
+   "source": "W.17245 p.5"
+  },
+  {
+   "stage": "S0",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Weymouth, Mass.",
+   "lat": 42.2209,
+   "lon": -70.94,
+   "note": "town centre, modern",
+   "from": "1764-06-16",
+   "to": "1764",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'Mary Hayward of Weymouth'; 'He married at Weymouth Mass.'",
+   "source": "W.17245 p.5, p.9"
+  },
+  {
+   "stage": "S0",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "edge of Hingham, Weymouth line",
+   "lat": 42.233,
+   "lon": -70.915,
+   "note": "approx: the Hingham–Weymouth boundary; her own words 'in the edge of Hingham'",
+   "from": "1764",
+   "to": "1766",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "with her husband; Leavitt Lane: 'a Hayward - a neighbor of mine - close to Weymouth line'",
+   "source": "W.17245 p.24"
+  },
+  {
+   "stage": "S0",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "unknown",
+   "lat": null,
+   "lon": null,
+   "note": "no place in any source",
+   "from": "",
+   "to": "",
+   "alive": "not born",
+   "certainty": "documented",
+   "evidence": "born 4 Oct 1766",
+   "source": "W.17245 p.9"
+  },
+  {
+   "stage": "S0",
+   "person": "John Battles",
+   "who": [
+    "john"
+   ],
+   "role": "stepfather",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1764",
+   "to": "1766",
+   "alive": "alive",
+   "certainty": "placeholder",
+   "evidence": "nothing before 1782; placed at the house he later owned",
+   "source": ""
+  },
+  {
+   "stage": "S0",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "unknown",
+   "lat": null,
+   "lon": null,
+   "note": "no place in any source",
+   "from": "",
+   "to": "",
+   "alive": "not born",
+   "certainty": "documented",
+   "evidence": "born 1769",
+   "source": "Find a Grave 226130781; W.17245 p.7"
+  },
+  {
+   "stage": "S0",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1764",
+   "to": "1766",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "born c.1755 Braintree; a boy of about ten",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S0",
+   "person": "The five Hingham witnesses",
+   "who": [
+    "hingham"
+   ],
+   "role": "Lot Marsh, Edmund Hobart, David Gardner, Leavitt Lane, Peter Gardner",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1764",
+   "to": "1766",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "boys of 2–11 in Hingham (ages 75–82 in 1837)",
+   "source": "W.17245 pp.17–26"
+  },
+  {
+   "stage": "S0",
+   "person": "Abigail Adams",
+   "who": [
+    "abigail"
+   ],
+   "role": "the neighbour who wrote it down",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1764",
+   "to": "1766",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "married John Adams Oct 1764; living at Braintree",
+   "source": "Adams Family Correspondence"
+  },
+  {
+   "stage": "S1",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "edge of Hingham, Weymouth line",
+   "lat": 42.233,
+   "lon": -70.915,
+   "note": "approx: the Hingham–Weymouth boundary; her own words 'in the edge of Hingham'",
+   "from": "1766-10-04",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'I was born in Waymouth and lived in the edge of Hingham'; the Bureau card says born Hingham — the two towns meet here",
+   "source": "W.25,345 p.12; W.17245 p.9"
+  },
+  {
+   "stage": "S1",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "of Hingham until the Lexington alarm",
+   "source": "W.17245 p.9, p.17"
+  },
+  {
+   "stage": "S1",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "edge of Hingham, Weymouth line",
+   "lat": 42.233,
+   "lon": -70.915,
+   "note": "approx: the Hingham–Weymouth boundary; her own words 'in the edge of Hingham'",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "the household; Susannah 'constantly resided in my family'",
+   "source": "W.17245 p.4, p.24"
+  },
+  {
+   "stage": "S1",
+   "person": "John Battles",
+   "who": [
+    "john"
+   ],
+   "role": "stepfather",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "placeholder",
+   "evidence": "no source before 1782",
+   "source": ""
+  },
+  {
+   "stage": "S1",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1769",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "placeholder",
+   "evidence": "born 1769; placed in his father's house",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S1",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "of Braintree; on a roll April 1775",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S1",
+   "person": "The five Hingham witnesses",
+   "who": [
+    "hingham"
+   ],
+   "role": "Lot Marsh, Edmund Hobart, David Gardner, Leavitt Lane, Peter Gardner",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "Hingham boys who would serve beside her father",
+   "source": "W.17245 pp.17–26"
+  },
+  {
+   "stage": "S1",
+   "person": "Abigail Adams",
+   "who": [
+    "abigail"
+   ],
+   "role": "the neighbour who wrote it down",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "Braintree, two miles from Weymouth; her father the minister of Weymouth",
+   "source": "Adams Family Correspondence"
+  },
+  {
+   "stage": "S1",
+   "person": "Daniel Curtis",
+   "who": [
+    "dcurtis"
+   ],
+   "role": "the other Stoughton file, W.14550",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1766",
+   "to": "1775",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'Daniel Curtis formerly of Stoughton'",
+   "source": "W.14550 p.24"
+  },
+  {
+   "stage": "S2",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "edge of Hingham, Weymouth line",
+   "lat": 42.233,
+   "lon": -70.915,
+   "note": "approx: the Hingham–Weymouth boundary; her own words 'in the edge of Hingham'",
+   "from": "1775",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'lived in the edge of Hingham during said war'; aged 8 at the Grape Island alarm, 21 May 1775",
+   "source": "W.25,345 p.12; Abigail Adams 24 May 1775"
+  },
+  {
+   "stage": "S2",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "edge of Hingham, Weymouth line",
+   "lat": 42.233,
+   "lon": -70.915,
+   "note": "approx: the Hingham–Weymouth boundary; her own words 'in the edge of Hingham'",
+   "from": "1775",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "at home with Susannah through the war",
+   "source": "W.17245 p.4"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Lexington, Mass.",
+   "lat": 42.4473,
+   "lon": -71.2272,
+   "note": "town centre, modern",
+   "from": "1775-04-19",
+   "to": "1775-04",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "Lexington alarm; Capt. Loring, Col. Greaton, 8 months",
+   "source": "W.17245 p.9, p.17"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Bunker Hill, Charlestown",
+   "lat": 42.3763,
+   "lon": -71.0608,
+   "note": "monument",
+   "from": "1775-06-17",
+   "to": "1775-06-17",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'Battles engaged in: Lexington, Bunker Hill'",
+   "source": "W.17245 p.9"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Dorchester Heights",
+   "lat": 42.3329,
+   "lon": -71.0458,
+   "note": "monument",
+   "from": "1776",
+   "to": "1776",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'stationed on the Coast at Dorchester, Nantasket'",
+   "source": "W.17245 p.6, p.19"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Nantasket, Hull",
+   "lat": 42.2862,
+   "lon": -70.8606,
+   "note": "town centre, modern",
+   "from": "1776",
+   "to": "1776",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'the first years of the war at Dorchester Nantasket & other places on the coast'",
+   "source": "W.17245 p.3, p.19"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1776-12",
+   "to": "1777",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "enlists 3½ months, Capt. Job Cushing, Col. Lovell",
+   "source": "W.17245 p.9, p.22"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "Saratoga, Bemis Heights, N.Y.",
+   "lat": 42.9986,
+   "lon": -73.641,
+   "note": "battlefield park",
+   "from": "1777-10-07",
+   "to": "1777-10",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "Capt. Wilder's Hingham company under Gen. Lincoln 'saw the action of the 7th of October'",
+   "source": "Wilder files; W.17245 p.6"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "West Point, N.Y.",
+   "lat": 41.3915,
+   "lon": -73.956,
+   "note": "the fort",
+   "from": "1780-07",
+   "to": "1780-12",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'one of the six months men furnished from Hingham in 1780'",
+   "source": "W.17245 p.24"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "West Point, N.Y.",
+   "lat": 41.3915,
+   "lon": -73.956,
+   "note": "the fort",
+   "from": "1781-03",
+   "to": "1781-12",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "three-year men march from Boston to West Point; Capt. Hitchcock's co., Col. Vose's 1st Mass.",
+   "source": "W.17245 p.26; W.24267"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "New York, place unknown",
+   "lat": 41.4765,
+   "lon": -74.0237,
+   "note": "approx: New Windsor used; the Bureau card says only 'in the State of N.Y.'",
+   "from": "1781-12-24",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'He died in service in May or June 1782' (Bureau card); Mary never learned where. The certificate's 'of Orange Co in the State of Vt' is her own address, not his death place",
+   "source": "W.17245 p.9, p.2"
+  },
+  {
+   "stage": "S2",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "New York, place unknown",
+   "lat": 41.4765,
+   "lon": -74.0237,
+   "note": "approx: New Windsor used; the Bureau card says only 'in the State of N.Y.'",
+   "from": "1782-05",
+   "to": "1782-06",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "'He died in service in May or June 1782' (Bureau card); Mary never learned where. The certificate's 'of Orange Co in the State of Vt' is her own address, not his death place",
+   "source": "W.17245 p.9, p.2"
+  },
+  {
+   "stage": "S2",
+   "person": "John Battles",
+   "who": [
+    "john"
+   ],
+   "role": "stepfather",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1775",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "placeholder",
+   "evidence": "no source before 1782",
+   "source": ""
+  },
+  {
+   "stage": "S2",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1775",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "placeholder",
+   "evidence": "a boy of 6–13 in his father's house",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S2",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1775-04",
+   "to": "1775-06",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "on a roll April 1775; near Bunker Hill, joined without orders and was reprimanded",
+   "source": "W.25,345 (Isaac's account)"
+  },
+  {
+   "stage": "S2",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Saratoga, Bemis Heights, N.Y.",
+   "lat": 42.9986,
+   "lon": -73.641,
+   "note": "battlefield park",
+   "from": "1777",
+   "to": "1777",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "Stillwater 1777; his health broke",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S2",
+   "person": "Nathaniel Leeds",
+   "who": [
+    "leeds"
+   ],
+   "role": "Samuel's sister's son",
+   "place": "Saratoga, Bemis Heights, N.Y.",
+   "lat": 42.9986,
+   "lon": -73.641,
+   "note": "battlefield park",
+   "from": "1777",
+   "to": "1778",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'took his place and served his time out'",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S2",
+   "person": "The five Hingham witnesses",
+   "who": [
+    "hingham"
+   ],
+   "role": "Lot Marsh, Edmund Hobart, David Gardner, Leavitt Lane, Peter Gardner",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1775",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "served beside him: 'he acted as camp colour man'; Leavitt Lane in the six months of 1780",
+   "source": "W.17245 pp.17–26"
+  },
+  {
+   "stage": "S2",
+   "person": "Abigail Adams",
+   "who": [
+    "abigail"
+   ],
+   "role": "the neighbour who wrote it down",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1775-05-24",
+   "to": "1775-05-24",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'My Fathers family flying' — the Grape Island alarm, written from Braintree",
+   "source": "Adams to John Adams, 24 May 1775"
+  },
+  {
+   "stage": "S2",
+   "person": "Daniel Curtis",
+   "who": [
+    "dcurtis"
+   ],
+   "role": "the other Stoughton file, W.14550",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1775",
+   "to": "1782",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "of Stoughton; served",
+   "source": "W.14550"
+  },
+  {
+   "stage": "S2",
+   "person": "Aubrey's foremother",
+   "who": [],
+   "role": "Han Chinese, Henan, grandfather's line",
+   "place": "Henan, China (county unknown)",
+   "lat": 34.7972,
+   "lon": 114.3074,
+   "note": "placeholder: Kaifeng; the Yifeng breach of 1781 is nearby; county unknown until 奶奶 answers",
+   "from": "1782-05",
+   "to": "1782-06",
+   "alive": "alive",
+   "certainty": "placeholder",
+   "evidence": "Qianlong 47, wheat harvest; the Yifeng breach of 1781 still open — the opening of the piece",
+   "source": "STORY_threads.md"
+  },
+  {
+   "stage": "S3",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1782-10",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'his widow married a Battle - and moved to Houghton Cor-ner near Randolph Massachusetts'",
+   "source": "W.17245 p.4, p.24"
+  },
+  {
+   "stage": "S3",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1782-10",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "with her mother into the Battles house; 'constantly resided in my family'",
+   "source": "W.17245 p.4, p.7"
+  },
+  {
+   "stage": "S3",
+   "person": "John Battles",
+   "who": [
+    "john"
+   ],
+   "role": "stepfather",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1782",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "the house is his",
+   "source": "W.17245 p.4, p.24"
+  },
+  {
+   "stage": "S3",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1782",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'I resided with my Father … previous to his death'",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S3",
+   "person": "James Bates",
+   "who": [
+    "james"
+   ],
+   "role": "father",
+   "place": "New York, place unknown",
+   "lat": 41.4765,
+   "lon": -74.0237,
+   "note": "approx: New Windsor used; the Bureau card says only 'in the State of N.Y.'",
+   "from": "",
+   "to": "",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "'He died in service in May or June 1782' (Bureau card); Mary never learned where. The certificate's 'of Orange Co in the State of Vt' is her own address, not his death place",
+   "source": "W.17245 p.9, p.2"
+  },
+  {
+   "stage": "S3",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1782",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "married Lois Day after the war",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S3",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1782",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "married to Samuel; Isaac born c.1788",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S3",
+   "person": "The five Hingham witnesses",
+   "who": [
+    "hingham"
+   ],
+   "role": "Lot Marsh, Edmund Hobart, David Gardner, Leavitt Lane, Peter Gardner",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1782",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "home from the war",
+   "source": "W.17245 pp.17–26"
+  },
+  {
+   "stage": "S3",
+   "person": "Daniel Curtis",
+   "who": [
+    "dcurtis"
+   ],
+   "role": "the other Stoughton file, W.14550",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1782",
+   "to": "1788",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "the other Stoughton Corner file",
+   "source": "W.14550"
+  },
+  {
+   "stage": "S4",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "marries Curtis, the son of the house, 1788",
+   "source": "W.17245 p.7, p.9"
+  },
+  {
+   "stage": "S4",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'in the year 1788 married the daughter of his father's 2d wife Susannah Bates'",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S4",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'with whom she lived about ten years'",
+   "source": "W.17245 p.4"
+  },
+  {
+   "stage": "S4",
+   "person": "John Battles",
+   "who": [
+    "john"
+   ],
+   "role": "stepfather",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1788",
+   "to": "1792-12-11",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "dies 11 Dec 1792 (p.4) or 14 Dec (Bureau card)",
+   "source": "W.17245 p.4, p.9"
+  },
+  {
+   "stage": "S4",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "at Braintree; his health already poor",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S4",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S4",
+   "person": "Isaac Allen",
+   "who": [
+    "isaac"
+   ],
+   "role": "Samuel's only child",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "born c.1788, the only child",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S4",
+   "person": "Daniel Curtis",
+   "who": [
+    "dcurtis"
+   ],
+   "role": "the other Stoughton file, W.14550",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1788",
+   "to": "1792",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "",
+   "source": "W.14550"
+  },
+  {
+   "stage": "S5",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1792",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'when I lived in Shoughton about 40 years ago' (1845 − 40 ≈ 1805)",
+   "source": "W.25,345 p.12"
+  },
+  {
+   "stage": "S5",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Braintree poor house, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "approx: town centre; the poor house site is not located",
+   "from": "c.1805",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'I saw the said Samuel Allen several times in Braintree poor house before I left that country which was in 1813'",
+   "source": "W.25,345 p.12"
+  },
+  {
+   "stage": "S5",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1792",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "the house is now his; with Susannah",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S5",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1792",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "widow twice; 'constantly resided in my family'",
+   "source": "W.17245 p.4"
+  },
+  {
+   "stage": "S5",
+   "person": "John Battles",
+   "who": [
+    "john"
+   ],
+   "role": "stepfather",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "",
+   "to": "",
+   "alive": "dead",
+   "certainty": "inferred",
+   "evidence": "died in the house, Dec 1792; grave not found",
+   "source": "W.17245 p.4"
+  },
+  {
+   "stage": "S5",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree poor house, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "approx: town centre; the poor house site is not located",
+   "from": "c.1805",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'a man of very poor health for many years before his death'",
+   "source": "W.25,345 p.12"
+  },
+  {
+   "stage": "S5",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1792",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "stayed in Massachusetts",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S5",
+   "person": "Isaac Allen",
+   "who": [
+    "isaac"
+   ],
+   "role": "Samuel's only child",
+   "place": "unknown",
+   "lat": null,
+   "lon": null,
+   "note": "no place in any source",
+   "from": "c.1800",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'lived from home after I was 12' — bound out, place not given",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S5",
+   "person": "Daniel Curtis",
+   "who": [
+    "dcurtis"
+   ],
+   "role": "the other Stoughton file, W.14550",
+   "place": "Stoughton, Mass.",
+   "lat": 42.1251,
+   "lon": -71.1023,
+   "note": "town centre, modern; the file says 'Houghton Cor-ner near Randolph' (W.17245 p.24), read as Stoughton Corner",
+   "from": "1792",
+   "to": "1813",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "his widow Sally 'a resident of the town of Stoughton'",
+   "source": "W.14550 p.11, p.22"
+  },
+  {
+   "stage": "S6",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1813",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'before I left that country which was in 1813'; 'of Braintree in the County of Orange'",
+   "source": "W.25,345 p.12"
+  },
+  {
+   "stage": "S6",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1813",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "deposes there in 1837",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S6",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1813",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "deposes there 31 Jul 1837 aged 95; pension $80 a year dated from 4 Mar 1831, certificate 13 Jan 1838 'sent Hon. H. Everett, Ho. of Reps'",
+   "source": "W.17245 pp.2–4"
+  },
+  {
+   "stage": "S6",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree poor house, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "approx: town centre; the poor house site is not located",
+   "from": "1813",
+   "to": "1818-10-10",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "applied under the Act of 1818; died in the Braintree poor house 10 Oct 1818, days later. Never went to Vermont",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S6",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Braintree, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "town centre, modern",
+   "from": "1813",
+   "to": "c.1821",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "stayed in Massachusetts",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S6",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "c.1821",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "went to Isaac in Morristown; lived there 20+ years",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S6",
+   "person": "Isaac Allen",
+   "who": [
+    "isaac"
+   ],
+   "role": "Samuel's only child",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "1813",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "farmer, Morristown",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S6",
+   "person": "Arannah Spear",
+   "who": [
+    "arannah"
+   ],
+   "role": "justice of the peace, Braintree Vt.",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1813",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "a Spear of Braintree Vt.; Spear's brook runs through the town",
+   "source": "W.25,345; LEG2_FORENSICS §6"
+  },
+  {
+   "stage": "S6",
+   "person": "The five Hingham witnesses",
+   "who": [
+    "hingham"
+   ],
+   "role": "Lot Marsh, Edmund Hobart, David Gardner, Leavitt Lane, Peter Gardner",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1813",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "still in Hingham, aged 75–82, when they depose in 1837",
+   "source": "W.17245 pp.17–26"
+  },
+  {
+   "stage": "S7",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1837-07-31",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "Probate Court, Braintree Vt., 31 Jul 1837: 'I am in my seventy first year as I truly believe'",
+   "source": "W.17245 p.6"
+  },
+  {
+   "stage": "S7",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1837-07-31",
+   "to": "",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "aged 95 at the Probate Court; death date not found — after July 1837",
+   "source": "W.17245 pp.2–4"
+  },
+  {
+   "stage": "S7",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1837-07-31",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "deposes 1837",
+   "source": "W.17245 p.7"
+  },
+  {
+   "stage": "S7",
+   "person": "The five Hingham witnesses",
+   "who": [
+    "hingham"
+   ],
+   "role": "Lot Marsh, Edmund Hobart, David Gardner, Leavitt Lane, Peter Gardner",
+   "place": "Hingham, Mass.",
+   "lat": 42.2418,
+   "lon": -70.8898,
+   "note": "town centre, modern",
+   "from": "1837",
+   "to": "1837",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "Lot Marsh 79, Edmund Hobart 82, David Gardner 77, Leavitt Lane 76, Peter Gardner 75 depose at Hingham for her father",
+   "source": "W.17245 pp.17–26"
+  },
+  {
+   "stage": "S7",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "1837",
+   "to": "1843-03-08",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "dies 8 Mar 1843, four days after the Act of 4 Mar 1843",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S7",
+   "person": "Isaac Allen",
+   "who": [
+    "isaac"
+   ],
+   "role": "Samuel's only child",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "1837",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "first deposition Nov 1844, as heir to four days of pension",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S7",
+   "person": "Arannah Spear",
+   "who": [
+    "arannah"
+   ],
+   "role": "justice of the peace, Braintree Vt.",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1837",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "justice of the peace by 1845",
+   "source": "W.25,345 p.13"
+  },
+  {
+   "stage": "S7",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree poor house, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "approx: town centre; the poor house site is not located",
+   "from": "",
+   "to": "",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "died 1818",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S8",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1845-03-17",
+   "to": "1845-03-17",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'her X Mark', Monday 17 Mar 1845, before Arannah Spear; aged 78",
+   "source": "W.25,345 p.13"
+  },
+  {
+   "stage": "S8",
+   "person": "Arannah Spear",
+   "who": [
+    "arannah"
+   ],
+   "role": "justice of the peace, Braintree Vt.",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1845-03-17",
+   "to": "1845-03-17",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'before me Arannah Spear Justice Peace'",
+   "source": "W.25,345 p.13"
+  },
+  {
+   "stage": "S8",
+   "person": "Samuel Spear and N. B. Spear",
+   "who": [
+    "samuelSpear",
+    "nathan"
+   ],
+   "role": "witnesses to her mark",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1845-03-17",
+   "to": "1845-03-17",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'in presents of us Samuel Spear N. B. Spear'",
+   "source": "W.25,345 p.13"
+  },
+  {
+   "stage": "S8",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1845",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "alive until 1847; not in the room",
+   "source": "Find a Grave 226130781"
+  },
+  {
+   "stage": "S8",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1845",
+   "to": "1845",
+   "alive": "unknown",
+   "certainty": "inferred",
+   "evidence": "would be 103; no page says whether she is alive",
+   "source": ""
+  },
+  {
+   "stage": "S8",
+   "person": "Isaac Allen",
+   "who": [
+    "isaac"
+   ],
+   "role": "Samuel's only child",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "1845",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "claimant; $62.66 a year for 4–8 Mar 1843, payable to the son; granted June 1845",
+   "source": "W.25,345 p.2, p.40"
+  },
+  {
+   "stage": "S8",
+   "person": "Arunah Spear",
+   "who": [
+    "arannah"
+   ],
+   "role": "justice of the peace and pension agent",
+   "place": "Braintree, Vt.",
+   "lat": 43.95,
+   "lon": -72.69,
+   "note": "the same man who took her oath",
+   "from": "1845",
+   "to": "1845",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "'Certificate of Pension … sent to Amariah Spear Esq': the CSV's OCR read the next words as Branford Conn; the page reads Braintree, Vermont. Arunah Spear, pension agent, 54, is in the Braintree house in 1850.",
+   "source": "W.25,345 p.2; 1850 census"
+  },
+  {
+   "stage": "S8",
+   "person": "Lois Day Allen",
+   "who": [
+    "lois"
+   ],
+   "role": "Samuel's widow",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "",
+   "to": "",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "died 8 Mar 1843",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S8",
+   "person": "Samuel Allen",
+   "who": [
+    "samuelAllen"
+   ],
+   "role": "mother's step-brother",
+   "place": "Braintree poor house, Mass.",
+   "lat": 42.2224,
+   "lon": -71.0001,
+   "note": "approx: town centre; the poor house site is not located",
+   "from": "",
+   "to": "",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "died 10 Oct 1818",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S8",
+   "person": "Chloe Martin",
+   "who": [
+    "chloe"
+   ],
+   "role": "the mirror: died the same day",
+   "place": "unknown",
+   "lat": null,
+   "lon": null,
+   "note": "no place in any source",
+   "from": "1845-03-17",
+   "to": "1845-03-17",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "'she died March 17, 1845, leaving three children' — a Vermont file; town to read off her pages",
+   "source": "the same-day file (same_day_1837-07-31 / 17 Mar 1845 set)"
+  },
+  {
+   "stage": "S9",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1846",
+   "to": "1851-01-15",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "dies 15 Jan 1851",
+   "source": "Find a Grave 226130781"
+  },
+  {
+   "stage": "S9",
+   "person": "Susannah Bates Battles",
+   "who": [
+    "susannah"
+   ],
+   "role": "her",
+   "place": "Braintree Hill, Vt.",
+   "lat": 44.018,
+   "lon": -72.697,
+   "note": "approx: the meetinghouse and cemetery on Braintree Hill",
+   "from": "1851-01-15",
+   "to": "",
+   "alive": "dead",
+   "certainty": "documented",
+   "evidence": "buried Braintree Hill",
+   "source": "Find a Grave 226130781"
+  },
+  {
+   "stage": "S9",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "1846",
+   "to": "1847",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "dies 1847 (year only)",
+   "source": "Find a Grave 226130781"
+  },
+  {
+   "stage": "S9",
+   "person": "Curtis Battles",
+   "who": [
+    "curtis"
+   ],
+   "role": "husband and stepbrother",
+   "place": "Braintree Hill, Vt.",
+   "lat": 44.018,
+   "lon": -72.697,
+   "note": "approx: the meetinghouse and cemetery on Braintree Hill",
+   "from": "1847",
+   "to": "",
+   "alive": "dead",
+   "certainty": "inferred",
+   "evidence": "buried beside her, presumably",
+   "source": "Find a Grave 226130781"
+  },
+  {
+   "stage": "S9",
+   "person": "Mary Hayward Bates Battles",
+   "who": [
+    "mary"
+   ],
+   "role": "mother",
+   "place": "Braintree, Orange Co., Vt.",
+   "lat": 44,
+   "lon": -72.6833,
+   "note": "town, modern",
+   "from": "",
+   "to": "",
+   "alive": "unknown",
+   "certainty": "inferred",
+   "evidence": "death date and grave not found",
+   "source": ""
+  },
+  {
+   "stage": "S9",
+   "person": "Isaac Allen",
+   "who": [
+    "isaac"
+   ],
+   "role": "Samuel's only child",
+   "place": "Morristown, Lamoille Co., Vt.",
+   "lat": 44.5617,
+   "lon": -72.5984,
+   "note": "Morrisville village, modern",
+   "from": "1846",
+   "to": "1851",
+   "alive": "alive",
+   "certainty": "inferred",
+   "evidence": "farmer, Morristown",
+   "source": "W.25,345"
+  },
+  {
+   "stage": "S9",
+   "person": "Arannah Spear",
+   "who": [
+    "arannah"
+   ],
+   "role": "justice of the peace, Braintree Vt.",
+   "place": "West Randolph, Vt.",
+   "lat": 43.9256,
+   "lon": -72.6668,
+   "note": "village centre, modern",
+   "from": "1849",
+   "to": "1849",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "11 files as agent, 1832–57; West Randolph 1849",
+   "source": "MACRO q4 agents; FIGMA_PROMPT screen 5"
+  },
+  {
+   "stage": "SX",
+   "person": "The file W.25,345",
+   "who": [],
+   "role": "where she was found",
+   "place": "National Archives, Washington",
+   "lat": 38.8927,
+   "lon": -77.023,
+   "note": "the building that holds M804",
+   "from": "1845",
+   "to": "2026",
+   "alive": "",
+   "certainty": "documented",
+   "evidence": "M804, Revolutionary War pension files; NAID 53808624",
+   "source": "catalog.archives.gov/id/53808624"
+  },
+  {
+   "stage": "SX",
+   "person": "Aubrey Wang",
+   "who": [],
+   "role": "who found her",
+   "place": "Parsons, New York",
+   "lat": 40.7355,
+   "lon": -73.994,
+   "note": "approx",
+   "from": "2026-11-08",
+   "to": "2026-12",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "found by chance 8 Nov 2026: seed 4775, draw 37, the most negative page by VADER",
+   "source": "WORKED_EXAMPLE_battles.md"
+  },
+  {
+   "stage": "SX",
+   "person": "Aubrey Wang",
+   "who": [],
+   "role": "who found her",
+   "place": "Smithsonian, Washington",
+   "lat": 38.8888,
+   "lon": -77.026,
+   "note": "the Castle",
+   "from": "2026-11-17",
+   "to": "2026-11-17",
+   "alive": "alive",
+   "certainty": "documented",
+   "evidence": "the Revolution Crossroads call",
+   "source": "CHECKPOINT_smithsonian_2026-11-17.md"
+  }
+ ],
+ "names": {
+  "Hingham, Mass.": [
+   "Hingham",
+   9,
+   13,
+   "start"
+  ],
+  "Weymouth, Mass.": [
+   "Weymouth",
+   -6,
+   16,
+   "end"
+  ],
+  "edge of Hingham, Weymouth line": [
+   "the line",
+   2,
+   -10,
+   "middle"
+  ],
+  "Stoughton, Mass.": [
+   "Stoughton",
+   0,
+   17,
+   "middle"
+  ],
+  "Braintree, Mass.": [
+   "Braintree",
+   -9,
+   -6,
+   "end"
+  ],
+  "Braintree poor house, Mass.": [
+   "Braintree poor house",
+   -9,
+   -6,
+   "end"
+  ],
+  "Lexington, Mass.": [
+   "Lexington",
+   9,
+   4,
+   "start"
+  ],
+  "Bunker Hill, Charlestown": [
+   "Bunker Hill",
+   9,
+   -2,
+   "start"
+  ],
+  "Dorchester Heights": [
+   "Dorchester",
+   9,
+   4,
+   "start"
+  ],
+  "Nantasket, Hull": [
+   "Nantasket",
+   8,
+   -6,
+   "start"
+  ],
+  "Saratoga, Bemis Heights, N.Y.": [
+   "Saratoga",
+   9,
+   4,
+   "start"
+  ],
+  "West Point, N.Y.": [
+   "West Point",
+   9,
+   12,
+   "start"
+  ],
+  "New York, place unknown": [
+   "New York, place unknown",
+   9,
+   -4,
+   "start"
+  ],
+  "Braintree, Orange Co., Vt.": [
+   "Braintree, Vt.",
+   10,
+   5,
+   "start"
+  ],
+  "Braintree Hill, Vt.": [
+   "Braintree Hill",
+   -9,
+   -3,
+   "end"
+  ],
+  "West Randolph, Vt.": [
+   "West Randolph",
+   10,
+   13,
+   "start"
+  ],
+  "Morristown, Lamoille Co., Vt.": [
+   "Morristown, Vt.",
+   10,
+   4,
+   "start"
+  ],
+  "Branford, Conn.": [
+   "Branford, Conn.",
+   9,
+   -5,
+   "start"
+  ],
+  "National Archives, Washington": [
+   "Washington: the National Archives",
+   9,
+   4,
+   "start"
+  ],
+  "Smithsonian, Washington": [
+   "the Smithsonian",
+   9,
+   17,
+   "start"
+  ],
+  "Parsons, New York": [
+   "New York",
+   9,
+   -6,
+   "start"
+  ]
+ },
+ "places": {
+  "hingham": {
+   "name": "Hingham, Mass.",
+   "lat": 42.242,
+   "lon": -70.889,
+   "near": true,
+   "line": "James Bates’s town, where Susannah was born in 1766."
+  },
+  "weymouth": {
+   "name": "Weymouth, Mass.",
+   "lat": 42.221,
+   "lon": -70.94,
+   "near": true,
+   "line": "Mary Hayward’s town, and the shore of the Grape Island alarm in May 1775."
+  },
+  "braintreeMA": {
+   "name": "Braintree, Mass.",
+   "lat": 42.222,
+   "lon": -71,
+   "near": true,
+   "line": "The poor house where she last saw Samuel Allen, before 1813."
+  },
+  "stoughton": {
+   "name": "Stoughton Corner, Mass.",
+   "lat": 42.125,
+   "lon": -71.102,
+   "near": true,
+   "line": "The Battles house, near Randolph, from 1782 until the move north in 1813."
+  },
+  "boston": {
+   "name": "Boston · Bunker Hill",
+   "lat": 42.366,
+   "lon": -71.06,
+   "near": true,
+   "line": "Bunker Hill, 17 June 1775, and the march of the three-year men for West Point in March 1781."
+  },
+  "lexington": {
+   "name": "Lexington",
+   "lat": 42.447,
+   "lon": -71.225,
+   "near": true,
+   "line": "The alarm of 19 April 1775: he went."
+  },
+  "dorchester": {
+   "name": "Dorchester",
+   "lat": 42.3,
+   "lon": -71.067,
+   "near": true,
+   "line": "Stationed on the coast at Dorchester and Nantasket, 1776."
+  },
+  "nantasket": {
+   "name": "Nantasket",
+   "lat": 42.272,
+   "lon": -70.865,
+   "near": true,
+   "line": "Stationed on the coast at Dorchester and Nantasket, 1776."
+  },
+  "saratoga": {
+   "name": "Saratoga, N.Y.",
+   "lat": 43,
+   "lon": -73.64,
+   "line": "Capt. Wilder’s Hingham company, October 1777."
+  },
+  "westPoint": {
+   "name": "New Windsor · West Point, N.Y.",
+   "lat": 41.43,
+   "lon": -73.99,
+   "line": "Sick in hospital at New Windsor in December 1781; dead in the service at West Point in May or June 1782."
+  },
+  "braintreeVT": {
+   "name": "Braintree · Randolph, Vt.",
+   "lat": 43.95,
+   "lon": -72.69,
+   "line": "North in 1813; the oaths of 1837 and 1845; her grave on Braintree Hill, 1851."
+  },
+  "montpelier": {
+   "name": "Montpelier, Vt.",
+   "lat": 44.26,
+   "lon": -72.575,
+   "line": "Merrill certifies Spear, 21 March 1845."
+  },
+  "morristownVT": {
+   "name": "Morristown, Vt.",
+   "lat": 44.557,
+   "lon": -72.623,
+   "line": "Isaac Allen’s town."
+  }
+ },
+ "coast": [
+  [
+   40.86,
+   -73.78
+  ],
+  [
+   40.9,
+   -73.68
+  ],
+  [
+   41.02,
+   -73.62
+  ],
+  [
+   41.06,
+   -73.5
+  ],
+  [
+   41.11,
+   -73.38
+  ],
+  [
+   41.17,
+   -73.19
+  ],
+  [
+   41.22,
+   -73.05
+  ],
+  [
+   41.27,
+   -72.92
+  ],
+  [
+   41.27,
+   -72.68
+  ],
+  [
+   41.28,
+   -72.37
+  ],
+  [
+   41.33,
+   -72.09
+  ],
+  [
+   41.35,
+   -71.97
+  ],
+  [
+   41.31,
+   -71.86
+  ],
+  [
+   41.37,
+   -71.6
+  ],
+  [
+   41.36,
+   -71.48
+  ],
+  [
+   41.45,
+   -71.42
+  ],
+  [
+   41.47,
+   -71.33
+  ],
+  [
+   41.46,
+   -71.19
+  ],
+  [
+   41.51,
+   -71.08
+  ],
+  [
+   41.6,
+   -70.93
+  ],
+  [
+   41.72,
+   -70.72
+  ],
+  [
+   41.55,
+   -70.64
+  ],
+  [
+   41.55,
+   -70.48
+  ],
+  [
+   41.63,
+   -70.29
+  ],
+  [
+   41.67,
+   -70
+  ],
+  [
+   41.79,
+   -69.94
+  ],
+  [
+   41.93,
+   -69.98
+  ],
+  [
+   42.03,
+   -70.06
+  ],
+  [
+   42.07,
+   -70.2
+  ],
+  [
+   41.96,
+   -70.1
+  ],
+  [
+   41.86,
+   -70.03
+  ],
+  [
+   41.76,
+   -70.1
+  ],
+  [
+   41.73,
+   -70.3
+  ],
+  [
+   41.77,
+   -70.5
+  ],
+  [
+   41.96,
+   -70.66
+  ],
+  [
+   42.04,
+   -70.67
+  ],
+  [
+   42.12,
+   -70.69
+  ],
+  [
+   42.2,
+   -70.72
+  ],
+  [
+   42.25,
+   -70.8
+  ],
+  [
+   42.27,
+   -70.86
+  ],
+  [
+   42.3,
+   -70.9
+  ],
+  [
+   42.31,
+   -70.95
+  ],
+  [
+   42.33,
+   -71.03
+  ],
+  [
+   42.37,
+   -71.03
+  ],
+  [
+   42.38,
+   -70.98
+  ],
+  [
+   42.42,
+   -70.92
+  ],
+  [
+   42.47,
+   -70.93
+  ],
+  [
+   42.5,
+   -70.85
+  ],
+  [
+   42.55,
+   -70.85
+  ],
+  [
+   42.6,
+   -70.66
+  ],
+  [
+   42.66,
+   -70.61
+  ],
+  [
+   42.7,
+   -70.75
+  ],
+  [
+   42.81,
+   -70.82
+  ],
+  [
+   42.93,
+   -70.8
+  ],
+  [
+   43.07,
+   -70.71
+  ],
+  [
+   43.16,
+   -70.6
+  ],
+  [
+   43.25,
+   -70.59
+  ],
+  [
+   43.36,
+   -70.47
+  ],
+  [
+   43.44,
+   -70.35
+  ],
+  [
+   43.56,
+   -70.2
+  ],
+  [
+   43.66,
+   -70.24
+  ],
+  [
+   43.8,
+   -70.08
+  ],
+  [
+   43.85,
+   -69.85
+  ]
+ ],
+ "longIsland": [
+  [
+   40.86,
+   -73.42
+  ],
+  [
+   40.9,
+   -73.3
+  ],
+  [
+   40.95,
+   -73.07
+  ],
+  [
+   40.96,
+   -72.85
+  ],
+  [
+   41,
+   -72.6
+  ],
+  [
+   41.1,
+   -72.36
+  ],
+  [
+   41.16,
+   -72.24
+  ]
+ ],
+ "hudson": [
+  [
+   40.86,
+   -73.93
+  ],
+  [
+   41.08,
+   -73.87
+  ],
+  [
+   41.29,
+   -73.93
+  ],
+  [
+   41.39,
+   -73.96
+  ],
+  [
+   41.5,
+   -74
+  ],
+  [
+   41.7,
+   -73.94
+  ],
+  [
+   41.93,
+   -73.96
+  ],
+  [
+   42.25,
+   -73.8
+  ],
+  [
+   42.65,
+   -73.75
+  ],
+  [
+   42.9,
+   -73.69
+  ],
+  [
+   43.1,
+   -73.58
+  ],
+  [
+   43.27,
+   -73.58
+  ]
+ ],
+ "southShore": [
+  [
+   42.42,
+   -70.92
+  ],
+  [
+   42.38,
+   -70.98
+  ],
+  [
+   42.37,
+   -71.04
+  ],
+  [
+   42.35,
+   -71.045
+  ],
+  [
+   42.32,
+   -71.04
+  ],
+  [
+   42.29,
+   -71.02
+  ],
+  [
+   42.26,
+   -71.01
+  ],
+  [
+   42.245,
+   -70.96
+  ],
+  [
+   42.255,
+   -70.92
+  ],
+  [
+   42.25,
+   -70.89
+  ],
+  [
+   42.27,
+   -70.88
+  ],
+  [
+   42.3,
+   -70.905
+  ],
+  [
+   42.31,
+   -70.92
+  ],
+  [
+   42.29,
+   -70.875
+  ],
+  [
+   42.27,
+   -70.86
+  ],
+  [
+   42.25,
+   -70.82
+  ],
+  [
+   42.24,
+   -70.79
+  ],
+  [
+   42.2,
+   -70.72
+  ],
+  [
+   42.12,
+   -70.69
+  ]
+ ]
+}

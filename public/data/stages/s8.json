@@ -1,0 +1,2027 @@
+{
+ "id": "S8",
+ "panels": [
+  {
+   "head": null,
+   "people": [
+    "susannah"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0,
+   "blocks": [
+    {
+     "type": "statement",
+     "top": "This is a testimony",
+     "bottom": [
+      "This is her mark"
+     ],
+     "bottomHer": true,
+     "core": {
+      "type": "wordring",
+      "sentences": [
+       {
+        "text": "I Susanah Battles of Braintree in the County of Orange and State of Vermont aged 88 years June 1845 depose and say that in early life I was acquainted with Samuel Allen of Braintree Mass.",
+        "share": 648,
+        "opacity": 0.18,
+        "vader": -0.382
+       },
+       {
+        "text": "father to Isaac Allen of Morristown Vt.",
+        "share": 0,
+        "opacity": 1,
+        "vader": 0
+       },
+       {
+        "text": "Samuel Allen’s father married my mother’s mother.",
+        "share": 0,
+        "opacity": 1,
+        "vader": 0
+       },
+       {
+        "text": "Some time before the Revolutionary war and I did not know of any other family of that name in that region of country and from report supposed the said Samuel Allen was a soldier in the Revolution- ary war",
+        "share": 337,
+        "opacity": 0.26,
+        "vader": -0.832
+       },
+       {
+        "text": "that Captain Elephel Drown Capt Nathaniel Belcher and Capt.",
+        "share": 0,
+        "opacity": 1,
+        "vader": -0.572
+       },
+       {
+        "text": "Joseph Morse all resided in Braintree Mass.",
+        "share": 0,
+        "opacity": 1,
+        "vader": 0
+       },
+       {
+        "text": "and a Captain Jonathan Brad- ley lived in Roxbury near by and a Captain Knowton lived near the cor- ner of Waymouth & Hingham and Braintree near a place called the Cacheret.",
+        "share": 0,
+        "opacity": 1,
+        "vader": 0
+       },
+       {
+        "text": "I was born in Waymouth and lived in the edge of Hingham during said war and was acquainted in those dancing towns during the Sail war and many years after and learnt that capt Sawin and capt Belcher Deeth many years past when I lived in Shoughton about 40 years ago",
+        "share": 0,
+        "opacity": 1,
+        "vader": -0.832
+       },
+       {
+        "text": "I saw the said Sam- uel Atkin several times in Braintree poor house before I left that country which was in 1813 and in a few years after I heard he died where I last saw him in the poor house he was a man of very poor health for many years before his death I further say that the above said captains were so called in the time of said war but know nothing of the services of either of them in said war as but most all the men in my knowled- ge was out more or less in said war and",
+        "share": 200,
+        "opacity": 0.33,
+        "vader": -0.971
+       },
+       {
+        "text": "my father James Bates died in the army",
+        "share": 0,
+        "opacity": 1,
+        "vader": -0.557,
+        "ink": true
+       },
+       {
+        "text": "and in presents of us\nSusannah\nSamuel Spear N.",
+        "share": 200,
+        "opacity": 0.33,
+        "vader": 0,
+        "sign": true
+       },
+       {
+        "text": "Spear\nher X Mark Battles\nState of Vermont } Braintree March Orange County ss } 17th 1845 then Personally appeared Susannah Battles and made oath that the above affidavit by her subscribed contains the truth and",
+        "share": 1242,
+        "opacity": 0.1,
+        "vader": -0.44,
+        "sign": true
+       }
+      ],
+      "vader": [
+       "war",
+       "death",
+       "drown",
+       "died",
+       "poor",
+       "battles",
+       "truth"
+      ],
+      "misread": [
+       "Susanah",
+       "88",
+       "Waymouth",
+       "Shoughton",
+       "Sail",
+       "Atkin",
+       "dancing"
+      ],
+      "crop": "herMark",
+      "page": "53808624-p13"
+     }
+    },
+    {
+     "type": "note",
+     "text": "her testimony as a circle round her X: one stroke a word"
+    }
+   ],
+   "kind": "bare"
+  },
+  {
+   "head": "The X.",
+   "people": [
+    "susannah",
+    "arannah",
+    "samuelSpear",
+    "nathan"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "tagline",
+     "id": "arannah",
+     "text": "Justice of the Peace — her son-in-law since 1819",
+     "size": "s"
+    },
+    {
+     "type": "ink",
+     "crop": "herMark",
+     "h": 0.36,
+     "her": true
+    },
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "tagline",
+       "id": "samuelSpear",
+       "text": "witness",
+       "size": "s"
+      },
+      {
+       "type": "tagline",
+       "id": "nathan",
+       "text": "witness",
+       "size": "s"
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "ref",
+     "text": "“her X Mark”, Braintree, 17 March 1845. [V: W.25,345 p.13; Bass p.115]",
+     "page": "53808624-p13"
+    }
+   ],
+   "kind": "her"
+  },
+  {
+   "head": "The first line.",
+   "people": [
+    "susannah"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.46,
+   "blocks": [
+    {
+     "type": "quote",
+     "text": "I Susanah Battles of Braintree in the County of Orange and State of Vermont",
+     "who": "the OCR spells her Susanah",
+     "by": "susannah",
+     "crop": "firstLine"
+    }
+   ],
+   "width": "wide"
+  },
+  {
+   "head": "How old?",
+   "people": [
+    "susannah"
+   ],
+   "events": [
+    "1766-10-04",
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "stats",
+     "items": [
+      {
+       "n": "78",
+       "label": "her oath, the card",
+       "glyphs": [
+        "x",
+        "corner"
+       ],
+       "her": true,
+       "title": "Her own oath of 1837, “in my seventy first year”, carried on to 1845; and the Bureau card, born 4 October 1766: 78"
+      },
+      {
+       "n": "81",
+       "label": "her stone",
+       "glyphs": [
+        "stone"
+       ],
+       "title": "Her memorial on Braintree Hill: born 1763, so 81"
+      },
+      {
+       "n": "88",
+       "label": "the OCR",
+       "glyphs": [
+        "ocr"
+       ],
+       "title": "The machine, reading an ink blot as an 8: 88"
+      }
+     ]
+    },
+    {
+     "type": "ink",
+     "crop": "age",
+     "w": 520
+    }
+   ]
+  },
+  {
+   "head": "Not full of strangers.",
+   "people": [
+    "susannah",
+    "arannah",
+    "nathan",
+    "merrill",
+    "samuelSpear"
+   ],
+   "events": [
+    "1845-03-17",
+    "1845-03-21"
+   ],
+   "places": [],
+   "drop": 0.3,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "diagram",
+       "w": 264,
+       "box": [
+        0,
+        0,
+        264,
+        264
+       ],
+       "nodes": [
+        {
+         "id": "x",
+         "x": 132,
+         "y": 132,
+         "glyph": "x",
+         "square": true,
+         "hers": true,
+         "size": 52
+        },
+        {
+         "id": "arannah",
+         "x": 132.0,
+         "y": 56.0,
+         "glyph": "seal",
+         "label": "Spear",
+         "title": "Arunah Spear: took her oath",
+         "above": true,
+         "below": false
+        },
+        {
+         "id": "nathan",
+         "x": 208.0,
+         "y": 132.0,
+         "glyph": "seal",
+         "label": "N. B. Spear",
+         "title": "N. B. Spear: witness",
+         "above": false,
+         "below": true
+        },
+        {
+         "id": "merrill",
+         "x": 132.0,
+         "y": 208.0,
+         "glyph": "corner",
+         "label": "Merrill",
+         "title": "Ferrand F. Merrill: vouched for him",
+         "above": false,
+         "below": true
+        },
+        {
+         "id": "samuelSpear",
+         "x": 56.0,
+         "y": 132.0,
+         "glyph": "seal",
+         "label": "Saml Spear",
+         "title": "Saml Spear: witness",
+         "above": false,
+         "below": true
+        }
+       ],
+       "links": [
+        {
+         "from": "arannah",
+         "to": "x",
+         "kind": "plain"
+        },
+        {
+         "from": "nathan",
+         "to": "x",
+         "kind": "plain"
+        },
+        {
+         "from": "merrill",
+         "to": "x",
+         "kind": "dashed"
+        },
+        {
+         "from": "samuelSpear",
+         "to": "x",
+         "kind": "plain"
+        }
+       ],
+       "aria": "The room: the justice who took her oath, two witnesses, and the man who vouched for the justice"
+      },
+      {
+       "type": "scene",
+       "kind": "table",
+       "title": "a table, a candle, a paper with an X",
+       "sub": "the justice’s table and chair"
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "note",
+     "text": "the justice’s table and chair, Braintree, 17 March 1845 · scene to find",
+     "style": "dim"
+    },
+    {
+     "type": "note",
+     "text": "the justice, two witnesses, and the man who vouched for the justice"
+    }
+   ]
+  },
+  {
+   "head": "The Spears.",
+   "people": [
+    "arannah",
+    "charlotte",
+    "susannah",
+    "nathan",
+    "samuelSpear"
+   ],
+   "events": [],
+   "places": [
+    "braintreeVT"
+   ],
+   "drop": 0.03,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "img",
+         "src": "remake/charts/q4-4-spear.webp",
+         "alt": "Arunah Spear: 13 pages in 10 files, 1832–1857, each placed by a year on its page, as justice (circle) or agent (square); her files in red",
+         "w": 600
+        },
+        {
+         "type": "kicker",
+         "text": "q4_4 · Arunah Spear: 13 pages in 10 files, 1832–57 · justice ○ · agent □ · hers red"
+        },
+        {
+         "type": "timeline",
+         "from": 1830,
+         "to": 1860,
+         "ticks": [
+          1830,
+          1835,
+          1840,
+          1845,
+          1850,
+          1855,
+          1860
+         ],
+         "w": 560,
+         "points": [
+          {
+           "at": 1833.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "context",
+           "title": "Caleb Johnson, W.4251 · New Jersey · 1833 · named · 1 page"
+          },
+          {
+           "at": 1836.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Champe Taylor, S.22008 · South Carolina · 1836 · agent · 1 page"
+          },
+          {
+           "at": 1836.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "James Jeter, S.21840 · South Carolina · 1836 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Samuel Marsh, W.19803 · Massachusetts · 1837 · named · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Erasmus Gibson, S.21767 · Va. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "William Valandingham, S.9505 · N.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Reuben Doolittle, W.19188 · New York. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Thomas Gill, W.3978 · S.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Amos Strange, W.6214 · North Carolina · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "William Bishop, W.9356 · N.C. S.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "James Tracy, W.9864 · S.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "David Garrett, S.38719 · S.C. · 1837 · agent · 2 pages"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "William Bagwell, S.21057 · N.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Absalom Cleveland, S.6774 · N.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "David Sadler, S.9471 · South Carolina · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "George Mitchell, S.21888 · North Carolina · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Jordan Holcomb, S.31731 · S.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1837.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "John Burns, S.9118 · N.C. · 1837 · agent · 1 page"
+          },
+          {
+           "at": 1838.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Jacob Stone, S.7625 · South Carolina · 1838 · agent · 1 page"
+          },
+          {
+           "at": 1838.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Thomas Perkins, S.9455 · North Carolina · 1838 · agent · 1 page"
+          },
+          {
+           "at": 1838.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Jonathan Davis, S.17919 · N.C. · 1838 · agent · 1 page"
+          },
+          {
+           "at": 1838.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "James Moseley, S.9421 · South Carolina · 1838 · agent · 1 page"
+          },
+          {
+           "at": 1838.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "William Cox, S.21704 · S.C. · 1838 · agent · 1 page"
+          },
+          {
+           "at": 1839.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "James King, S.31794 · Virginia · 1839 · agent · 1 page"
+          },
+          {
+           "at": 1839.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Levi Odom, W.10093 · North Carolina · 1839 · agent · 2 pages"
+          },
+          {
+           "at": 1839.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Golding Tinsley, S.18246 · South Carolina · 1839 · agent · 1 page"
+          },
+          {
+           "at": 1839.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Peter Hilyard, S.18020 · S.C. · 1839 · agent · 1 page"
+          },
+          {
+           "at": 1840.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Thomas Hopkins, S.18026 · Md. · 1840 · agent · 1 page"
+          },
+          {
+           "at": 1840.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "context",
+           "title": "Jehu Kolb, W.8011 · South Carolina · 1840 · named · 1 page"
+          },
+          {
+           "at": 1840.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "context",
+           "title": "Andrew Kerr, S.21327 · South Carolina · 1840 · named · 1 page"
+          },
+          {
+           "at": 1841.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "context",
+           "title": "John Brockinton, S.9286 · S.C. · 1841 · named · 1 page"
+          },
+          {
+           "at": 1841.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "John Mc Dill, S.21879 · South Carolina · 1841 · agent · 1 page"
+          },
+          {
+           "at": 1841.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "Jesse Griffin, S.38760 · Continental S.C. · 1841 · agent · 1 page"
+          },
+          {
+           "at": 1841.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "context",
+           "title": "John Van Lew, W.8797 · New Jersey Pensioned In S.C. · 1841 · agent · 2 pages"
+          },
+          {
+           "at": 1843.5,
+           "shape": "square",
+           "hers": true,
+           "tone": "ink",
+           "title": "Samuel Allen, W.25345 · Mass · 1843 · justice and agent · 3 pages"
+          },
+          {
+           "at": 1843.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Henry Blodgett, W.18611 · Mass. · 1843 · named · 1 page"
+          },
+          {
+           "at": 1844.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Seth Austin, R.320 · Conn. · 1844 · named · 1 page"
+          },
+          {
+           "at": 1844.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "John Ellis, R.3315 · N.H. · 1844 · agent · 4 pages"
+          },
+          {
+           "at": 1844.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Seth Hunt, W.22448 · Massachusetts · 1844 · justice and agent · 4 pages"
+          },
+          {
+           "at": 1845.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Thomas Nichols, W.19921 · Massachusetts · 1845 · justice and agent · 2 pages"
+          },
+          {
+           "at": 1846.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Asel Flint, W.25597 · Conn. Conn. Sea Service · 1846 · agent · 5 pages"
+          },
+          {
+           "at": 1846.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Simeon Fisk, W.24194 · Mass · 1846 · agent · 6 pages"
+          },
+          {
+           "at": 1848.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Elias Hoisington, W.21393 · Continental Vt. · 1848 · agent · 4 pages"
+          },
+          {
+           "at": 1849.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Levi Thayer, R.10487 · Massachusetts · 1849 · named · 3 pages"
+          },
+          {
+           "at": 1850.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "George Townsend, W.26550 · Mass. · 1850 · named · 2 pages"
+          },
+          {
+           "at": 1851.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Jonathan Spear, W.7197 · Vermont · 1851 · named · 1 page"
+          },
+          {
+           "at": 1851.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "John Burridge, W.24075 · Mass. · 1851 · named · 2 pages"
+          },
+          {
+           "at": 1852.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "context",
+           "title": "Nathaniel Briggs, S.45615 · Navy · 1852 · named · 3 pages"
+          },
+          {
+           "at": 1854.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Samuel Prince, W.13830 · Massachusetts · 1854 · agent · 1 page"
+          },
+          {
+           "at": 1854.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "Stephen Baker, W.25863 · Mass. · 1854 · agent · 1 page"
+          },
+          {
+           "at": 1854.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "context",
+           "title": "John Angel Bradford, R.1127 · S.C. · 1854 · named · 1 page"
+          },
+          {
+           "at": 1855.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "John Brown, W.5903 · N.H. Vt. · 1855 · agent · 4 pages"
+          },
+          {
+           "at": 1855.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Darius Spalding, W.1899 · Connecticut · 1855 · named · 1 page"
+          },
+          {
+           "at": 1856.5,
+           "shape": "square",
+           "hers": false,
+           "tone": "ink",
+           "title": "James Fletcher, W.19290 · Mass. · 1856 · agent · 1 page"
+          },
+          {
+           "at": 1857.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Joseph Bacon, R.3389 · Mass. · 1857 · named · 1 page"
+          },
+          {
+           "at": 1857.5,
+           "shape": "dot",
+           "hers": false,
+           "tone": "ink",
+           "title": "Abel Child, R.1921 · Mass. · 1857 · named · 7 pages"
+          }
+         ],
+         "stack": true,
+         "below": "also: 1774, 1866; 13 undated",
+         "legend": [
+          [
+           "circle",
+           "justice"
+          ],
+          [
+           "square",
+           "agent"
+          ],
+          [
+           "ink",
+           "New England"
+          ],
+          [
+           "context",
+           "elsewhere"
+          ],
+          [
+           "her",
+           "hers"
+          ]
+         ],
+         "aria": "71 files naming a Spear, by year; hers in 1843"
+        },
+        {
+         "type": "kicker",
+         "text": "C10, rebuilt from its CSV: every file that names a Spear"
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "text",
+         "paras": [
+          "Half her children married Spears. [V]"
+         ],
+         "size": "cap"
+        },
+        {
+         "type": "list",
+         "style": "rows",
+         "items": [
+          {
+           "tag": "charlotte",
+           "tagLabel": "Charlotte",
+           "t": "m. Arunah Spear, 10 November 1819"
+          },
+          {
+           "k": "James Bates",
+           "t": "m. Hannah Spear, 1 December 1831"
+          },
+          {
+           "k": "Elvira, a granddaughter",
+           "t": "m. Milo Spear, 28 March 1853"
+          }
+         ]
+        },
+        {
+         "type": "note",
+         "text": "Randolph: where the Spears lived, by report",
+         "style": "dim"
+        }
+       ],
+       "width": "narrow"
+      }
+     ],
+     "align": "start"
+    }
+   ],
+   "margin": "Bass lists two of her eight children marrying Spears, and a granddaughter a third. C10_spear_files.csv runs wider than one Spear: most of its 71 files come from the Carolinas and Virginia; q4_4 keeps his ten."
+  },
+  {
+   "head": "Good report.",
+   "people": [
+    "arannah",
+    "susannah",
+    "merrill"
+   ],
+   "events": [
+    "1845-03-17",
+    "1845-03-21"
+   ],
+   "places": [],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53808624-p14",
+       "h": 0.92,
+       "crop": "goodReport",
+       "text": "a person of good report for truth and full credit should be given to her testimony",
+       "who": "Spear, the justice, on her"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "quote",
+         "text": "a person of good report for truth and full credit should be given to her testimony",
+         "who": "Spear, the justice, on her",
+         "by": "arannah",
+         "page": "53808624-p14",
+         "scan": false
+        },
+        {
+         "type": "note",
+         "text": "under it, Merrill, Vermont’s Deputy Secretary of State, on Spear"
+        }
+       ],
+       "width": "medium"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "The certificate.",
+   "people": [
+    "lois",
+    "isaac",
+    "samuelAllen",
+    "arannah"
+   ],
+   "events": [
+    "law-1843-03-03",
+    "1843-03-08"
+   ],
+   "places": [],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "page",
+       "page": "53808624-p02",
+       "h": 0.92,
+       "crop": "sentTo"
+      },
+      {
+       "type": "page",
+       "page": "53808624-p40",
+       "h": 0.92
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "ink",
+         "crop": "sentTo",
+         "w": 320
+        },
+        {
+         "type": "note",
+         "text": "$62.66 a year · 4–8 March 1843 · four days [V: W.25,345 p.40: Lois Allen’s certificate, payable to Isaac Allen, only child]",
+         "style": "lead"
+        }
+       ],
+       "width": "narrow"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "How to file a pension claim.",
+   "people": [
+    "mary",
+    "susannah",
+    "arannah",
+    "isaac",
+    "parish"
+   ],
+   "events": [
+    "law-1836-07-04",
+    "1837-07-31",
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.02,
+   "blocks": [
+    {
+     "type": "flow",
+     "lanes": [
+      "the paper",
+      "the money"
+     ],
+     "steps": [
+      {
+       "step": 1,
+       "actor": "Congress",
+       "document": "an Act of Congress",
+       "where": "Washington",
+       "what": "names who may claim: 1818 · 1832 · 4 Jul 1836 · 3 Mar 1837 · 7 Jul 1838 · 3 Mar 1843 · 1848",
+       "example": "Act of 4 July 1836, §3; Act of 3 March 1837 (W.17245 p.2, p.3)"
+      },
+      {
+       "step": 2,
+       "actor": "the claimant",
+       "document": "a declaration under oath",
+       "where": "a court or a justice of the peace, in the claimant's town",
+       "what": "service, marriage, widowhood, in the claimant's words, written by a clerk",
+       "example": "Mary Battles, Probate Court, Braintree Vt., 31 Jul 1837 (p.3–4)"
+      },
+      {
+       "step": 3,
+       "actor": "witnesses",
+       "document": "depositions",
+       "where": "before a justice of the peace, wherever the witness lives",
+       "what": "neighbours, kin, old soldiers; each page sworn and dated",
+       "example": "five Hingham men, Oct 1837 (pp.17–26); Susannah, 17 Mar 1845 (W.25,345 p.12–13)"
+      },
+      {
+       "step": 4,
+       "actor": "the justice; the clerk of the court",
+       "document": "certificate of credibility; certificate of the justice, under seal",
+       "where": "the town; the county seat",
+       "what": "the justice vouches for the witness; the clerk vouches for the justice",
+       "example": "Arunah Spear J.P., Braintree; Secretary of State's certificate (W.25,345 p.13–14)"
+      },
+      {
+       "step": 5,
+       "actor": "an agent",
+       "document": "a letter of transmittal with the papers",
+       "where": "from the agent's town to the Commissioner of Pensions, Washington",
+       "what": "a clerk, a lawyer or a congressman assembles the file and forwards it, for a fee",
+       "example": "J. H. Parish, Randolph Vt., 1 Aug 1837: 'I herewith forward…' (p.34); 'Mr. Spear will call for No. 1'"
+      },
+      {
+       "step": 6,
+       "actor": "the Pension Office",
+       "document": "examination; calls for further proof",
+       "where": "Washington",
+       "what": "checks the state rolls and the dates; asks for more if the record is thin",
+       "example": "Mr. Savil sent to search the Hingham records; the intention found, the marriage not (p.5, p.34)"
+      },
+      {
+       "step": 7,
+       "actor": "the Commissioner",
+       "document": "a certificate of pension",
+       "where": "Washington → the state pension agency (Windsor, Vt.) → the agent",
+       "what": "inscribed on the roll at a rate, to commence on the Act's date; the certificate sent to the agent, not the widow",
+       "example": "$80 a year from 4 Mar 1831; certificate 13 Jan 1838 'sent Hon. H. Everett, Ho. of Reps' (p.2)"
+      },
+      {
+       "step": 8,
+       "actor": "the pension agency",
+       "document": "semi-annual payment; arrears in one sum",
+       "where": "Windsor, Vt., on 4 March and 4 September",
+       "what": "the money comes home by the agent's hand",
+       "example": "$520 arrears to 4 Sep 1837 + $40 = $560 (p.2); Lois Allen's four days, $62.66 a year, paid to her son (W.25,345 p.2)"
+      }
+     ],
+     "money": [
+      [
+       "Washington",
+       "a certificate of pension"
+      ],
+      [
+       "Windsor, Vt.",
+       "on 4 March and 4 September"
+      ],
+      [
+       "the agent",
+       "“Mr. Spear will call for No. 1”"
+      ],
+      [
+       "the claimant",
+       "the money comes home by the agent’s hand"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "DATA/pension_flow.csv: the printed forms and dockets in her two files",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "The rush.",
+   "people": [
+    "susannah",
+    "isaac",
+    "arannah"
+   ],
+   "events": [
+    "law-1843-03-03",
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "img",
+         "src": "remake/charts/r3-rush.webp",
+         "alt": "29 % of all sworn pages fall within twelve months of an act; pages sworn per month, 1815–1858, the year after each act shaded; 17 March 1845, 21 pages",
+         "w": 620
+        },
+        {
+         "type": "img",
+         "src": "remake/charts/r1-mark.webp",
+         "alt": "Files with a mark were rejected less often, not more: 11.3 % of widows’ claims signed by mark rejected (n = 4,486), 16.4 % of those signed by name (n = 19,424); 0.65 times the odds",
+         "w": 620
+        }
+       ]
+      },
+      {
+       "type": "img",
+       "src": "charts/agents-vs-direct.svg",
+       "alt": "Files by the year first sworn; red her two years · 72% of files sworn 1832–45 went through an agent",
+       "w": 560
+      }
+     ],
+     "align": "start"
+    },
+    {
+     "type": "note",
+     "text": "r3, r1: placed as drawn, recoloured · agents_vs_direct.svg, recoloured",
+     "style": "src"
+    }
+   ]
+  },
+  {
+   "head": "$0.",
+   "people": [
+    "susannah",
+    "arannah",
+    "isaac"
+   ],
+   "events": [
+    "law-1843-03-03"
+   ],
+   "places": [],
+   "drop": 0.24,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "pics",
+       "items": [
+        {
+         "id": "ledger",
+         "h": 0.16,
+         "w": 0.26
+        }
+       ]
+      },
+      {
+       "type": "list",
+       "style": "fees",
+       "items": [
+        {
+         "k": "fee",
+         "t": "the agent"
+        },
+        {
+         "k": "fee",
+         "t": "the justice"
+        },
+        {
+         "k": "$0",
+         "t": "her, the witness",
+         "her": true
+        }
+       ]
+      }
+     ],
+     "align": "center"
+    }
+   ],
+   "kind": "her"
+  },
+  {
+   "head": "Her answer.",
+   "people": [
+    "susannah",
+    "samuelAllen"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [
+    "braintreeMA",
+    "weymouth",
+    "hingham"
+   ],
+   "drop": 0.08,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "map",
+       "kind": "captains",
+       "extent": {
+        "lat0": 42.14,
+        "lat1": 42.36,
+        "lon0": -71.16,
+        "lon1": -70.84
+       },
+       "w": 360,
+       "h": 320,
+       "coast": "southShore",
+       "points": [
+        {
+         "lat": 42.222,
+         "lon": -71.0,
+         "name": "Braintree",
+         "captains": [
+          "Drown",
+          "Belcher",
+          "Morse"
+         ]
+        },
+        {
+         "lat": 42.315,
+         "lon": -71.09,
+         "name": "Roxbury",
+         "captains": [
+          "Bradley"
+         ]
+        },
+        {
+         "lat": 42.235,
+         "lon": -70.94,
+         "name": "“the Cacheret” ?",
+         "captains": [
+          "Knowton"
+         ],
+         "area": true
+        },
+        {
+         "lat": 42.221,
+         "lon": -70.94,
+         "name": "Weymouth",
+         "town": true
+        },
+        {
+         "lat": 42.242,
+         "lon": -70.889,
+         "name": "Hingham",
+         "town": true
+        }
+       ],
+       "legend": [
+        [
+         "captain",
+         "a captain"
+        ],
+        [
+         "area",
+         "where, unknown"
+        ]
+       ],
+       "aria": "Her answer of 1845: five captains and where she says each lived, on the South Shore"
+      },
+      {
+       "type": "stack",
+       "blocks": [
+        {
+         "type": "quote",
+         "text": "Captain Elephel Drown Capt Nathaniel Belcher and Capt. Joseph Morse all resided in Braintree Mass. and a Captain Jonathan Bradley lived in Roxbury near by and a Captain Knowton lived near the corner of Waymouth & Hingham and Braintree near a place called the Cacheret",
+         "who": "Susannah, 1845",
+         "by": "susannah",
+         "page": "53808624-p12"
+        }
+       ],
+       "width": "medium"
+      }
+     ],
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "head": "For a stranger?",
+   "people": [
+    "susannah",
+    "samuelAllen",
+    "isaac"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "list",
+     "style": "chain",
+     "items": [
+      {
+       "tag": "susannah",
+       "tagLabel": "Susannah"
+      },
+      {
+       "k": "knew",
+       "tag": "samuelAllen"
+      },
+      {
+       "k": "his son",
+       "tag": "isaac"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "text": "the last who remembered Samuel Allen",
+     "style": "lead"
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "Step-cousins.",
+   "people": [
+    "susannah",
+    "mary",
+    "grandmother",
+    "allenSr",
+    "samuelAllen",
+    "isaac"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.36,
+   "blocks": [
+    {
+     "type": "diagram",
+     "w": 262,
+     "box": [
+      0,
+      0,
+      262,
+      200
+     ],
+     "nodes": [
+      {
+       "id": "grandmother",
+       "x": 58,
+       "y": 24,
+       "label": "her gran",
+       "text": true,
+       "hers": false,
+       "title": "her mother’s mother"
+      },
+      {
+       "id": "allenSr",
+       "x": 204,
+       "y": 24,
+       "label": "Allen sr.",
+       "text": true,
+       "hers": false,
+       "title": "Samuel Allen’s father"
+      },
+      {
+       "id": "mary",
+       "x": 58,
+       "y": 86,
+       "label": "Mary",
+       "text": true,
+       "hers": false,
+       "title": "Mary Battles"
+      },
+      {
+       "id": "samuelAllen",
+       "x": 204,
+       "y": 86,
+       "label": "Samuel",
+       "text": true,
+       "hers": false,
+       "title": "Samuel Allen"
+      },
+      {
+       "id": "susannah",
+       "x": 58,
+       "y": 148,
+       "label": "Susannah",
+       "text": true,
+       "hers": true,
+       "title": "Susannah Battles"
+      },
+      {
+       "id": "isaac",
+       "x": 204,
+       "y": 148,
+       "label": "Isaac",
+       "text": true,
+       "hers": false,
+       "title": "Isaac Allen"
+      }
+     ],
+     "links": [
+      {
+       "from": "grandmother",
+       "to": "allenSr",
+       "kind": "married"
+      },
+      {
+       "from": "grandmother",
+       "to": "mary",
+       "kind": "parent"
+      },
+      {
+       "from": "allenSr",
+       "to": "samuelAllen",
+       "kind": "parent"
+      },
+      {
+       "from": "mary",
+       "to": "susannah",
+       "kind": "parent"
+      },
+      {
+       "from": "samuelAllen",
+       "to": "isaac",
+       "kind": "parent"
+      }
+     ],
+     "labels": [
+      {
+       "x": 131,
+       "y": 62,
+       "text": "step-siblings"
+      },
+      {
+       "x": 131,
+       "y": 196,
+       "text": "step-cousins",
+       "hers": true
+      }
+     ],
+     "bracket": [
+      58,
+      204,
+      166
+     ],
+     "aria": "Her grandmother married Samuel Allen’s father: Mary and Samuel were step-siblings, so Susannah and Isaac are step-cousins"
+    },
+    {
+     "type": "ink",
+     "crop": "mothersMother",
+     "w": 420,
+     "label": "“Samuel Allen’s father married my mother’s mother”: open the page"
+    }
+   ]
+  },
+  {
+   "head": "A small town.",
+   "people": [
+    "susannah",
+    "arannah",
+    "merrill",
+    "isaac"
+   ],
+   "events": [
+    "1845-03-17",
+    "1845-03-21"
+   ],
+   "places": [
+    "braintreeVT",
+    "montpelier",
+    "morristownVT"
+   ],
+   "drop": 0.12,
+   "blocks": [
+    {
+     "type": "map",
+     "kind": "towns",
+     "extent": {
+      "lon0": -72.78,
+      "lon1": -72.13,
+      "lat0": 43.84,
+      "lat1": 44.66
+     },
+     "w": 420,
+     "h": 260,
+     "coast": null,
+     "scaleMiles": 10,
+     "points": [
+      {
+       "lat": 43.962,
+       "lon": -72.705,
+       "name": "Braintree Hill",
+       "glyph": "x",
+       "hers": true,
+       "title": "Braintree Hill: the Battles; the oath; the grave",
+       "home": true
+      },
+      {
+       "lat": 44.26,
+       "lon": -72.575,
+       "name": "Montpelier",
+       "glyph": "corner",
+       "title": "Montpelier: Merrill vouches for Spear, four days later"
+      },
+      {
+       "lat": 44.557,
+       "lon": -72.623,
+       "name": "Morristown",
+       "glyph": "coin",
+       "title": "Morristown: Isaac Allen"
+      }
+     ],
+     "aria": "Braintree, Montpelier and Morristown, Vermont, and how far apart they are"
+    }
+   ]
+  },
+  {
+   "head": "What time is it?",
+   "people": [
+    "susannah",
+    "arannah"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.44,
+   "blocks": [
+    {
+     "type": "clock",
+     "date": "1845-03-17",
+     "lat": 43.962,
+     "lon": -72.705,
+     "size": 200
+    },
+    {
+     "type": "note",
+     "text": "no hour given"
+    }
+   ]
+  },
+  {
+   "head": "The town.",
+   "people": [
+    "stephen",
+    "igardner",
+    "asmith",
+    "leeds",
+    "chloe"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.4,
+   "blocks": [
+    {
+     "type": "tags",
+     "ids": [
+      "stephen",
+      "igardner",
+      "asmith",
+      "leeds",
+      "chloe"
+     ],
+     "column": true
+    }
+   ],
+   "width": "narrow"
+  },
+  {
+   "head": "His file.",
+   "people": [
+    "isaac",
+    "samuelAllen",
+    "susannah",
+    "arannah",
+    "merrill"
+   ],
+   "events": [],
+   "places": [],
+   "drop": 0.06,
+   "blocks": [
+    {
+     "type": "pagegrid",
+     "pages": [
+      "53808624-p02",
+      "53808624-p12",
+      "53808624-p13",
+      "53808624-p14",
+      "53808624-p19",
+      "53808624-p20",
+      "53808624-p24",
+      "53808624-p27",
+      "53808624-p40"
+     ],
+     "remote": [
+      {
+       "n": 30,
+       "title": "Letter signed “Abrahan Spear” (p. 30)",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=30"
+      },
+      {
+       "n": 37,
+       "title": "Letter signed Nathan Spear (p. 37)",
+       "url": "https://catalog.archives.gov/id/53808624?objectPage=37"
+      }
+     ],
+     "hers": [
+      "53808624-p12",
+      "53808624-p13",
+      "53808624-p14"
+     ],
+     "labels": false
+    }
+   ]
+  },
+  {
+   "head": "One Monday.",
+   "people": [
+    "susannah",
+    "chloe"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.04,
+   "blocks": [
+    {
+     "type": "row",
+     "blocks": [
+      {
+       "type": "ring",
+       "items": [
+        {
+         "name": "Susannah Battles, W.25,345 · Vermont · hers, the only one from Vermont",
+         "page": "53808624-p13",
+         "hers": true
+        },
+        {
+         "name": "Joseph Wilkinson, W.22645 · Mass. · inside: James S. Edwards, Stone, Dorcas Wilkinson",
+         "url": "https://catalog.archives.gov/id/111712965?objectPage=62"
+        },
+        {
+         "name": "John Fitch, W.1586 · Va. · inside: John Fitch, Barbary Fitch",
+         "url": "https://catalog.archives.gov/id/54572916?objectPage=19"
+        },
+        {
+         "name": "James Jones, W.7917 · Virginia · inside: Mr Edwards, Mary Jones, Mr Ames",
+         "url": "https://catalog.archives.gov/id/144081720?objectPage=27"
+        },
+        {
+         "name": "Ichabod Lord, W.24587 · Massachusetts · inside: Richard Lord, Sydia Lord",
+         "url": "https://catalog.archives.gov/id/196208388?objectPage=3"
+        },
+        {
+         "name": "Joseph Morse, W.25731 · Massachusetts · inside: J. J. Edwards, Meigs",
+         "url": "https://catalog.archives.gov/id/196286887?objectPage=43"
+        },
+        {
+         "name": "John Lockhart, W.384 · South Carolina · inside: Richard Lanning, J. L. Edwards, Prudens Lockhart",
+         "url": "https://catalog.archives.gov/id/196195285?objectPage=47"
+        },
+        {
+         "name": "Gideon Martin, S.31232 · Virginia · inside: Colonel Blount, William, Captain Edwards",
+         "url": "https://catalog.archives.gov/id/144146715?objectPage=13"
+        },
+        {
+         "name": "Thomas Warmsley, R.11141 · Va. · inside: Comfort Wamsley",
+         "url": "https://catalog.archives.gov/id/111504692?objectPage=4"
+        },
+        {
+         "name": "Julius Deming, S.17381 · Conn. · inside: William Deming, Pulin Deming, G. W. Crump",
+         "url": "https://catalog.archives.gov/id/54410888?objectPage=53"
+        },
+        {
+         "name": "Edward Edgerton, W.7086 · Conn. · inside: B. A. Bialach, Prudine Edgerton, Edward Edgerton",
+         "url": "https://catalog.archives.gov/id/54495030?objectPage=15"
+        },
+        {
+         "name": "Willis Wilson, W.6531 · N.C. · inside: W. Wilson, William F. Collins, Wm F Collins",
+         "url": "https://catalog.archives.gov/id/111745164?objectPage=26"
+        },
+        {
+         "name": "James Williams, W.19640 · Conn. · inside: Adam Foot, Fanny Foot, James Williams",
+         "url": "https://catalog.archives.gov/id/111721697?objectPage=24"
+        },
+        {
+         "name": "Joseph Williams, W.9891 · N.C. · inside: J. William H. Collins, Joseph Williams",
+         "url": "https://catalog.archives.gov/id/111725368?objectPage=43"
+        },
+        {
+         "name": "Elijah Goodell, W.16021 · New York · inside: Lydia Goodall, Elijah Goodall, Abel Joy",
+         "url": "https://catalog.archives.gov/id/54687896?objectPage=48"
+        },
+        {
+         "name": "Kinchen Martin, W.5337 · Virginia · inside: WINFIELD SCOTT, Lucy Martin, John",
+         "url": "https://catalog.archives.gov/id/144149719?objectPage=16"
+        },
+        {
+         "name": "Peleg Levalley, S.13742 · Rhode Island · inside: Rufus Edmonds, Rebecca Levalley, Peleg Levalley",
+         "url": "https://catalog.archives.gov/id/196177552?objectPage=14"
+        },
+        {
+         "name": "John Wright, W.6588 · Va. · inside: David Hutcheson, Samuel M<sup>c</sup>D. Reid, Joseph Bell",
+         "url": "https://catalog.archives.gov/id/111786669?objectPage=7"
+        },
+        {
+         "name": "Jacob Berrier, W.3811 · N.C. Va. · inside: A. G. Hunt, Charles Mock, Swannah Eller",
+         "url": "https://catalog.archives.gov/id/54846834?objectPage=21"
+        },
+        {
+         "name": "Daniel Wright, W.22703 · Mass New York · inside: Daniel Wright, Dan Wright, Lovina Wright",
+         "url": "https://catalog.archives.gov/id/111784448?objectPage=6"
+        },
+        {
+         "name": "Nathaniel Tucker, W.19594 · New York · inside: J. L. Edwards, de May Fucker",
+         "url": "https://catalog.archives.gov/id/111425038?objectPage=140"
+        },
+        {
+         "name": "Jesse Losey, W.1787 · New Jersey · inside: Zulpha Lacey",
+         "url": "https://catalog.archives.gov/id/196209932?objectPage=4"
+        },
+        {
+         "name": "David Eccleston, W.19217 · [ILLEGIBLE] · inside: J. M. D. Carr, Catharine Eccleston",
+         "url": "https://catalog.archives.gov/id/54491528?objectPage=21"
+        },
+        {
+         "name": "Wait Deming, W.17135 · Conn. · inside: Ruth M., J. L. Edwards",
+         "url": "https://catalog.archives.gov/id/54411102?objectPage=47"
+        },
+        {
+         "name": "Charles Pease, W.10869 · Connecticut · inside: Elizabeth Pease, S. L. Edwards, Thos W Seymour",
+         "url": "https://catalog.archives.gov/id/196366090?objectPage=34"
+        },
+        {
+         "name": "Peter Acker, S.31510 · New York · inside: Peter Acker, Peter Yates, WINFIELD SCOTT",
+         "url": "https://catalog.archives.gov/id/53779019?objectPage=35"
+        },
+        {
+         "name": "Gilbert Dean, R.2803 · New York · inside: Mary, Gilbert Dean, Lieutenant Colonel Joseph Benedict",
+         "url": "https://catalog.archives.gov/id/54399249?objectPage=9"
+        },
+        {
+         "name": "Ephraim Parkhurst, W.21632 · Massachusetts · inside: Rebecca Barry",
+         "url": "https://catalog.archives.gov/id/196349901?objectPage=73"
+        },
+        {
+         "name": "Moses Whitney, W.26005 · Mass. · inside: Oliver D. Haskell, M<sup>rs</sup> Whitney, Abigail Whitney",
+         "url": "https://catalog.archives.gov/id/111699515?objectPage=13"
+        },
+        {
+         "name": "Robert Austin, W.9931 · Virginia · inside: John Mapie, Frederick B Nelson, Judith Mapie",
+         "url": "https://catalog.archives.gov/id/144156848?objectPage=15"
+        },
+        {
+         "name": "Isaac Hill, W.3812 · N.C. · inside: Isaac Hill, William F. Collins, W. F. Collins",
+         "url": "https://catalog.archives.gov/id/54875110?objectPage=26"
+        },
+        {
+         "name": "Uri Babbit, W.18555 · Mass. · inside: Sydney Babbitt",
+         "url": "https://catalog.archives.gov/id/53854129?objectPage=23"
+        },
+        {
+         "name": "Timothy Phelps, W.26317 · Connecticut · inside: W. B. Swett, Elizabeth Phelps, J. L. Edwards",
+         "url": "https://catalog.archives.gov/id/196392160?objectPage=16"
+        }
+       ],
+       "center": "33",
+       "sub": "files",
+       "size": 180
+      },
+      {
+       "type": "squares",
+       "columns": [
+        {
+         "label": "VT",
+         "items": [
+          {
+           "title": "her deposition, W.25,345 p. 13",
+           "hers": true,
+           "page": "53808624-p13"
+          }
+         ]
+        },
+        {
+         "label": "MA",
+         "items": [
+          {
+           "title": "Joseph Wilkinson, W.22645 · Mass. · “Sir, Limington April 7 1845 In the case of Dorcas Wilkinson on which a pension for $34.49 was granted bearing dated March 17 1845, about 8 months serv…”",
+           "url": "https://catalog.archives.gov/id/111712965?objectPage=62"
+          },
+          {
+           "title": "Ichabod Lord, W.24587 · Massachusetts · “11,733 Sydia Lord B. March 17, 1845. Richard Lord me Act 7 July 1838 M 83 D 12 1775: 5 10 21 1776 8 - 1777 2 14 16 - 50…”",
+           "url": "https://catalog.archives.gov/id/196208388?objectPage=3"
+          },
+          {
+           "title": "Joseph Morse, W.25731 · Massachusetts · “March 17 1845. General Meigs, (for areas.) Sir, J. J. Edwards Esq. Commissioner of Pensions Washington City.…”",
+           "url": "https://catalog.archives.gov/id/196286887?objectPage=43"
+          },
+          {
+           "title": "Daniel Wright, W.22703 · Mass New York · “old original family record of the age of this deponent & which has been made & in use more than twenty five years, that the said Lovina Wright is stil…”",
+           "url": "https://catalog.archives.gov/id/111784448?objectPage=6"
+          },
+          {
+           "title": "Ephraim Parkhurst, W.21632 · Massachusetts · “March 17, 1845. Adalter, case Rebecca Barry. Rev. Mr. [unclear] St. A. Church Comm. of Stewards New Bedford, Mass. M.C. FILED…”",
+           "url": "https://catalog.archives.gov/id/196349901?objectPage=73"
+          },
+          {
+           "title": "Moses Whitney, W.26005 · Mass. · “said Abigail Whitney died at said Harrison on the eighth day of October 1844 I was at Harrison at the time of her death and was present at her funeral…”",
+           "url": "https://catalog.archives.gov/id/111699515?objectPage=13"
+          },
+          {
+           "title": "Uri Babbit, W.18555 · Mass. · “00741 Sydney Babbitt Memoranda Let to J. M. Newbald Sept 14 1842 to same March 17 1845 Act 7 July 1838…”",
+           "url": "https://catalog.archives.gov/id/53854129?objectPage=23"
+          }
+         ]
+        },
+        {
+         "label": "VA",
+         "items": [
+          {
+           "title": "John Fitch, W.1586 · Va. · “State of Tennessee Sullivan County on this 17th day of March 1845 before the subscriber a Justice of the peace personally appeared Barbary Fitch a res…”",
+           "url": "https://catalog.archives.gov/id/54572916?objectPage=19"
+          },
+          {
+           "title": "James Jones, W.7917 · Virginia · “16 Mar 1845 } Mary Jones, Free 17 Mar 1845 } Charged to Mr Ames Oct 30 49 Mr Edwards Esqr. Commissioner of Pension, Washington City D. C. Nov 22 49 Mr…”",
+           "url": "https://catalog.archives.gov/id/144081720?objectPage=27"
+          },
+          {
+           "title": "Gideon Martin, S.31232 · Virginia · “ber 9, 1832, while a resident of Anson County, North Carolina. He died June 14, 1841. Kinchen Martin married in 1786 in Northampton County, North Caro…”",
+           "url": "https://catalog.archives.gov/id/144146715?objectPage=13"
+          },
+          {
+           "title": "Thomas Warmsley, R.11141 · Va. · “6637 Ad. March 17, 1845. Comfort Wamsley Ky act 4 July 36. A Ky…”",
+           "url": "https://catalog.archives.gov/id/111504692?objectPage=4"
+          },
+          {
+           "title": "Kinchen Martin, W.5337 · Virginia · “October 9, 1832 while a resident of Anson County, North Carolina. He died June 14, 1841. Soldier married in 1784 in Northampton County, North Carolina…”",
+           "url": "https://catalog.archives.gov/id/144149719?objectPage=16"
+          },
+          {
+           "title": "John Wright, W.6588 · Va. · “State of Virginia Rockbridge County ss I Samuel M c D. Reid clerk of the court of Rockbridge County, do hereby certify, that Joseph Bell (whose commis…”",
+           "url": "https://catalog.archives.gov/id/111786669?objectPage=7"
+          },
+          {
+           "title": "Robert Austin, W.9931 · Virginia · “State of Alabama Limestone County County Court of said County March 17th 1845: Present the Honorable Frederick B Nelson Judge of said Court presiding-…”",
+           "url": "https://catalog.archives.gov/id/144156848?objectPage=15"
+          }
+         ]
+        },
+        {
+         "label": "CT",
+         "items": [
+          {
+           "title": "Julius Deming, S.17381 · Conn. · “Pension Office, Sir, March 17th 1845. In answer to yours of the 11th February last, you are respectfully referred to my letter of the 8th January, 184…”",
+           "url": "https://catalog.archives.gov/id/54410888?objectPage=53"
+          },
+          {
+           "title": "Edward Edgerton, W.7086 · Conn. · “ow of Edward Edgerton who was a Private in the Revolution Inscribed on the Roll at the rate of 80 Dollars Cents per annum, to commence on the 4th day …”",
+           "url": "https://catalog.archives.gov/id/54495030?objectPage=15"
+          },
+          {
+           "title": "James Williams, W.19640 · Conn. · “hey continued to reside until the year 1840 when the said James Williams died and that the said Fanny has since resided there and further the deponent…”",
+           "url": "https://catalog.archives.gov/id/111721697?objectPage=24"
+          },
+          {
+           "title": "Wait Deming, W.17135 · Conn. · “Free Col. J. L. Edwards Comr. of Pensions Washington City D. C March 17, 1845 Addl ter. case Ruth Mory…”",
+           "url": "https://catalog.archives.gov/id/54411102?objectPage=47"
+          },
+          {
+           "title": "Charles Pease, W.10869 · Connecticut · “Wadsworth March 17 1845 S. L. Edwards Esq Counsel of Pensions Sir Herewith I forward you the application of Elizabeth Pease of Limerick Conn. to obtai…”",
+           "url": "https://catalog.archives.gov/id/196366090?objectPage=34"
+          },
+          {
+           "title": "Timothy Phelps, W.26317 · Connecticut · “ceeding is necessary &c. If correct please transmit the necessary documents to enable her to draw the same to me & oblige your humble Servt Luther Loo…”",
+           "url": "https://catalog.archives.gov/id/196392160?objectPage=16"
+          }
+         ]
+        },
+        {
+         "label": "NC",
+         "items": [
+          {
+           "title": "Willis Wilson, W.6531 · N.C. · “another for eighty four pounds, fourteen shillings (£84. 14 s ) found in Book N o 24, page 109: and another for fourteen pounds, (£14) found in Book N…”",
+           "url": "https://catalog.archives.gov/id/111745164?objectPage=26"
+          },
+          {
+           "title": "Joseph Williams, W.9891 · N.C. · “ht pounds, two shillings, and six pence (£58. 2s 6d) found in Book No 2, page 46; and another for five pounds, five shillings (£5. 5s), found in Book …”",
+           "url": "https://catalog.archives.gov/id/111725368?objectPage=43"
+          },
+          {
+           "title": "Jacob Berrier, W.3811 · N.C. Va. · “g the above affiant as to the date of the aforesaid marriage I am fully satisfied that it took place just at the close of the War of the Revolution IN…”",
+           "url": "https://catalog.archives.gov/id/54846834?objectPage=21"
+          },
+          {
+           "title": "Isaac Hill, W.3812 · N.C. · “cates are specie certificates; the last one, is a currency certificate – The whole amounting to fifty four pounds, nineteen shillings, and six pence (…”",
+           "url": "https://catalog.archives.gov/id/54875110?objectPage=26"
+          }
+         ]
+        },
+        {
+         "label": "NY",
+         "items": [
+          {
+           "title": "Elijah Goodell, W.16021 · New York · “Ovid March 17th 1845 Dear Sir I enclose a deposition in the case of Elijah Goodall [Goodell], or his widow Lydia Goodall [Goodell]--I mailed this case…”",
+           "url": "https://catalog.archives.gov/id/54687896?objectPage=48"
+          },
+          {
+           "title": "Nathaniel Tucker, W.19594 · New York · “J.L. Edwards Esq Washington Pensions off D.C. [SIDE TEXT] March 17, 1848 to Mary Tucker…”",
+           "url": "https://catalog.archives.gov/id/111425038?objectPage=140"
+          },
+          {
+           "title": "Peter Acker, S.31510 · New York · “Colonel Peter Yates' Regiment. He was allowed pension on his application executed August 6, 1832, at which time he was seventy-eight years of age and …”",
+           "url": "https://catalog.archives.gov/id/53779019?objectPage=35"
+          },
+          {
+           "title": "Gilbert Dean, R.2803 · New York · “tchester County, New York. Gilbert Dean married in the fall of 1783, Mary, who was born September 27, 1759; the names of her parents are not shown. He…”",
+           "url": "https://catalog.archives.gov/id/54399249?objectPage=9"
+          }
+         ]
+        },
+        {
+         "label": "SC",
+         "items": [
+          {
+           "title": "John Lockhart, W.384 · South Carolina · “Grundy County, March 17th 1845 Sir You have enclosed the pension claim of Prudence Lockhart for examination - the Commissioners appointed by our Legit…”",
+           "url": "https://catalog.archives.gov/id/196195285?objectPage=47"
+          }
+         ]
+        },
+        {
+         "label": "RI",
+         "items": [
+          {
+           "title": "Peleg Levalley, S.13742 · Rhode Island · “ied by a surrogate's certificate, was submitted to the Pension Office in behalf of the claim of Rebecca Levalley. These papers were returned by the Pe…”",
+           "url": "https://catalog.archives.gov/id/196177552?objectPage=14"
+          }
+         ]
+        },
+        {
+         "label": "NJ",
+         "items": [
+          {
+           "title": "Jesse Losey, W.1787 · New Jersey · “12,509 Re Jan 31. 1846. 12509 Zulpha Lacey Pennu July 1838 replied d. 17 March 1845 17 June 1844…”",
+           "url": "https://catalog.archives.gov/id/196209932?objectPage=4"
+          }
+         ]
+        },
+        {
+         "label": "?",
+         "items": [
+          {
+           "title": "David Eccleston, W.19217 · [ILLEGIBLE] · “Catharine Eccleston 7011 [Rd?] March 17, 1845 act 3d March 1843 & 17 June 1944 No 7011 act '43 No 543 \" '44 Admd $26.33 per ann. J.M.D. Carr Esq Norwi…”",
+           "url": "https://catalog.archives.gov/id/54491528?objectPage=21"
+          }
+         ]
+        }
+       ],
+       "hint": "Hover a square for the file; click to open its page at the National Archives."
+      }
+     ],
+     "align": "center"
+    },
+    {
+     "type": "note",
+     "text": "every file in the archive sworn on 17 March 1845; hers alone from Vermont"
+    }
+   ]
+  },
+  {
+   "head": "Chloe Martin.",
+   "people": [
+    "chloe"
+   ],
+   "events": [
+    "1845-03-17"
+   ],
+   "places": [],
+   "drop": 0.38,
+   "blocks": [
+    {
+     "type": "tagline",
+     "id": "chloe",
+     "text": "",
+     "size": "s"
+    },
+    {
+     "type": "note",
+     "text": "Born Chloe Hough; she died in North Carolina on 17 March 1845, the day of the oath, leaving three children."
+    },
+    {
+     "type": "note",
+     "text": "the page wins over the brief’s “Chloe Martin died in Vermont” · W.5337; S.31232",
+     "style": "margin"
+    }
+   ],
+   "width": "medium"
+  }
+ ]
+}
